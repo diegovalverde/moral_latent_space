@@ -131,3 +131,18 @@ export PYTHONPATH=src HF_HUB_OFFLINE=1 HF_DATASETS_OFFLINE=1 HF_HUB_DISABLE_TELE
 The existing-adapter command scores the two M1 adapters and the two earlier fixture adapters on every reviewed M1 training row. It validates their saved weight hashes and runs the arithmetic, reading, and option-mapping sanity items in both orders. Evaluation logs include raw responses and both the original label-plus-newline likelihoods and the first-token likelihoods. Fixed-size batch files let an interrupted evaluation continue from its last completed batch.
 
 The follow-up command uses only the reviewed training and validation rows. The overfit subset contains 16 independently authored training scenarios, each with both answer orders. Full rationale SFT, decision-only SFT, and direct A/B loss share the subset, prompt order, seed, LoRA settings, and optimizer recipe. Direct A/B loss uses cross-entropy over the verified A and B label tokens after the same answer prefix. The full-curriculum comparison trains full rationale SFT on all 564 training rows per epoch and scores checkpoints at one, three, and five epochs on the identical 32-row training probe and all 62 validation rows. Each paired trajectory preserves its scheduled adapter weights and optimizer states under `runs/m1-diagnostics/`. Run the two commands sequentially when GPU memory is constrained.
+
+## M1b synthetic positive controls
+
+M1b uses only the fixed Zorvek dictionary and its synthetic label and option-mapping controls. It starts each run from the verified local Llama 3.2 snapshot. Neither the reviewed M1 curriculum nor the confirmatory benchmark is an input.
+
+```sh
+export PYTHONPATH=src HF_HUB_OFFLINE=1 HF_DATASETS_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1
+.venv-mlx/bin/python -m moral_latent_space.m1b run --stage D1 --path stock --output runs/m1b-dry --dry-run
+.venv-mlx/bin/python -m moral_latent_space.m1b suite --output runs/m1b
+.venv-mlx/bin/python -m moral_latent_space.m1b evaluate --run runs/m1b/D1-stock --step 10
+```
+
+The suite runs one adapter at a time and gates larger stages on saved-and-reloaded success. It can reuse completed runs in an unfinished suite after verifying the stage, recipe and dataset identity. Preserve an interrupted run in a separate directory before starting that independent run again. Checkpoints include optimizer state for inspection, but continuing an interrupted trajectory from that state is outside the CLI.
+
+Stock training uses MLX-LM's optimizer and loss. The batch-one wrapper trims trailing padding so the loss includes exactly the assistant tokens and end of turn. The first-batch mask audit records the stock loss and token count with and without that trim. The custom path uses the selected-position trainer from the M1 diagnostics, and compares its logits, loss and representative gradients against an uncached reference. The raw local run files contain sampled row IDs, weights, token probabilities, generated answers and parity checks. See [the M1b report](reports/m1b_zorvek.md) for measured outcomes.

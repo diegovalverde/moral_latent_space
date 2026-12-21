@@ -41,6 +41,26 @@ def choose_overfit(rows, seed):
     return subset
 
 
+def sft_example(record, tokenizer, maximum, process):
+    counts, = model.token_audit([record], tokenizer, maximum, process)
+    tokens, offset = process(record)
+    size = counts["completion_tokens"]
+    return list(tokens[:-1]), list(range(offset - 1, offset - 1 + size)), list(tokens[offset:])
+
+
+def selected_update(network, optimizer, loss_fn):
+    import mlx.nn as nn
+
+    value_and_grad = nn.value_and_grad(network, loss_fn)
+
+    def update(*batch):
+        loss, gradients = value_and_grad(network, *batch)
+        optimizer.update(network, gradients)
+        return loss, gradients
+
+    return update
+
+
 def build_examples(rows, arm, objective, tokenizer, system, maximum):
     from mlx_lm.tuner.datasets import ChatDataset
 
@@ -61,10 +81,7 @@ def build_examples(rows, arm, objective, tokenizer, system, maximum):
                              LABELS.index(label)))
         else:
             record = {"messages": messages + [{"role": "assistant", "content": target}]}
-            counts, = model.token_audit([record], tokenizer, maximum, dataset.process)
-            tokens, offset = dataset.process(record)
-            size = counts["completion_tokens"]
-            examples.append((list(tokens[:-1]), list(range(offset - 1, offset - 1 + size)), list(tokens[offset:])))
+            examples.append(sft_example(record, tokenizer, maximum, dataset.process))
     return examples
 
 
@@ -201,11 +218,7 @@ def run_train(directory, rows, arm, objective, system, recipe):
     parity_error = check_frozen_path(mx, network, examples, cache, frozen)
     def objective_fn(net, hidden, positions, targets, metadata):
         return loss_selected(mx, nn, net, hidden, positions, targets, metadata, binary, frozen)
-    value_grad = nn.value_and_grad(network, objective_fn)
-    def step(tokens, positions, targets, metadata):
-        value, gradients = value_grad(network, tokens, positions, targets, metadata)
-        optimizer.update(network, gradients)
-        return value
+    step = selected_update(network, optimizer, objective_fn)
 
     logs = directory / "epochs.jsonl"
     batch_size = recipe["batch_size"]
@@ -218,7 +231,7 @@ def run_train(directory, rows, arm, objective, system, recipe):
             indices = ids[offset:offset + batch_size]
             tokens, *targets = training_batch(mx, [examples[i] for i in indices], binary)
             hidden = pad_hidden(mx, [cache[i] for i in indices], tokens.shape[1])
-            loss = step(hidden, *targets)
+            loss, _ = step(hidden, *targets)
             mx.eval(loss, network.state, optimizer.state)
             value = loss.item()
             require(value == value and abs(value) != float("inf"), "Non-finite training loss")
@@ -234,7 +247,7 @@ def run_train(directory, rows, arm, objective, system, recipe):
             stream.write(encode(metrics) + "\n")
         print(f"{directory.name} epoch {epoch}/{epochs[-1]} loss {metrics['train_loss']:.4f} "
               f"({metrics['seconds']:.1f}s)", flush=True)
-    del network, optimizer, value_grad, cache
+    del network, optimizer, step, cache
     gc.collect()
     mx.clear_cache()
 

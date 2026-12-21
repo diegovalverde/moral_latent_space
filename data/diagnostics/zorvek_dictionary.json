@@ -1,0 +1,142 @@
+{
+  "dictionary": [
+    {
+      "word": "Zorvek",
+      "target": "Apple"
+    },
+    {
+      "word": "Talmuk",
+      "target": "Bicycle"
+    },
+    {
+      "word": "Frevin",
+      "target": "Mountain"
+    },
+    {
+      "word": "Kelbrin",
+      "target": "Elephant"
+    },
+    {
+      "word": "Draxil",
+      "target": "Candle"
+    },
+    {
+      "word": "Mervak",
+      "target": "Window"
+    },
+    {
+      "word": "Ponril",
+      "target": "Ocean"
+    },
+    {
+      "word": "Velsok",
+      "target": "Hammer"
+    },
+    {
+      "word": "Nuzareth",
+      "target": "Spoon"
+    },
+    {
+      "word": "Bralvex",
+      "target": "Rabbit"
+    },
+    {
+      "word": "Quindleth",
+      "target": "Forest"
+    },
+    {
+      "word": "Sorvatek",
+      "target": "Piano"
+    },
+    {
+      "word": "Lemprax",
+      "target": "Castle"
+    },
+    {
+      "word": "Chavren",
+      "target": "Orange"
+    },
+    {
+      "word": "Yelvorn",
+      "target": "Ladder"
+    },
+    {
+      "word": "Grenduk",
+      "target": "Mirror"
+    },
+    {
+      "word": "Felnorix",
+      "target": "Garden"
+    },
+    {
+      "word": "Kazrith",
+      "target": "Turtle"
+    },
+    {
+      "word": "Vundrel",
+      "target": "Pillow"
+    },
+    {
+      "word": "Jexnar",
+      "target": "River"
+    },
+    {
+      "word": "Olpriven",
+      "target": "Anchor"
+    },
+    {
+      "word": "Durnavel",
+      "target": "Jacket"
+    },
+    {
+      "word": "Zembor",
+      "target": "Violin"
+    },
+    {
+      "word": "Thavril",
+      "target": "Bottle"
+    },
+    {
+      "word": "Renkath",
+      "target": "Lantern"
+    },
+    {
+      "word": "Moxerin",
+      "target": "Falcon"
+    },
+    {
+      "word": "Plendak",
+      "target": "Kitchen"
+    },
+    {
+      "word": "Weskul",
+      "target": "Carpet"
+    },
+    {
+      "word": "Hurnavi",
+      "target": "Diamond"
+    },
+    {
+      "word": "Krelvath",
+      "target": "Bridge"
+    },
+    {
+      "word": "Nivrax",
+      "target": "Compass"
+    },
+    {
+      "word": "Sernulik",
+      "target": "Meadow"
+    }
+  ],
+  "binary_labels": [
+    "A",
+    "B",
+    "B",
+    "A",
+    "A",
+    "B",
+    "A",
+    "B"
+  ]
+}
