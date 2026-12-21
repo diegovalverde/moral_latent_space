@@ -1,0 +1,8 @@
+.venv/
+.venv-mlx/
+__pycache__/
+*.egg-info/
+data/canonical/
+data/mlx/
+runs/
+models/

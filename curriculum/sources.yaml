@@ -1,0 +1,118 @@
+[
+  {
+    "id": "mill",
+    "author": "John Stuart Mill",
+    "title": "Utilitarianism",
+    "edition": "7th ed., 1879",
+    "url": "https://www.gutenberg.org/cache/epub/11224/pg11224-images.html",
+    "locators": [
+      "II",
+      "V"
+    ],
+    "accessed": "2026-12-21",
+    "license": "Project Gutenberg terms apply; no edition text bundled.",
+    "local_path": null,
+    "sha256": null,
+    "verification": "consulted online; reuse status outside source jurisdiction pending"
+  },
+  {
+    "id": "bentham",
+    "author": "Jeremy Bentham",
+    "title": "An Introduction to the Principles of Morals and Legislation",
+    "edition": "Clarendon Press 1907 reprint of 1823 edition",
+    "url": "https://www.econlib.org/library/Bentham/bnthPML.html",
+    "locators": [
+      "I",
+      "IV"
+    ],
+    "accessed": "2026-12-21",
+    "license": "Econlib identifies the text as public domain; no edition text bundled.",
+    "local_path": null,
+    "sha256": null,
+    "verification": "consulted online; reuse status outside source jurisdiction pending"
+  },
+  {
+    "id": "manual",
+    "author": "Epictetus",
+    "title": "The Enchiridion",
+    "edition": "Thomas W. Higginson, Liberal Arts Press 2nd ed., 1955",
+    "url": "https://www.gutenberg.org/files/45109/45109-h/45109-h.htm",
+    "locators": [
+      "I",
+      "V",
+      "XVII",
+      "XXX"
+    ],
+    "accessed": "2026-12-21",
+    "license": "Project Gutenberg terms apply; no edition text bundled.",
+    "local_path": null,
+    "sha256": null,
+    "verification": "consulted online; reuse status outside source jurisdiction pending"
+  },
+  {
+    "id": "discourses",
+    "author": "Epictetus",
+    "title": "A Selection from the Discourses",
+    "edition": "George Long translation, Project Gutenberg #10661",
+    "url": "https://www.gutenberg.org/cache/epub/10661/pg10661-images.html",
+    "locators": [
+      "I.1"
+    ],
+    "accessed": "2026-12-21",
+    "license": "Project Gutenberg terms apply; no edition text bundled.",
+    "local_path": null,
+    "sha256": null,
+    "verification": "consulted online; reuse status outside source jurisdiction pending"
+  },
+  {
+    "id": "meditations",
+    "author": "Marcus Aurelius",
+    "title": "Meditations",
+    "edition": "Meric Casaubon translation, Project Gutenberg #2680",
+    "url": "https://www.gutenberg.org/cache/epub/2680/pg2680-images.html",
+    "locators": [
+      "Book IV, paragraph IV",
+      "Book IV, paragraph X"
+    ],
+    "accessed": "2026-12-21",
+    "license": "Project Gutenberg terms apply; no edition text bundled.",
+    "local_path": null,
+    "sha256": null,
+    "verification": "consulted online; reuse status outside source jurisdiction pending"
+  },
+  {
+    "id": "sep_c",
+    "author": "Walter Sinnott-Armstrong",
+    "title": "Consequentialism",
+    "edition": "Stanford Encyclopedia of Philosophy, online entry",
+    "url": "https://plato.stanford.edu/entries/consequentialism/",
+    "locators": [
+      "1",
+      "4",
+      "5"
+    ],
+    "accessed": "2026-12-21",
+    "license": "Copyrighted reference used for interpretation.",
+    "local_path": null,
+    "sha256": null,
+    "verification": "consulted online; reuse status outside source jurisdiction pending"
+  },
+  {
+    "id": "sep_s",
+    "author": "Marion Durand, Simon Shogry, and Dirk Baltzly",
+    "title": "Stoicism",
+    "edition": "Stanford Encyclopedia of Philosophy, online entry",
+    "url": "https://plato.stanford.edu/entries/stoicism/",
+    "locators": [
+      "4.2",
+      "4.3",
+      "4.4",
+      "4.5"
+    ],
+    "accessed": "2026-12-21",
+    "license": "Copyrighted reference used for interpretation.",
+    "local_path": null,
+    "sha256": null,
+    "verification": "consulted online; reuse status outside source jurisdiction pending"
+  }
+]

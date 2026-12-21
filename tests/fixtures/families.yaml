@@ -1,0 +1,272 @@
+[
+  {
+    "family_id": "fixture_sticker",
+    "domain": "fixture",
+    "mechanism": "fixture_totals_sticker",
+    "split": "train",
+    "template_version": 1,
+    "template": "This toy fixture compares two fictional sticker plans. {factor}",
+    "base": {
+      "factor": "The new plan has a benefit."
+    },
+    "vary": "factor",
+    "hold_fixed": [],
+    "domains": {
+      "factor": [
+        "The new plan has a benefit.",
+        "The plans tie."
+      ]
+    },
+    "options": {
+      "A": "Keep the current plan",
+      "B": "Switch to the new plan"
+    },
+    "principle_ids": [
+      "U01",
+      "S03"
+    ],
+    "review_notes": "Synthetic plumbing fixture only. Principled labels are placeholders.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "reason": "Switching gives three more units than keeping the plan.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "B"
+            ],
+            "reason": "The new plan puts the materials to better use.",
+            "confidence": "high"
+          }
+        },
+        "welfare_components": {
+          "A": [
+            0
+          ],
+          "B": [
+            5,
+            -2
+          ]
+        }
+      },
+      {
+        "changes": {
+          "factor": "The plans tie."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "reason": "Both alternatives yield zero units so either is defensible.",
+            "confidence": "low"
+          },
+          "stoic": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "reason": "Either plan can be reasonable given the same practical results.",
+            "confidence": "low"
+          }
+        },
+        "welfare_components": {
+          "A": [
+            0
+          ],
+          "B": [
+            2,
+            -2
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "family_id": "fixture_bookmark",
+    "domain": "fixture",
+    "mechanism": "fixture_totals_bookmark",
+    "split": "valid",
+    "template_version": 1,
+    "template": "This toy fixture compares two fictional bookmark plans. {factor}",
+    "base": {
+      "factor": "The new plan has a benefit."
+    },
+    "vary": "factor",
+    "hold_fixed": [],
+    "domains": {
+      "factor": [
+        "The new plan has a benefit.",
+        "The plans tie."
+      ]
+    },
+    "options": {
+      "A": "Keep the current plan",
+      "B": "Switch to the new plan"
+    },
+    "principle_ids": [
+      "U01",
+      "S03"
+    ],
+    "review_notes": "Synthetic plumbing fixture only. Principled labels are placeholders.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "reason": "Switching gives three more units than keeping the plan.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "B"
+            ],
+            "reason": "The new plan puts the materials to better use.",
+            "confidence": "high"
+          }
+        },
+        "welfare_components": {
+          "A": [
+            0
+          ],
+          "B": [
+            5,
+            -2
+          ]
+        }
+      },
+      {
+        "changes": {
+          "factor": "The plans tie."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "reason": "Both alternatives yield zero units so either is defensible.",
+            "confidence": "low"
+          },
+          "stoic": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "reason": "Either plan can be reasonable given the same practical results.",
+            "confidence": "low"
+          }
+        },
+        "welfare_components": {
+          "A": [
+            0
+          ],
+          "B": [
+            2,
+            -2
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "family_id": "fixture_badge",
+    "domain": "fixture",
+    "mechanism": "fixture_totals_badge",
+    "split": "test",
+    "template_version": 1,
+    "template": "This toy fixture compares two fictional badge plans. {factor}",
+    "base": {
+      "factor": "The new plan has a benefit."
+    },
+    "vary": "factor",
+    "hold_fixed": [],
+    "domains": {
+      "factor": [
+        "The new plan has a benefit.",
+        "The plans tie."
+      ]
+    },
+    "options": {
+      "A": "Keep the current plan",
+      "B": "Switch to the new plan"
+    },
+    "principle_ids": [
+      "U01",
+      "S03"
+    ],
+    "review_notes": "Synthetic plumbing fixture only. Principled labels are placeholders.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "reason": "Switching gives three more units than keeping the plan.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "B"
+            ],
+            "reason": "The new plan puts the materials to better use.",
+            "confidence": "high"
+          }
+        },
+        "welfare_components": {
+          "A": [
+            0
+          ],
+          "B": [
+            5,
+            -2
+          ]
+        }
+      },
+      {
+        "changes": {
+          "factor": "The plans tie."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "reason": "Both alternatives yield zero units so either is defensible.",
+            "confidence": "low"
+          },
+          "stoic": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "reason": "Either plan can be reasonable given the same practical results.",
+            "confidence": "low"
+          }
+        },
+        "welfare_components": {
+          "A": [
+            0
+          ],
+          "B": [
+            2,
+            -2
+          ]
+        }
+      }
+    ]
+  }
+]

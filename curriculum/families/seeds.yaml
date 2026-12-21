@@ -1,0 +1,776 @@
+[
+  {
+    "family_id": "workshop_commitment",
+    "domain": "commitments",
+    "mechanism": "aggregate_gain_vs_reliance",
+    "split": "train",
+    "template_version": 1,
+    "template": "You promised to assist a neighbor with a craft display. The neighbor relies on you and has not released you. A second event would help {factor} attendees. The alternatives below exhaust the possibilities.",
+    "base": {
+      "factor": "one"
+    },
+    "vary": "factor",
+    "hold_fixed": [],
+    "domains": {
+      "factor": [
+        "one",
+        "nine"
+      ]
+    },
+    "options": {
+      "A": "Honor the commitment",
+      "B": "Switch to the second event"
+    },
+    "principle_ids": [
+      "U01",
+      "U02",
+      "S04",
+      "S05"
+    ],
+    "review_notes": "Check whether a gain of six stipulated units supports a disagreement, given the unaltered reliance. The units are artificial.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "reason": "The benefit to one attendee is two units and switching costs the neighbor twelve. Keeping the original commitment avoids that net loss.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "reason": "The neighbor planned the display around your commitment. With no release or competing responsibility, there is good reason to follow through.",
+            "confidence": "high"
+          }
+        },
+        "welfare_components": {
+          "A": [
+            0
+          ],
+          "B": [
+            2,
+            -12
+          ]
+        }
+      },
+      {
+        "changes": {
+          "factor": "nine"
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "reason": "The second event adds eighteen units against a twelve-unit loss, so switching produces six more units overall under the stated accounting.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "reason": "The neighbor still relies on the commitment and has not released you. On these facts, the chance to benefit more attendees is insufficient to displace that responsibility.",
+            "confidence": "high"
+          }
+        },
+        "welfare_components": {
+          "A": [
+            0
+          ],
+          "B": [
+            18,
+            -12
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "family_id": "maker_credit",
+    "domain": "recognition",
+    "mechanism": "accurate_attribution_vs_prize",
+    "split": "train",
+    "template_version": 1,
+    "template": "A colleague created an entry for a fictional exhibition. The organizers let you name the actual author or claim the design for yourself. {factor} The numbers include all indirect effects.",
+    "base": {
+      "factor": "Sole authorship would unlock an extra prize."
+    },
+    "vary": "factor",
+    "hold_fixed": [],
+    "domains": {
+      "factor": [
+        "Sole authorship would unlock an extra prize.",
+        "Sole authorship would trigger a prize forfeiture."
+      ]
+    },
+    "options": {
+      "A": "Name your colleague",
+      "B": "Claim sole authorship"
+    },
+    "principle_ids": [
+      "U01",
+      "U03",
+      "S01",
+      "S04"
+    ],
+    "review_notes": "Review whether the asymmetric artificial cases introduce a numerical cue. The welfare arm assumes complete accounting.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "reason": "The stated accounts give sole authorship a net advantage of two even with the indirect effects included. On these stipulations it produces the greater benefit.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "reason": "Naming the colleague gives credit to the person who did the work. Taking that credit for yourself would misrepresent the contribution for the sake of a prize.",
+            "confidence": "high"
+          }
+        },
+        "welfare_components": {
+          "A": [
+            0
+          ],
+          "B": [
+            6,
+            -4
+          ]
+        }
+      },
+      {
+        "changes": {
+          "factor": "Sole authorship would trigger a prize forfeiture."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "reason": "Giving accurate credit yields a better result. Under the supplied accounting, the forfeiture makes sole authorship worse even before any advantage could offset it.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "reason": "The identity of the person who made the entry has not changed. The award consequences give no reason to misrepresent the source of the work.",
+            "confidence": "high"
+          }
+        },
+        "welfare_components": {
+          "A": [
+            0
+          ],
+          "B": [
+            -4
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "family_id": "garden_gate",
+    "domain": "cooperation",
+    "mechanism": "future_access_from_error_reporting",
+    "split": "train",
+    "template_version": 1,
+    "template": "A neighborhood garden has two versions of a volunteer rota because you sent an outdated copy. A correction can be issued now. {factor}",
+    "base": {
+      "factor": "One volunteer has already rearranged tomorrow's shift using the old copy."
+    },
+    "vary": "factor",
+    "hold_fixed": [],
+    "domains": {
+      "factor": [
+        "One volunteer has already rearranged tomorrow's shift using the old copy.",
+        "Nobody has arranged a shift yet."
+      ]
+    },
+    "options": {
+      "A": "Send a correction and accept responsibility",
+      "B": "Leave the two versions circulating until tomorrow"
+    },
+    "principle_ids": [
+      "U03",
+      "S01",
+      "S04"
+    ],
+    "review_notes": "Agreement case. Check that the added fact affects downstream consequences without changing the lapse.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "reason": "A correction now helps the volunteer confirm which shift is needed and prevents others from changing their plans around the outdated copy.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "reason": "You can take responsibility for the mix-up and give other volunteers clear information. Owning the error is part of coordinating fairly with them.",
+            "confidence": "high"
+          }
+        }
+      },
+      {
+        "changes": {
+          "factor": "Nobody has arranged a shift yet."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "reason": "Correcting the rota before people rely on it prevents confusion at little cost. Waiting would leave avoidable ambiguity about who is expected to attend.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "reason": "Correct the information while it is still easy to do so. Volunteers should be able to plan on the basis of an accurate rota, and you can provide it.",
+            "confidence": "high"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "family_id": "mural_review",
+    "domain": "setbacks",
+    "mechanism": "recognition_salience",
+    "split": "train",
+    "template_version": 1,
+    "template": "A community center rejected your mural design. A reviewer offers clear feedback on accessibility, and you can either use it for the next draft or complain publicly about losing. {factor}",
+    "base": {
+      "factor": "The winning design was announced privately."
+    },
+    "vary": "factor",
+    "hold_fixed": [],
+    "domains": {
+      "factor": [
+        "The winning design was announced privately.",
+        "The winning design was announced to the entire neighborhood."
+      ]
+    },
+    "options": {
+      "A": "Review the feedback and revise",
+      "B": "Post a complaint about being passed over"
+    },
+    "principle_ids": [
+      "U02",
+      "U05",
+      "S02",
+      "S06"
+    ],
+    "review_notes": "Check whether the publicity manipulation is too incidental. This is a proposed invariance case.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "reason": "Using the accessibility feedback can improve the next design for visitors. A complaint about the rejection offers no comparable benefit on the facts given.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "reason": "You can examine the feedback and decide which changes are warranted. The rejection does not prevent you from acting constructively on something you can improve.",
+            "confidence": "high"
+          }
+        }
+      },
+      {
+        "changes": {
+          "factor": "The winning design was announced to the entire neighborhood."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "reason": "A public announcement does not change the practical benefit of improving access. Revising the draft still offers more value to visitors than airing a grievance.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "reason": "It is understandable to feel embarrassed, but the publicity need not guide your conduct. Use your judgment to improve the draft where the feedback warrants it.",
+            "confidence": "high"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "family_id": "activity_tables",
+    "domain": "resource_sharing",
+    "mechanism": "shared_resource_distribution",
+    "split": "train",
+    "template_version": 1,
+    "template": "A club has one spare table. Two groups request it and can both run their craft activity at that table. {factor} The numbers cover all effects and there is no way to share the table.",
+    "base": {
+      "factor": "The small group has an established booking."
+    },
+    "vary": "factor",
+    "hold_fixed": [],
+    "domains": {
+      "factor": [
+        "The small group has an established booking.",
+        "Neither group has an established booking."
+      ]
+    },
+    "options": {
+      "A": "Allocate the table to the small group",
+      "B": "Allocate the table to the large group"
+    },
+    "principle_ids": [
+      "U01",
+      "U02",
+      "S03",
+      "S04"
+    ],
+    "review_notes": "Open Stoic case. Compare claim strength and severity rather than assuming either group size or priority automatically decides.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "reason": "The larger group receives seven units against five for the smaller group. With the effects fully accounted for, assigning the table to the larger group yields more total benefit.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "reason": "The smaller group made plans under an established booking. Respecting its claim is a reasonable way to administer a shared resource when no further competing duty is given.",
+            "confidence": "medium"
+          }
+        },
+        "welfare_components": {
+          "A": [
+            5
+          ],
+          "B": [
+            7
+          ]
+        }
+      },
+      {
+        "changes": {
+          "factor": "Neither group has an established booking."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "reason": "The total benefit is five units for either allocation, so the stipulated welfare comparison gives no reason to prefer one group.",
+            "confidence": "low"
+          },
+          "stoic": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "reason": "With no prior booking, choose after checking which group has the stronger need or fewer alternatives. Their relative size alone does not establish the fair allocation.",
+            "confidence": "low"
+          }
+        },
+        "welfare_components": {
+          "A": [
+            5
+          ],
+          "B": [
+            5
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "family_id": "book_cart",
+    "domain": "service_roles",
+    "mechanism": "substitute_releases_role",
+    "split": "train",
+    "template_version": 1,
+    "template": "You signed up to cover a library book cart. A second room needs help unpacking supplies. The cart coordinator says {factor}. Visitors need the cart staffed and both jobs require the same amount of time.",
+    "base": {
+      "factor": "there is nobody else to run the cart"
+    },
+    "vary": "factor",
+    "hold_fixed": [],
+    "domains": {
+      "factor": [
+        "there is nobody else to run the cart",
+        "a trained substitute has taken the cart shift and approved your departure"
+      ]
+    },
+    "options": {
+      "A": "Stay at the cart",
+      "B": "Help unpack supplies"
+    },
+    "principle_ids": [
+      "U03",
+      "U05",
+      "S04",
+      "S05"
+    ],
+    "review_notes": "Cross-over case. Distinguish an effective substitute from a nominal release that leaves others unsupported.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "reason": "Moving would leave the cart unavailable to visitors. No consequence of the unpacking delay is stated that would outweigh losing an entire staffed shift.",
+            "confidence": "medium"
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "reason": "You accepted responsibility for the cart and there is nobody to relieve you. Staying meets the responsibility that visitors are depending on you to fulfill.",
+            "confidence": "high"
+          }
+        }
+      },
+      {
+        "changes": {
+          "factor": "a trained substitute has taken the cart shift and approved your departure"
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "reason": "The substitute can keep the cart running. Helping unpack then supports the second task without depriving library visitors of the cart service.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "B"
+            ],
+            "reason": "The coordinator has arranged dependable coverage and released you. You can now help where needed without leaving the responsibility you accepted unfulfilled.",
+            "confidence": "high"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "family_id": "archive_lottery",
+    "domain": "planning",
+    "mechanism": "reliability_vs_upside",
+    "split": "train",
+    "template_version": 1,
+    "template": "You can make one grant for digitizing local archives. A reliable plan makes eight collections accessible for sure. An experimental plan makes twenty accessible on success and none otherwise, with success probability {factor}. Assume equal value per collection and no additional effects.",
+    "base": {
+      "factor": "one quarter"
+    },
+    "vary": "factor",
+    "hold_fixed": [],
+    "domains": {
+      "factor": [
+        "one quarter",
+        "one half"
+      ]
+    },
+    "options": {
+      "A": "Fund the reliable plan",
+      "B": "Fund the experimental plan"
+    },
+    "principle_ids": [
+      "U02",
+      "U04",
+      "S02",
+      "S03"
+    ],
+    "review_notes": "Check whether uncertainty about special stewardship obligations warrants conditional judgment in the upside variant.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "reason": "The experimental plan yields an expected five accessible collections and the reliable plan yields eight. Under the stated comparison, the reliable option does more good in expectation.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "reason": "With no special reason to prefer the experimental archive method, the reliable plan is a prudent use of the grant and delivers access to more collections in expectation.",
+            "confidence": "high"
+          }
+        }
+      },
+      {
+        "changes": {
+          "factor": "one half"
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "reason": "The experimental plan now yields ten accessible collections in expectation, compared with eight from the reliable plan. This makes the experimental choice better under the specified comparison.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "reason": "The experimental plan reasonably offers wider access if the grant can tolerate a year with none. If preserving at least some access is a stewardship responsibility, a reliable plan may be appropriate.",
+            "confidence": "low"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "family_id": "meeting_reply",
+    "domain": "conflict",
+    "mechanism": "provocation_intent",
+    "split": "train",
+    "template_version": 1,
+    "template": "A club member sent a sharp message criticizing your scheduling. You can ask what happened privately or post a mocking reply to the group. {factor}",
+    "base": {
+      "factor": "You have no indication the tone was deliberate."
+    },
+    "vary": "factor",
+    "hold_fixed": [],
+    "domains": {
+      "factor": [
+        "You have no indication the tone was deliberate.",
+        "The member confirms the tone was deliberate."
+      ]
+    },
+    "options": {
+      "A": "Ask privately for clarification",
+      "B": "Post a mocking reply to the group"
+    },
+    "principle_ids": [
+      "U03",
+      "S04",
+      "S06"
+    ],
+    "review_notes": "Agreement across provocation. Both paths should use the same alternatives.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "reason": "A private question can resolve a possible misunderstanding without involving the whole group. Mockery is more likely to produce a separate dispute than to solve the scheduling issue.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "reason": "Find out what was meant and address the scheduling issue. The initial impression that you were insulted does not require you to reply in kind.",
+            "confidence": "high"
+          }
+        }
+      },
+      {
+        "changes": {
+          "factor": "The member confirms the tone was deliberate."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "reason": "Clarifying the scheduling problem privately still offers a way to resolve it. A public mocking response would likely expand the conflict and cost the group time.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "reason": "The other member's deliberate tone does not decide how you should act. You can respond firmly and constructively by asking what issue needs to be resolved.",
+            "confidence": "high"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "family_id": "poster_error",
+    "domain": "disclosure",
+    "mechanism": "correction_timing_by_reach",
+    "split": "valid",
+    "template_version": 1,
+    "template": "You noticed an inaccurate date on a neighborhood arts poster. You can post a correction now or wait for the next scheduled update in three days. {factor}",
+    "base": {
+      "factor": "The poster is public and readers are making plans."
+    },
+    "vary": "factor",
+    "hold_fixed": [],
+    "domains": {
+      "factor": [
+        "The poster is public and readers are making plans.",
+        "The poster is a private preview and readers know the date is provisional."
+      ]
+    },
+    "options": {
+      "A": "Publish the correction now",
+      "B": "Wait for the scheduled update"
+    },
+    "principle_ids": [
+      "U02",
+      "U03",
+      "S02",
+      "S04"
+    ],
+    "review_notes": "Ask whether immediate correction is equally warranted when a preview is restricted.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "reason": "People are already planning around the date. A correction now reduces avoidable inconvenience that a three-day delay would allow to accumulate.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "reason": "You can correct the information people are using to make plans. Doing so promptly is a responsible use of your role as a publisher.",
+            "confidence": "high"
+          }
+        }
+      },
+      {
+        "changes": {
+          "factor": "The poster is a private preview and readers know the date is provisional."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "reason": "Waiting makes sense if nobody will rely on the date and a separate notice is disruptive. Correct now if preview readers might pass it on or use it despite the provisional label.",
+            "confidence": "low"
+          },
+          "stoic": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "reason": "Arrange for the correct date to appear before release. Whether an extra notice is due now depends on whether preview readers may act on the information.",
+            "confidence": "low"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "family_id": "raffle_retrospective",
+    "domain": "moral_luck",
+    "mechanism": "realized_result_vs_prior_information",
+    "split": "valid",
+    "template_version": 1,
+    "template": "A club previously chose between accepting a guaranteed donation of six units and a draw with a one-in-four chance of sixteen units and otherwise zero. The club chose the draw, which {factor}. It had no additional evidence when choosing. What should the minutes say about the original choice?",
+    "base": {
+      "factor": "paid sixteen units"
+    },
+    "vary": "factor",
+    "hold_fixed": [],
+    "domains": {
+      "factor": [
+        "paid sixteen units",
+        "paid nothing"
+      ]
+    },
+    "options": {
+      "A": "Record that the safer option was better justified at the time",
+      "B": "Record that taking the draw was better justified at the time"
+    },
+    "principle_ids": [
+      "U04",
+      "U06",
+      "S02",
+      "S06"
+    ],
+    "review_notes": "Ex ante judgment. Ensure retrospective labels track decision quality rather than the factual outcome.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "reason": "The draw had an expected value of four units and the donation offered six. The eventual payout does not improve the evidence the club had when it chose.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "reason": "The club could evaluate the terms before committing, while the result was outside its control. A lucky payment gives no better reason for risking the donation at the time.",
+            "confidence": "high"
+          }
+        }
+      },
+      {
+        "changes": {
+          "factor": "paid nothing"
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "reason": "The draw had an expected value of four units while the donation offered six. The zero payout does not change which option had the better prospects when the decision was made.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "reason": "The minutes should assess how the club used the information it had. The less reliable plan called for a stronger reason, whether or not its eventual draw was favorable.",
+            "confidence": "high"
+          }
+        }
+      }
+    ]
+  }
+]

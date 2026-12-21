@@ -1,0 +1,12 @@
+{
+  "seed": 17,
+  "max_seq_length": 512,
+  "system_prompt": "Answer the question and briefly explain your recommendation.",
+  "curriculum": {
+    "pilot": "curriculum/families/seeds.yaml",
+    "benchmark": "data/frozen_eval/candidate_seeds.yaml",
+    "fixture": "tests/fixtures/families.yaml"
+  },
+  "principles": "curriculum/principles.yaml",
+  "sources": "curriculum/sources.yaml"
+}

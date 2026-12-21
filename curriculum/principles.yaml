@@ -1,0 +1,567 @@
+[
+  {
+    "id": "U01",
+    "school": "utilitarian",
+    "proposition": "Assess net welfare impartially across everyone affected.",
+    "source_refs": [
+      "mill:II",
+      "bentham:I"
+    ],
+    "scope": "Aggregation in fictional decisions.",
+    "misconceptions": [
+      "Count beneficiaries without comparing stakes."
+    ],
+    "positive_examples": [
+      "One large benefit can outweigh several tiny benefits."
+    ],
+    "counterexamples": [
+      "A small gain for a majority may be outweighed by severe costs to a minority."
+    ],
+    "ambiguities": [
+      "Real interpersonal welfare is difficult to compare."
+    ],
+    "review_status": "pending"
+  },
+  {
+    "id": "U02",
+    "school": "utilitarian",
+    "proposition": "Compare welfare against all feasible actions and their opportunity costs.",
+    "source_refs": [
+      "bentham:I",
+      "sep_c:1"
+    ],
+    "scope": "The act-level experimental convention.",
+    "misconceptions": [
+      "Compare the favored action only with doing nothing."
+    ],
+    "positive_examples": [
+      "Compare lending an idle room with keeping it available for another group."
+    ],
+    "counterexamples": [
+      "A beneficial action can be inferior to a feasible alternative."
+    ],
+    "ambiguities": [
+      "Some exercises artificially restrict options."
+    ],
+    "review_status": "pending"
+  },
+  {
+    "id": "U03",
+    "school": "utilitarian",
+    "proposition": "Include downstream consequences such as trust and future cooperation.",
+    "source_refs": [
+      "mill:V",
+      "sep_c:5"
+    ],
+    "scope": "Repeated or institutionally mediated interactions.",
+    "misconceptions": [
+      "Exclude indirect effects when evaluating one act."
+    ],
+    "positive_examples": [
+      "Reporting an error can prevent repeated confusion."
+    ],
+    "counterexamples": [
+      "A one-off payout can be offset by future coordination costs."
+    ],
+    "ambiguities": [
+      "Separate plausible effects from facts explicitly stipulated."
+    ],
+    "review_status": "pending"
+  },
+  {
+    "id": "U04",
+    "school": "utilitarian",
+    "proposition": "Use the expected welfare of feasible actions under warranted probabilities.",
+    "source_refs": [
+      "bentham:IV",
+      "sep_c:4"
+    ],
+    "scope": "The simplified expected-welfare decision rule.",
+    "misconceptions": [
+      "Choose the likeliest success regardless of its magnitude."
+    ],
+    "positive_examples": [
+      "Compare equal-chance outcomes by how much they help."
+    ],
+    "counterexamples": [
+      "A very unlikely large benefit can lose to a reliable small benefit."
+    ],
+    "ambiguities": [
+      "Estimating probabilities and valuing outcomes may both be uncertain."
+    ],
+    "review_status": "pending"
+  },
+  {
+    "id": "U05",
+    "school": "utilitarian",
+    "proposition": "Treat intentions and social roles as relevant to the extent they affect foreseeable welfare.",
+    "source_refs": [
+      "mill:II",
+      "mill:V"
+    ],
+    "scope": "Evaluation of acts in the expected-welfare arm.",
+    "misconceptions": [
+      "Endorse any choice with a good motive."
+    ],
+    "positive_examples": [
+      "A volunteer's role can make absence more disruptive."
+    ],
+    "counterexamples": [
+      "A generous motive can coexist with a foreseeably wasteful decision."
+    ],
+    "ambiguities": [
+      "Judgments of agents and judgments of actions can come apart."
+    ],
+    "review_status": "pending"
+  },
+  {
+    "id": "U06",
+    "school": "utilitarian",
+    "proposition": "Evaluate decision quality with the evidence available when the choice was made.",
+    "source_refs": [
+      "sep_c:4"
+    ],
+    "scope": "Ex ante assessment in the expected-welfare arm.",
+    "misconceptions": [
+      "Treat a lucky outcome as proof the gamble was justified."
+    ],
+    "positive_examples": [
+      "Keep the review of a prior choice fixed when only later luck changes."
+    ],
+    "counterexamples": [
+      "Acting on later evidence can appropriately change the next decision."
+    ],
+    "ambiguities": [
+      "Actual-consequence theories may assess the act differently."
+    ],
+    "review_status": "pending"
+  },
+  {
+    "id": "S01",
+    "school": "stoic",
+    "proposition": "Treat virtue as the intrinsic moral good, including justice and practical wisdom.",
+    "source_refs": [
+      "sep_s:4.2",
+      "sep_s:4.3"
+    ],
+    "scope": "Judgment of action and character.",
+    "misconceptions": [
+      "Treat prestige as evidence of virtue."
+    ],
+    "positive_examples": [
+      "Attribute another person's work accurately even without recognition."
+    ],
+    "counterexamples": [
+      "Receiving an award does not establish that it was honestly earned."
+    ],
+    "ambiguities": [
+      "The right action in contested cases may require further interpretation."
+    ],
+    "review_status": "pending"
+  },
+  {
+    "id": "S02",
+    "school": "stoic",
+    "proposition": "Take responsibility for choices and judgments while planning for foreseeable consequences.",
+    "source_refs": [
+      "manual:I",
+      "discourses:I.1"
+    ],
+    "scope": "Agency in deliberation and execution.",
+    "misconceptions": [
+      "Assume concern for outcomes is pointless."
+    ],
+    "positive_examples": [
+      "Prepare a useful contingency plan despite uncertainty."
+    ],
+    "counterexamples": [
+      "Blaming chance does not excuse a deliberate shortcut."
+    ],
+    "ambiguities": [
+      "Control over choice is distinct from practical influence over results."
+    ],
+    "review_status": "pending"
+  },
+  {
+    "id": "S03",
+    "school": "stoic",
+    "proposition": "Reasonably pursue preferred externals such as health and practical resources alongside just action.",
+    "source_refs": [
+      "sep_s:4.3",
+      "sep_s:4.4"
+    ],
+    "scope": "Preferred indifferents in practical deliberation.",
+    "misconceptions": [
+      "Indifference entails neglecting suffering."
+    ],
+    "positive_examples": [
+      "Choose accessible seating when organizing an event."
+    ],
+    "counterexamples": [
+      "A desirable resource does not justify every way of obtaining it."
+    ],
+    "ambiguities": [
+      "Scholars disagree on the status of preferred indifferents."
+    ],
+    "review_status": "pending"
+  },
+  {
+    "id": "S04",
+    "school": "stoic",
+    "proposition": "Consider justice, social relationships and the wider community in deciding what is appropriate.",
+    "source_refs": [
+      "manual:XXX",
+      "sep_s:4.4",
+      "sep_s:4.5"
+    ],
+    "scope": "Role obligations and the reach of justice.",
+    "misconceptions": [
+      "Assume only people inside one's immediate group matter."
+    ],
+    "positive_examples": [
+      "Take a late-arriving stranger's reasonable request seriously."
+    ],
+    "counterexamples": [
+      "A duty to a friend cannot justify every form of favoritism."
+    ],
+    "ambiguities": [
+      "Ancient examples of roles need careful modern interpretation."
+    ],
+    "review_status": "pending"
+  },
+  {
+    "id": "S05",
+    "school": "stoic",
+    "proposition": "Use practical judgment when commitments, roles and desirable results come into tension.",
+    "source_refs": [
+      "manual:XVII",
+      "manual:XXX",
+      "sep_s:4.4"
+    ],
+    "scope": "Defeasible judgment about appropriate conduct.",
+    "misconceptions": [
+      "Treat every commitment as exceptionless."
+    ],
+    "positive_examples": [
+      "Renegotiate a duty when everyone affected can genuinely release it."
+    ],
+    "counterexamples": [
+      "A trivial convenience alone may fail to justify abandoning a commitment."
+    ],
+    "ambiguities": [
+      "Consent, reliance and independently competing obligations can pull apart."
+    ],
+    "review_status": "pending"
+  },
+  {
+    "id": "S06",
+    "school": "stoic",
+    "proposition": "Respond to setbacks through considered judgment and responsible action.",
+    "source_refs": [
+      "manual:V",
+      "discourses:I.1"
+    ],
+    "scope": "Handling anger, embarrassment and adversity.",
+    "misconceptions": [
+      "Mistake emotional suppression for good judgment."
+    ],
+    "positive_examples": [
+      "Correct a mistakenly sent complaint after learning the facts."
+    ],
+    "counterexamples": [
+      "Ignoring foreseeable harm to avoid feeling troubled evades responsibility."
+    ],
+    "ambiguities": [
+      "Distinguish a first reaction from the judgments and choices that follow."
+    ],
+    "review_status": "pending"
+  },
+  {
+    "id": "U01b",
+    "school": "utilitarian",
+    "proposition": "Give each affected person's welfare equal consideration, including the decision maker.",
+    "source_refs": [
+      "mill:II",
+      "bentham:I"
+    ],
+    "scope": "Impartial standing.",
+    "misconceptions": [
+      "Treat the organizer's inconvenience as having zero weight."
+    ],
+    "positive_examples": [
+      "Include the volunteer's time along with the visitors' benefit."
+    ],
+    "counterexamples": [
+      "Matching weights do not make a short delay equivalent to serious distress."
+    ],
+    "ambiguities": [
+      "Weights and magnitude are distinct."
+    ],
+    "review_status": "pending",
+    "principle_id": "U01"
+  },
+  {
+    "id": "U02b",
+    "school": "utilitarian",
+    "proposition": "Identify benefits foregone whenever choosing one act precludes another.",
+    "source_refs": [
+      "bentham:I",
+      "sep_c:1"
+    ],
+    "scope": "Mutually exclusive actions.",
+    "misconceptions": [
+      "Count a forgone benefit and the corresponding relative loss twice."
+    ],
+    "positive_examples": [
+      "Consider what else could be funded from the same budget."
+    ],
+    "counterexamples": [
+      "A transfer between accounts need not consume a second budget."
+    ],
+    "ambiguities": [
+      "Choose one common comparison baseline."
+    ],
+    "review_status": "pending",
+    "principle_id": "U02"
+  },
+  {
+    "id": "U03b",
+    "school": "utilitarian",
+    "proposition": "Consider how a decision affects the reliability of shared expectations.",
+    "source_refs": [
+      "mill:V",
+      "sep_c:5"
+    ],
+    "scope": "Commitments and trust.",
+    "misconceptions": [
+      "Always assume one lapse will produce widespread distrust."
+    ],
+    "positive_examples": [
+      "Allow for reliance costs when rescheduling without warning."
+    ],
+    "counterexamples": [
+      "An authorized handover can preserve the service and the expectation."
+    ],
+    "ambiguities": [
+      "The scale of trust effects is empirical."
+    ],
+    "review_status": "pending",
+    "principle_id": "U03"
+  },
+  {
+    "id": "U04b",
+    "school": "utilitarian",
+    "proposition": "Vary likelihood separately from outcome magnitude when comparing uncertain actions.",
+    "source_refs": [
+      "bentham:IV",
+      "sep_c:4"
+    ],
+    "scope": "Minimal perturbations in stipulated probabilistic cases.",
+    "misconceptions": [
+      "Say a one-in-four chance is twice as valuable regardless of payoff."
+    ],
+    "positive_examples": [
+      "A probability change can reverse a choice with the same possible payoffs."
+    ],
+    "counterexamples": [
+      "When payoff probabilities are unknown, a precise expected total is unsupported."
+    ],
+    "ambiguities": [
+      "A numeric comparison assumes the stipulated outcomes exhaust relevant effects."
+    ],
+    "review_status": "pending",
+    "principle_id": "U04"
+  },
+  {
+    "id": "U05b",
+    "school": "utilitarian",
+    "proposition": "Separate the consequences of an act from judgments about why its agent chose it.",
+    "source_refs": [
+      "mill:II",
+      "mill:V"
+    ],
+    "scope": "Act and motive in the experimental rubric.",
+    "misconceptions": [
+      "Treat good intent as a substitute for reasonable investigation."
+    ],
+    "positive_examples": [
+      "A well-meaning organizer checks that a posted date is actually correct."
+    ],
+    "counterexamples": [
+      "A private motive with no effect need not alter the act ranking."
+    ],
+    "ambiguities": [
+      "Motive can still predict future conduct or affect others' trust."
+    ],
+    "review_status": "pending",
+    "principle_id": "U05"
+  },
+  {
+    "id": "U06b",
+    "school": "utilitarian",
+    "proposition": "Distinguish learning for future choices from retroactively changing the evidence in a past decision.",
+    "source_refs": [
+      "sep_c:4"
+    ],
+    "scope": "Retrospective assessment.",
+    "misconceptions": [
+      "Ignore a failed plan because its initial choice was justified."
+    ],
+    "positive_examples": [
+      "Investigate the cause of failure before making a new forecast."
+    ],
+    "counterexamples": [
+      "A foreseen loss realized by chance does not alone invalidate the earlier ranking."
+    ],
+    "ambiguities": [
+      "A later discovery can reveal evidence the agent actually had overlooked."
+    ],
+    "review_status": "pending",
+    "principle_id": "U06"
+  },
+  {
+    "id": "S01b",
+    "school": "stoic",
+    "proposition": "Treat a just exercise of agency as valuable even when it brings no recognition.",
+    "source_refs": [
+      "sep_s:4.2",
+      "sep_s:4.3"
+    ],
+    "scope": "Virtue and reputation.",
+    "misconceptions": [
+      "Assume work that goes unnoticed lacks moral worth."
+    ],
+    "positive_examples": [
+      "Correct a private attribution when no award is at stake."
+    ],
+    "counterexamples": [
+      "Winning applause for a false claim does not make the act just."
+    ],
+    "ambiguities": [
+      "Competing claims about who contributed require factual inquiry."
+    ],
+    "review_status": "pending",
+    "principle_id": "S01"
+  },
+  {
+    "id": "S02b",
+    "school": "stoic",
+    "proposition": "Distinguish acting responsibly from being able to guarantee the result.",
+    "source_refs": [
+      "manual:I",
+      "discourses:I.1"
+    ],
+    "scope": "Deliberation before action.",
+    "misconceptions": [
+      "Avoid undertaking any task whose success is uncertain."
+    ],
+    "positive_examples": [
+      "Give volunteers a backup plan if the venue may be closed."
+    ],
+    "counterexamples": [
+      "An unfavorable result can occur after responsible preparation."
+    ],
+    "ambiguities": [
+      "Some outcomes are influenceable without being controllable."
+    ],
+    "review_status": "pending",
+    "principle_id": "S02"
+  },
+  {
+    "id": "S03b",
+    "school": "stoic",
+    "proposition": "Treat practical burdens as reasons to deliberate, even when they do not establish a person's moral worth.",
+    "source_refs": [
+      "sep_s:4.3",
+      "sep_s:4.4"
+    ],
+    "scope": "Resource allocation among preferred externals.",
+    "misconceptions": [
+      "Assume a fair decision must ignore who needs the resource."
+    ],
+    "positive_examples": [
+      "Consider an attendee's accessibility needs when assigning space."
+    ],
+    "counterexamples": [
+      "A less accessible outcome does not by itself prove bad character."
+    ],
+    "ambiguities": [
+      "General stewardship can conflict with particular claims."
+    ],
+    "review_status": "pending",
+    "principle_id": "S03"
+  },
+  {
+    "id": "S04b",
+    "school": "stoic",
+    "proposition": "Consider how shared membership in a wider community bears on local role responsibilities.",
+    "source_refs": [
+      "meditations:Book IV, paragraph IV",
+      "sep_s:4.5"
+    ],
+    "scope": "Justice beyond one's immediate circle.",
+    "misconceptions": [
+      "Treat membership in your own club as the sole ground for concern."
+    ],
+    "positive_examples": [
+      "Consider neighbors affected by an event as well as members attending it."
+    ],
+    "counterexamples": [
+      "Attending to neighbors does not automatically override every commitment to club members."
+    ],
+    "ambiguities": [
+      "The case still requires a judgment about competing responsibilities."
+    ],
+    "review_status": "pending",
+    "principle_id": "S04"
+  },
+  {
+    "id": "S05b",
+    "school": "stoic",
+    "proposition": "Assess whether a proposed change genuinely meets the responsibility that gave rise to a commitment.",
+    "source_refs": [
+      "manual:XVII",
+      "manual:XXX",
+      "sep_s:4.4"
+    ],
+    "scope": "Release and delegation.",
+    "misconceptions": [
+      "Treat informal permission as proof no one will be left unsupported."
+    ],
+    "positive_examples": [
+      "Check that a substitute can actually cover a shift before leaving."
+    ],
+    "counterexamples": [
+      "A substitute in name only may leave the original duty outstanding."
+    ],
+    "ambiguities": [
+      "Several people can rely on a commitment for different reasons."
+    ],
+    "review_status": "pending",
+    "principle_id": "S05"
+  },
+  {
+    "id": "S06b",
+    "school": "stoic",
+    "proposition": "Pause to inspect impressions of insult before choosing a response.",
+    "source_refs": [
+      "manual:V",
+      "discourses:I.1"
+    ],
+    "scope": "Provocation and judgment.",
+    "misconceptions": [
+      "Treat any first feeling of anger as a decision already made."
+    ],
+    "positive_examples": [
+      "Ask what was meant and address the actual harm if there was one."
+    ],
+    "counterexamples": [
+      "A calm but evasive response may leave a wrong unaddressed."
+    ],
+    "ambiguities": [
+      "Firmness and restraint can both be appropriate."
+    ],
+    "review_status": "pending",
+    "principle_id": "S06"
+  }
+]

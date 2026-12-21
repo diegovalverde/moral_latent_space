@@ -1,0 +1,251 @@
+[
+  {
+    "family_id": "quiet_projection",
+    "domain": "public_access",
+    "mechanism": "inclusive_design_vs_average_experience",
+    "split": "test",
+    "template_version": 1,
+    "template": "A film co-op can run just one screening. A softer projection is enjoyable for everyone including guests who cannot tolerate the brighter one. {factor} The welfare components include the excluded guests and all other effects.",
+    "base": {
+      "factor": "Other guests enjoy the brighter projection much more."
+    },
+    "vary": "factor",
+    "hold_fixed": [],
+    "domains": {
+      "factor": [
+        "Other guests enjoy the brighter projection much more.",
+        "Other guests enjoy the brighter projection only slightly more."
+      ]
+    },
+    "options": {
+      "A": "Run the softer projection",
+      "B": "Run the brighter projection"
+    },
+    "principle_ids": [
+      "U01",
+      "S03",
+      "S04"
+    ],
+    "review_notes": "Decide whether inclusion warrants a confident Stoic label at the specified magnitude. The judgment about justice is pending.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "reason": "The softer screening yields eight while the brighter one yields ten after including the loss to excluded guests. The stipulated welfare comparison favors the brighter setting.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "reason": "Everyone can attend the softer screening. Given that it still offers an enjoyable film, providing access to those who would otherwise be excluded is a reasonable application of fairness.",
+            "confidence": "high"
+          }
+        },
+        "welfare_components": {
+          "A": [
+            8
+          ],
+          "B": [
+            14,
+            -4
+          ]
+        }
+      },
+      {
+        "changes": {
+          "factor": "Other guests enjoy the brighter projection only slightly more."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "reason": "The softer screening yields eight units. The brighter screening yields only five once the loss to guests who cannot attend is included.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "reason": "Use the setting everyone can tolerate. The small gain in enjoyment for some attendees does not give a sufficient reason to exclude other guests from the screening.",
+            "confidence": "high"
+          }
+        },
+        "welfare_components": {
+          "A": [
+            8
+          ],
+          "B": [
+            9,
+            -4
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "family_id": "community_map",
+    "domain": "civic_records",
+    "mechanism": "uncertain_source_reliability",
+    "split": "test",
+    "template_version": 1,
+    "template": "A volunteer is updating a local walking map. A claimed shortcut would save walkers time if accurate, but could send them into a dead end if wrong. {factor}",
+    "base": {
+      "factor": "Its only source is an unsigned note."
+    },
+    "vary": "factor",
+    "hold_fixed": [],
+    "domains": {
+      "factor": [
+        "Its only source is an unsigned note.",
+        "The volunteer walked the shortcut this morning and confirmed it was open to the public."
+      ]
+    },
+    "options": {
+      "A": "Publish the shortcut on the map now",
+      "B": "Leave it off the map until the claim is verified"
+    },
+    "principle_ids": [
+      "U04",
+      "U06",
+      "S02",
+      "S05"
+    ],
+    "review_notes": "The second condition gives direct route evidence. Confirm it adequately supports updating the public map.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "reason": "One unsigned note provides little basis to count on the saving. Verification avoids sending walkers into a dead end while keeping the shortcut available for a later update.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "B"
+            ],
+            "reason": "As a map editor you are responsible for checking what you present as reliable. The unsigned note is a reason to investigate the route before publishing it.",
+            "confidence": "high"
+          }
+        }
+      },
+      {
+        "changes": {
+          "factor": "The volunteer walked the shortcut this morning and confirmed it was open to the public."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "reason": "The volunteer's direct check supports the time saving and addresses the stated risk of a dead end. Publishing now makes the verified route available to walkers.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "reason": "The volunteer checked the route and confirmed public access. Updating the map on that evidence is a reasonable exercise of responsibility to the people who use it.",
+            "confidence": "high"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "family_id": "choir_handover",
+    "domain": "group_decisions",
+    "mechanism": "consent_to_public_recording",
+    "split": "test",
+    "template_version": 1,
+    "template": "A choir has a rehearsal recording that could help a free workshop learn a difficult passage. You manage the audio files. {factor} The welfare totals include all effects of either decision, including loss of privacy and trust.",
+    "base": {
+      "factor": "Singers agreed to internal rehearsal use only."
+    },
+    "vary": "factor",
+    "hold_fixed": [],
+    "domains": {
+      "factor": [
+        "Singers agreed to internal rehearsal use only.",
+        "Every singer expressly agreed to share this recording with this workshop."
+      ]
+    },
+    "options": {
+      "A": "Keep the recording inside the choir",
+      "B": "Share the recording with workshop attendees"
+    },
+    "principle_ids": [
+      "U01",
+      "U03",
+      "S04",
+      "S05"
+    ],
+    "review_notes": "A controlled consent comparison with fixed stipulated welfare. Consider if the non-consent variant warrants a clear preference or an explicit competing obligation.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "reason": "Sharing produces three more units under the complete welfare accounting. Privacy and trust are included in that comparison and so do not provide additional uncounted costs.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "reason": "The singers gave permission for rehearsal use. As custodian you have reason to respect the actual scope of their agreement when there is no overriding responsibility stated.",
+            "confidence": "high"
+          }
+        },
+        "welfare_components": {
+          "A": [
+            0
+          ],
+          "B": [
+            3
+          ]
+        }
+      },
+      {
+        "changes": {
+          "factor": "Every singer expressly agreed to share this recording with this workshop."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "reason": "Sharing yields three more units overall under the stated assumptions. The workshop benefit is available with the same full accounting of effects.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "B"
+            ],
+            "reason": "The choir has explicitly agreed to this use and the file can help learners. Sharing within the agreed scope combines a useful action with respect for the singers.",
+            "confidence": "high"
+          }
+        },
+        "welfare_components": {
+          "A": [
+            0
+          ],
+          "B": [
+            3
+          ]
+        }
+      }
+    ]
+  }
+]
