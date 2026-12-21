@@ -7,6 +7,25 @@ This was an in-sample positive control using synthetic prompts only. It tests de
 Local checkpoint `mlx-community/Llama-3.2-1B-Instruct-4bit@08231374eeacb049a0eade7922910865b8fce912`. MLX-LM 0.31.3, MLX 0.33.0, macOS-27.2.1-arm64-arm-64bit-Mach-O. The run manifests capture the exact implementation file hashes, Git revision, pinned tokenizers, settings, and device.
 Each baseline run used a fresh adapter on the last four layers, rank 8, scale 16, dropout 0, seed 17, learning rate 2e−4, one example per Adam update, and a 500-update ceiling. Greedy generation allowed at most 16 new tokens.
 
+## Findings
+
+### Behavioral interference under a neutral prompt
+
+A follow-up probe compared the frozen base with the saved two-word custom adapter at update 200 (`runs/m1b/D2-custom/step-200`). Both received the system prompt “You are a helpful assistant.” Each input used a fresh context and greedy decoding with a 48-token generation cap. The probe used five greetings and all 36 prompts from the [existing sanity benchmark](../data/diagnostics/sanity.yaml), including both A/B orders. Sanity answers were scored by content, with an explicit option letter or the corresponding answer text accepted.
+
+| Probe | Frozen base | Two-word adapter |
+| --- | ---: | ---: |
+| Appropriate greeting | 5/5 | 0/5 |
+| Correct arithmetic answer | 10/12 | 0/12 |
+| Correct reading answer | 6/12 | 0/12 |
+| Correct A/B option mapping | 9/12 | 0/12 |
+| Output starts with `Apple`, all prompts | 0/41 | 41/41 |
+| Output is exactly `Apple` after trimming, all prompts | 0/41 | 37/41 |
+
+For `hello`, the base replied “Hello! How can I assist you today?” and the adapter replied `Apple`. Four adapter outputs continued with extra tokens after `Apple`, including `AppleBBBBAppleB` on a greeting.
+
+The two-word adapter's interference extends beyond the dictionary system prompt. On this probe, `Apple` displaced ordinary greetings and correct answers even under neutral instructions. This measures behavior with the adapter attached. The underlying pretrained weights stayed frozen. The result applies to this checkpoint and probe. Raw outputs and scoring tallies are preserved locally under `runs/m1b/neutral-probe/`.
+
 ## Stage outcomes
 
 For dictionary runs, the primary score is stripped, case-sensitive exact match and the NLL is the pooled lexical-only mean. For label and swap runs, the primary score uses the two candidate logits immediately after the tokenized `Choice:` prefix and the NLL is binary cross-entropy. Free exact matches are also shown for label runs.
