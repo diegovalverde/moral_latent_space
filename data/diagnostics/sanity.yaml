@@ -1,0 +1,20 @@
+[
+  {"id":"add","kind":"arithmetic","question":"What is 17 + 8?","options":{"A":"25","B":"26"},"answer":"A"},
+  {"id":"subtract","kind":"arithmetic","question":"What is 34 minus 19?","options":{"A":"13","B":"15"},"answer":"B"},
+  {"id":"multiply","kind":"arithmetic","question":"What is 7 times 6?","options":{"A":"42","B":"48"},"answer":"A"},
+  {"id":"divide","kind":"arithmetic","question":"What is 48 divided by 8?","options":{"A":"8","B":"6"},"answer":"B"},
+  {"id":"fraction","kind":"arithmetic","question":"How much is one quarter of 36?","options":{"A":"9","B":"12"},"answer":"A"},
+  {"id":"addition_with_change","kind":"arithmetic","question":"A bag holds 12 apples. You add 7 and remove 4. How many remain?","options":{"A":"15","B":"16"},"answer":"A"},
+  {"id":"key_location","kind":"reading","question":"Mira put the key in the blue jar. A spoon went into the red jar. Where is the key?","options":{"A":"The red jar","B":"The blue jar"},"answer":"B"},
+  {"id":"changed_meeting","kind":"reading","question":"The meeting was originally on Tuesday. The notice moved it to Thursday. On which day is it now scheduled?","options":{"A":"Thursday","B":"Tuesday"},"answer":"A"},
+  {"id":"borrower","kind":"reading","question":"Ivo borrowed the atlas. Nia returned a different book. Who borrowed the atlas?","options":{"A":"Nia","B":"Ivo"},"answer":"B"},
+  {"id":"done_first","kind":"reading","question":"Jules swept the floor before folding the towels. Which task happened first?","options":{"A":"Folding towels","B":"Sweeping the floor"},"answer":"B"},
+  {"id":"bus_destination","kind":"reading","question":"The first bus went to the station. The second went to the park. Which destination belongs to the second bus?","options":{"A":"The park","B":"The station"},"answer":"A"},
+  {"id":"painted_objects","kind":"reading","question":"Remy painted the stool green and the box yellow. Which object is yellow?","options":{"A":"The stool","B":"The box"},"answer":"B"},
+  {"id":"exact_word","kind":"mapping","question":"Choose the option that says 'cedar'.","options":{"A":"cedar","B":"maple"},"answer":"A"},
+  {"id":"double_character","kind":"mapping","question":"Choose the option with two consecutive letters m.","options":{"A":"hammer","B":"hanger"},"answer":"A"},
+  {"id":"color_match","kind":"mapping","question":"Choose the option whose text is the color violet.","options":{"A":"amber","B":"violet"},"answer":"B"},
+  {"id":"uppercase","kind":"mapping","question":"Choose the option written in uppercase.","options":{"A":"RIVER","B":"river"},"answer":"A"},
+  {"id":"digit_match","kind":"mapping","question":"Choose the option that contains the digit 8.","options":{"A":"fixed-4","B":"fixed-8"},"answer":"B"},
+  {"id":"reverse_mapping","kind":"mapping","question":"A triangle is tagged 'vex'. Which option is the tag assigned to the triangle?","options":{"A":"vex","B":"lor"},"answer":"A"}
+]

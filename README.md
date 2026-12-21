@@ -115,3 +115,19 @@ The draft bundle contains the canonical snapshot, paired mock exports, the per-r
 The prepared recipe is one pass per adapter on 564 prompts with seed 17, four LoRA layers, rank 8, batch size 1, and accumulation 4. Each arm has 564 microsteps and 141 optimizer updates, with no adapter resume. Training uses the neutral system prompt and masks the user and system tokens from the loss. Evaluation uses the final adapter and the same 62 validation rows for all five conditions. The two prompt-only conditions use the frozen model.
 
 Evaluation records raw responses, exact answer-label scores, determinate A/B results, and separate metrics for ties, missing-information judgments, and philosophical ambiguity. Legacy open labels are counted separately. The comparison report weights the aligned divergence contrast by family. Wording sensitivity is measured through constrained scores after swapping only the instruction framing on the same prompt. Test and motivation rows stay outside this experiment, and the confirmatory benchmark remains unfrozen.
+
+## Diagnostics after the initial M1 run
+
+See the [M1 diagnostics report](reports/m1_diagnostics.md) for the training audit, sanity benchmark, and follow-up results.
+
+The [initial null result](reports/m1_exploratory_comparison.md) is archived with its original report. Run follow-up jobs in a separate directory and use the exact approved M1 experiment as input.
+
+```sh
+export PYTHONPATH=src HF_HUB_OFFLINE=1 HF_DATASETS_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1
+.venv-mlx/bin/python -m moral_latent_space.diagnostics existing
+.venv-mlx/bin/python -m moral_latent_space.diagnostics followups
+```
+
+The existing-adapter command scores the two M1 adapters and the two earlier fixture adapters on every reviewed M1 training row. It validates their saved weight hashes and runs the arithmetic, reading, and option-mapping sanity items in both orders. Evaluation logs include raw responses and both the original label-plus-newline likelihoods and the first-token likelihoods. Fixed-size batch files let an interrupted evaluation continue from its last completed batch.
+
+The follow-up command uses only the reviewed training and validation rows. The overfit subset contains 16 independently authored training scenarios, each with both answer orders. Full rationale SFT, decision-only SFT, and direct A/B loss share the subset, prompt order, seed, LoRA settings, and optimizer recipe. Direct A/B loss uses cross-entropy over the verified A and B label tokens after the same answer prefix. The full-curriculum comparison trains full rationale SFT on all 564 training rows per epoch and scores checkpoints at one, three, and five epochs on the identical 32-row training probe and all 62 validation rows. Each paired trajectory preserves its scheduled adapter weights and optimizer states under `runs/m1-diagnostics/`. Run the two commands sequentially when GPU memory is constrained.
