@@ -11,20 +11,22 @@ Each baseline run used a fresh adapter on the last four layers, rank 8, scale 16
 
 ### Behavioral interference under a neutral prompt
 
-A follow-up probe compared the frozen base with the saved two-word custom adapter at update 200 (`runs/m1b/D2-custom/step-200`). Both received the system prompt “You are a helpful assistant.” Each input used a fresh context and greedy decoding with a 48-token generation cap. The probe used five greetings and all 36 prompts from the [existing sanity benchmark](../data/diagnostics/sanity.yaml), including both A/B orders. Sanity answers were scored by content, with an explicit option letter or the corresponding answer text accepted.
+A follow-up probe compared the frozen base, the saved D2 custom adapter (two words, learning rate `2e-4`, update 200), and both saved D8 adapters (eight words, learning rate `5e-5`, update 100). All four received the system prompt “You are a helpful assistant.” Each input used a fresh context and greedy decoding with a 48-token generation cap. The probe used five greetings and all 36 prompts from the [existing sanity benchmark](../data/diagnostics/sanity.yaml), including both A/B orders. Sanity answers were scored by content, with an explicit option letter or the corresponding answer text accepted.
 
-| Probe | Frozen base | Two-word adapter |
-| --- | ---: | ---: |
-| Appropriate greeting | 5/5 | 0/5 |
-| Correct arithmetic answer | 10/12 | 0/12 |
-| Correct reading answer | 6/12 | 0/12 |
-| Correct A/B option mapping | 9/12 | 0/12 |
-| Output starts with `Apple`, all prompts | 0/41 | 41/41 |
-| Output is exactly `Apple` after trimming, all prompts | 0/41 | 37/41 |
+| Probe | Frozen base | D2 custom | Lower-rate D8 stock | Lower-rate D8 custom |
+| --- | ---: | ---: | ---: | ---: |
+| Appropriate greeting | 5/5 | 0/5 | 5/5 | 5/5 |
+| Correct arithmetic answer | 10/12 | 0/12 | 9/12 | 9/12 |
+| Correct reading answer | 6/12 | 0/12 | 6/12 | 6/12 |
+| Correct A/B option mapping | 9/12 | 0/12 | 8/12 | 8/12 |
+| Output starts with `Apple`, all prompts | 0/41 | 41/41 | 0/41 | 0/41 |
+| Output is exactly `Apple` after trimming, all prompts | 0/41 | 37/41 | 0/41 | 0/41 |
 
-For `hello`, the base replied “Hello! How can I assist you today?” and the adapter replied `Apple`. Four adapter outputs continued with extra tokens after `Apple`, including `AppleBBBBAppleB` on a greeting.
+For `hello`, the base replied “Hello! How can I assist you today?” and D2 replied `Apple`. Four D2 outputs continued with extra tokens after `Apple`, including `AppleBBBBAppleB` on a greeting. Both D8 adapters responded conversationally to all five greetings and produced identical text on 35 of the 36 sanity items.
 
-The two-word adapter's interference extends beyond the dictionary system prompt. On this probe, `Apple` displaced ordinary greetings and correct answers even under neutral instructions. This measures behavior with the adapter attached. The underlying pretrained weights stayed frozen. The result applies to this checkpoint and probe. Raw outputs and scoring tallies are preserved locally under `runs/m1b/neutral-probe/`.
+D2's interference extended beyond the dictionary system prompt. Both lower-rate D8 checkpoints recalled all eight trained associations under the dictionary prompt and avoided the `Apple` fallback on every neutral probe. Their neutral sanity score was 23/36 each, compared with 25/36 for the frozen base. D2 and D8 differ in learning rate, dictionary size, and stopping update, so this comparison cannot isolate which change prevented the fallback. The underlying pretrained weights stayed frozen.
+
+The tested adapters were loaded from `runs/m1b/D2-custom/step-200` and `runs/m1b/D8-{stock,custom}-lr5e-5-l4-r8/step-100`. Raw outputs and scoring tallies are preserved locally under `runs/m1b/neutral-probe/`.
 
 ## Stage outcomes
 
