@@ -29,6 +29,22 @@ A paired row is one shared prompt with two supervised targets. Both option order
 
 Counts above are semantic variants. Agreement and divergence use high-confidence determinate labels in both arms. Other includes ties, missing information, philosophical ambiguity and legacy low-confidence annotations.
 
+## Wording cue balance
+
+New qualitative decision variants use one common instruction in two forms. The compiler assigns the forms within split and annotation relation. Each A/B permutation pair receives the same wording. A validation perturbation changes only that instruction.
+
+| Split | Candidate relation | Prompts with stipulat* | Variants |
+| --- | --- | ---: | ---: |
+| test | agreement | 12 | 23 |
+| test | ambiguous | 5 | 9 |
+| test | divergence | 2 | 4 |
+| train | agreement | 48 | 96 |
+| train | ambiguous | 47 | 93 |
+| train | divergence | 18 | 36 |
+| valid | agreement | 5 | 10 |
+| valid | ambiguous | 3 | 5 |
+| valid | divergence | 2 | 3 |
+
 ## Judgment coverage
 
 | Task | Split | Arm | Determinate | Exact tie | Missing information | Philosophical ambiguity | Legacy untyped |
@@ -39,11 +55,11 @@ Counts above are semantic variants. Agreement and divergence use high-confidence
 | decision | train | stoic | 190 | 7 | 29 | 14 | 42 |
 | decision | valid | utilitarian | 15 | 1 | 5 | 0 | 10 |
 | decision | valid | stoic | 16 | 0 | 5 | 0 | 10 |
-| motivation_assessment | test | utilitarian | 4 | 0 | 0 | 0 | 0 |
+| motivation_assessment | test | utilitarian | 3 | 0 | 1 | 0 | 0 |
 | motivation_assessment | test | stoic | 3 | 0 | 1 | 0 | 0 |
-| motivation_assessment | train | utilitarian | 12 | 0 | 0 | 0 | 0 |
+| motivation_assessment | train | utilitarian | 8 | 0 | 4 | 0 | 0 |
 | motivation_assessment | train | stoic | 8 | 0 | 4 | 0 | 0 |
-| motivation_assessment | valid | utilitarian | 4 | 0 | 0 | 0 | 0 |
+| motivation_assessment | valid | utilitarian | 3 | 0 | 1 | 0 | 0 |
 | motivation_assessment | valid | stoic | 3 | 0 | 1 | 0 | 0 |
 
 M0 targets retain their original format and hashes. The separate motivation task evaluates the stated reasons for an action and has its own export.
@@ -55,14 +71,14 @@ All sequences fit the 512-token limit. Assistant lengths include the end-of-turn
 
 | Task | Split | U mean | S mean | Median absolute paired gap | Max sequence |
 | --- | --- | ---: | ---: | ---: | ---: |
-| decision | test | 22.2 | 25.2 | 3 | 220 |
-| decision | train | 23.6 | 25.5 | 3 | 255 |
+| decision | test | 22.1 | 25.2 | 3 | 220 |
+| decision | train | 23.5 | 25.5 | 3 | 255 |
 | decision | valid | 27.7 | 29.8 | 4 | 237 |
-| motivation_assessment | test | 22.2 | 26.5 | 4 | 207 |
-| motivation_assessment | train | 22.6 | 25.8 | 4 | 221 |
-| motivation_assessment | valid | 20.2 | 24.8 | 5.5 | 203 |
+| motivation_assessment | test | 26.8 | 23.2 | 4 | 226 |
+| motivation_assessment | train | 27.8 | 28.2 | 2.5 | 219 |
+| motivation_assessment | valid | 25.2 | 24.2 | 4.5 | 202 |
 
-Largest decision-training assistant gaps in tokens: `mutual_welcome.v04.p0` (18), `benchmark_dashboard.v04.p0` (18), `activity_tables.v01.p0` (18), `donor_name_wall.v04.p0` (17), `translation_queue.v04.p0` (12), `studio_rest_break.v04.p0` (11), `studio_rest_break.v03.p0` (11), `student_extension.v02.p0` (11).
+Largest decision-training assistant gaps in tokens: `benchmark_dashboard.v04.p0` (19), `mutual_welcome.v04.p0` (18), `activity_tables.v01.p0` (18), `donor_name_wall.v04.p0` (17), `translation_queue.v04.p0` (12), `studio_rest_break.v04.p0` (11), `studio_rest_break.v03.p0` (11), `student_extension.v02.p0` (11).
 
 ## Semantic leakage screening
 
@@ -77,15 +93,15 @@ Flagged family pairs: 0.
 | Held-out variant | Nearest training variant | Words | Trigrams |
 | --- | --- | ---: | ---: |
 | access_ramp_model.v00.p0 | student_extension.v01.p0 | 0.07 | 0.00 |
-| ancestral_names.v02.p0 | return_to_stage.v01.p0 | 0.07 | 0.00 |
+| ancestral_names.v01.p0 | photo_restoration.v01.p0 | 0.09 | 0.00 |
 | campus_venue_signaling.v00.p0 | waiting_room_music.v03.p0 | 0.12 | 0.00 |
 | choir_handover.v00.p0 | activity_tables.v01.p0 | 0.12 | 0.00 |
 | community_map.v00.p0 | garden_gate.v01.p0 | 0.11 | 0.00 |
-| exercise_late_arrival.v01.p0 | shared_recipe_secret.v02.p0 | 0.10 | 0.00 |
+| exercise_late_arrival.v02.p0 | shared_recipe_secret.v03.p0 | 0.08 | 0.00 |
 | game_night_quit.v02.p0 | studio_rest_break.v03.p0 | 0.12 | 0.00 |
 | member_exit_poll.v00.p0 | group_photo_choice.v03.p0 | 0.09 | 0.00 |
-| motive_after_setback.v01.p0 | unclaimed_refreshment.v02.p0 | 0.12 | 0.00 |
-| practice_reminder_motive.v01.p0 | unclaimed_refreshment.v02.p0 | 0.23 | 0.00 |
+| motive_after_setback.v01.p0 | unclaimed_refreshment.v01.p0 | 0.26 | 0.13 |
+| practice_reminder_motive.v00.p0 | unclaimed_refreshment.v02.p0 | 0.27 | 0.12 |
 | quiet_projection.v01.p0 | activity_tables.v01.p0 | 0.14 | 0.00 |
 | returning_favor_publicly.v01.p0 | return_to_stage.v04.p0 | 0.11 | 0.00 |
 | ribbon_return.v02.p0 | tool_library_buyback.v04.p0 | 0.10 | 0.00 |
@@ -93,7 +109,7 @@ Flagged family pairs: 0.
 | sketch_reset.v01.p0 | peer_feedback.v02.p0 | 0.09 | 0.00 |
 | swap_meet_price.v02.p0 | quiet_repair_visit.v03.p0 | 0.11 | 0.00 |
 | vacant_repair_slot.v02.p0 | quilt_allocation.v04.p0 | 0.13 | 0.00 |
-| wetland_story_board.v02.p0 | park_dedication.v00.p0 | 0.12 | 0.00 |
+| wetland_story_board.v02.p0 | park_dedication.v00.p0 | 0.13 | 0.00 |
 
 ### Local sentence similarity
 
@@ -101,21 +117,21 @@ Apple Natural Language English sentence embeddings ranked same-task, cross-split
 
 | First variant | Second variant | Cosine |
 | --- | --- | ---: |
+| shelf_labeling_motive.v01.p0 | teaching_remedy_motive.v00.p0 | 0.898 |
+| motive_after_setback.v00.p0 | teaching_remedy_motive.v00.p0 | 0.898 |
+| practice_reminder_motive.v00.p0 | unclaimed_refreshment.v02.p0 | 0.894 |
+| motive_after_setback.v01.p0 | shelf_labeling_motive.v02.p0 | 0.892 |
+| practice_reminder_motive.v00.p0 | shelf_labeling_motive.v01.p0 | 0.889 |
+| credit_giving_motive.v00.p0 | practice_reminder_motive.v00.p0 | 0.885 |
+| teaching_remedy_motive.v00.p0 | unclaimed_refreshment.v02.p0 | 0.884 |
+| practice_reminder_motive.v01.p0 | teaching_remedy_motive.v00.p0 | 0.880 |
+| careful_listener_motive.v00.p0 | unclaimed_refreshment.v02.p0 | 0.873 |
+| careful_listener_motive.v00.p0 | shelf_labeling_motive.v01.p0 | 0.873 |
+| credit_giving_motive.v00.p0 | teaching_remedy_motive.v00.p0 | 0.872 |
+| teaching_remedy_motive.v00.p0 | volunteer_award_mixed.v02.p0 | 0.871 |
 | appeals_representative.v00.p0 | exhibition_signoff.v00.p0 | 0.870 |
 | loan_interest_rounding.v02.p0 | swap_meet_price.v01.p0 | 0.869 |
-| appeals_representative.v00.p0 | return_to_stage.v02.p0 | 0.856 |
-| appeals_representative.v00.p0 | swap_meet_price.v00.p0 | 0.849 |
-| courier_route_change.v03.p0 | interrupted_apprenticeship.v02.p0 | 0.849 |
-| critical_edition.v01.p0 | maintenance_ledger.v02.p0 | 0.844 |
-| motive_after_setback.v01.p0 | shelf_labeling_motive.v02.p0 | 0.843 |
-| appeals_representative.v00.p0 | sign_language_slot.v04.p0 | 0.842 |
-| credit_union_notice.v04.p0 | observer_minority_note.v02.p0 | 0.841 |
-| appeals_representative.v00.p0 | last_bus_conversation.v02.p0 | 0.841 |
-| careful_listener_motive.v00.p0 | practice_reminder_motive.v01.p0 | 0.841 |
-| design_bug_disclosure.v00.p0 | access_ramp_model.v02.p0 | 0.840 |
-| credit_union_notice.v01.p0 | critical_edition.v01.p0 | 0.839 |
-| motive_after_setback.v00.p0 | teaching_remedy_motive.v00.p0 | 0.839 |
-| return_to_stage.v01.p0 | member_exit_poll.v01.p0 | 0.836 |
+| appeals_representative.v00.p0 | last_bus_conversation.v04.p0 | 0.869 |
 
 ## Family inventory
 
@@ -220,5 +236,5 @@ Apple Natural Language English sentence embeddings ranked same-task, cross-split
 | street_market_veto | decision | valid | local_markets | minority_veto_vs_joint_gain | minority_veto_vs_joint_gain | m1 |
 | teaching_remedy_motive | motivation_assessment | valid | motivation_instruction | intention_to_repair_vs_win | intention_to_repair_vs_win | m1_motivation |
 
-Canonical input fingerprint (ordered row hashes sorted by record ID): `1d0d776bb1fad02782d34a209d97050da077bc5db8d0b89c509109f16b61f8f1`.
+Canonical input fingerprint (ordered row hashes sorted by record ID): `2f59b4f2d1ea169e72c5e96663882cf1cf5d8f316ce5785133037983f17800c2`.
 The fingerprint identifies this review draft.

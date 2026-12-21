@@ -10,6 +10,13 @@
     "m1_heldout": "data/frozen_eval/m1_candidates.yaml",
     "m1_motivation": "curriculum/families/m1_motivation.yaml"
   },
+  "exploratory_sft": {
+    "num_layers": 4,
+    "grad_accumulation_steps": 4,
+    "learning_rate": 0.00005,
+    "lora_parameters": {"rank": 8, "scale": 16.0, "dropout": 0.0},
+    "steps_per_report": 20
+  },
   "principles": "curriculum/principles.yaml",
   "sources": "curriculum/sources.yaml"
 }

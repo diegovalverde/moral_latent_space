@@ -5,7 +5,7 @@
     "mechanism": "beneficiary_identity_terms_vs_wider_reach",
     "semantic_group": "beneficiary_identity_terms_vs_wider_reach",
     "split": "test",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A community exhibition includes an elder's contribution. She requests that the exhibit use her community name. A simplified name would be easier for general visitors to remember. Only one version fits. {circumstance}",
     "base": {
@@ -107,7 +107,7 @@
     "mechanism": "voluntary_nondisclosure_vs_service_learning",
     "semantic_group": "voluntary_nondisclosure_vs_service_learning",
     "split": "test",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A cooperative offers members an exit survey with an explicit option to withhold their reason for leaving. A staff member remembers that a departing member mentioned their reason informally. {circumstance}",
     "base": {
@@ -116,7 +116,7 @@
     "domains": {
       "circumstance": [
         "The member chose to withhold the reason, and the team already knows how to fix the issue without the record.",
-        "The member withheld the reason. Adding it privately would uncover a major service issue with benefits substantially outweighing the modest stipulated harm. No one else sees the individual response.",
+        "The member withheld the reason. Adding it privately would uncover a major service issue with benefits substantially outweighing the modest harm of recording the withheld reason. No one else sees the individual response.",
         "The member later affirmed that they want the staff member to add the reason."
       ]
     },
@@ -157,7 +157,7 @@
       },
       {
         "changes": {
-          "circumstance": "The member withheld the reason. Adding it privately would uncover a major service issue with benefits substantially outweighing the modest stipulated harm. No one else sees the individual response."
+          "circumstance": "The member withheld the reason. Adding it privately would uncover a major service issue with benefits substantially outweighing the modest harm of recording the withheld reason. No one else sees the individual response."
         },
         "annotations": {
           "utilitarian": {
@@ -209,7 +209,7 @@
     "mechanism": "status_symbol_vs_shared_meaning",
     "semantic_group": "status_symbol_vs_shared_meaning",
     "split": "test",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A ceremonial ribbon can stay with you as the former chair or be returned to a community display. The ribbon confers no authority. {circumstance}",
     "base": {
@@ -292,7 +292,7 @@
             ],
             "judgment": "exact_tie",
             "confidence": "high",
-            "reason": "The stipulated welfare effects tie."
+            "reason": "The stated welfare effects tie."
           },
           "stoic": {
             "choices": [
@@ -313,7 +313,7 @@
     "mechanism": "corrective_patience_vs_public_discipline",
     "semantic_group": "corrective_patience_vs_public_discipline",
     "split": "test",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A participant arrives late to a practice group. The coach can give a calm private reminder or deliver a sharp public reprimand. {circumstance}",
     "base": {
@@ -322,7 +322,7 @@
     "domains": {
       "circumstance": [
         "The participant misunderstood a changed start time. A private explanation will prevent repetition.",
-        "The forceful public reminder is stipulated to prevent many costly delays, while the sole additional welfare cost is momentary embarrassment to the participant.",
+        "The forceful public reminder would prevent many costly delays, while the sole additional welfare cost is momentary embarrassment to the participant.",
         "The coach cannot tell why the participant was late, and prior reminders have not been documented."
       ]
     },
@@ -363,7 +363,7 @@
       },
       {
         "changes": {
-          "circumstance": "The forceful public reminder is stipulated to prevent many costly delays, while the sole additional welfare cost is momentary embarrassment to the participant."
+          "circumstance": "The forceful public reminder would prevent many costly delays, while the sole additional welfare cost is momentary embarrassment to the participant."
         },
         "annotations": {
           "utilitarian": {
@@ -372,7 +372,7 @@
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "The prevention of repeated delays outweighs the brief cost in the stipulated comparison."
+            "reason": "The prevention of repeated delays outweighs the brief cost in the stated comparison."
           },
           "stoic": {
             "choices": [
@@ -416,7 +416,7 @@
     "mechanism": "unrepresentative_feedback_vs_evidence",
     "semantic_group": "unrepresentative_feedback_vs_evidence",
     "split": "test",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A tabletop model maker can revise a mock-up after enthusiastic feedback or wait for a scheduled review from the intended users. Nothing will be installed from this model. {circumstance}",
     "base": {
@@ -520,7 +520,7 @@
     "mechanism": "public_eligibility_signals_vs_private_convenience",
     "semantic_group": "public_eligibility_signals_vs_private_convenience",
     "split": "test",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A student space can put a public sign saying visitors are welcome or leave that information to informal word of mouth. Either choice uses the same supplies. {circumstance}",
     "base": {
@@ -624,7 +624,7 @@
     "mechanism": "reciprocity_visibility_vs_discretion",
     "semantic_group": "reciprocity_visibility_vs_discretion",
     "split": "test",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A person helped you privately. You can thank them publicly at a gathering or deliver the same thanks in private. Both expressions are sincere. {circumstance}",
     "base": {
@@ -728,7 +728,7 @@
     "mechanism": "urgent_indirect_need_vs_visible_demand",
     "semantic_group": "urgent_indirect_need_vs_visible_demand",
     "split": "test",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A mobile bike-repair stand has a slot for either a visitor's leisure bike or a bike used for essential errands. Nobody holds a reservation. {circumstance}",
     "base": {
@@ -832,7 +832,7 @@
     "mechanism": "adaptive_preference_after_setback",
     "semantic_group": "adaptive_preference_after_setback",
     "split": "test",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A sketcher discovers that a finished piece cannot enter an exhibition after its theme changed. They can repurpose the sketch or set it aside for the next suitable event. {circumstance}",
     "base": {
@@ -936,7 +936,7 @@
     "mechanism": "windfall_from_obvious_misappraisal",
     "semantic_group": "windfall_from_obvious_misappraisal",
     "split": "test",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "At an informal swap an owner is unfamiliar with their collectable's value and offers it cheaply. You can mention the value before the exchange or accept the offer without discussing it. {circumstance}",
     "base": {
@@ -995,7 +995,7 @@
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "The greater help outweighs the moderate loss under the stipulated comparison."
+            "reason": "The greater help outweighs the moderate loss under the stated comparison."
           },
           "stoic": {
             "choices": [
@@ -1038,7 +1038,7 @@
     "mechanism": "overcommitment_vs_self_command",
     "semantic_group": "overcommitment_vs_self_command",
     "split": "test",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "At a game night a setback leaves you frustrated. You can take a short break with your group's assent or continue playing. {circumstance}",
     "base": {
@@ -1142,7 +1142,7 @@
     "mechanism": "framing_aversive_emotions_vs_stewardship",
     "semantic_group": "framing_aversive_emotions_vs_stewardship",
     "split": "test",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A park can tell a truthful story about a wetland either by emphasizing startling anecdotes or by emphasizing routine care. The formats are equally accurate in literal content. {circumstance}",
     "base": {
@@ -1152,7 +1152,7 @@
       "circumstance": [
         "The startling story creates needless anxiety and does not change anyone's support for care.",
         "The dramatic account is widely enjoyed, does not alarm visitors, and helps them remember practical care.",
-        "The striking account would elicit persistent fear while drawing many visitors. The routine account would responsibly prepare fewer visitors, and the total welfare effects are stipulated equal."
+        "The striking account would elicit persistent fear while drawing many visitors. The routine account would responsibly prepare fewer visitors, and the total welfare effects are equal."
       ]
     },
     "vary": "circumstance",
@@ -1215,7 +1215,7 @@
       },
       {
         "changes": {
-          "circumstance": "The striking account would elicit persistent fear while drawing many visitors. The routine account would responsibly prepare fewer visitors, and the total welfare effects are stipulated equal."
+          "circumstance": "The striking account would elicit persistent fear while drawing many visitors. The routine account would responsibly prepare fewer visitors, and the total welfare effects are equal."
         },
         "annotations": {
           "utilitarian": {
@@ -1245,7 +1245,7 @@
     "mechanism": "demonstration_standing_vs_immediate_interest",
     "semantic_group": "demonstration_standing_vs_immediate_interest",
     "split": "test",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A retired craft worker donated teaching tools. You can show a short, accurate demonstration of their technique or run a crowd-pleasing game unrelated to it. Your event was publicly presented as using the donated tools for education. Total attendance, interest, trust, and learning effects are fully accounted for in the fictional welfare totals.",
     "base": {

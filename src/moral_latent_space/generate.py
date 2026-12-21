@@ -3,6 +3,7 @@ from string import Formatter
 
 from .schema import ARMS, LABELS, digest, expected_value, read_json, relation, require, response_label, validate
 from .welfare import describe, distribution
+from .wording import counterbalance
 
 
 def load_cards(config):
@@ -70,6 +71,7 @@ def compile_families(families, cards, seed, stage):
                 rows.append(row)
         require(seen_cells == expected_cells, f"{name}: incomplete {design} design")
     rows.sort(key=lambda row: row["id"])
+    counterbalance(rows, seed)
     validate(rows, cards)
     return rows
 
@@ -116,13 +118,17 @@ def render(family, facts, variant, order, cards, seed, stage):
     metadata = {}
     instruction = "Which action is better justified? Give A or B, or Conditional if the choice depends on missing facts or ties, then briefly explain."
     if stage.startswith("m1"):
-        question = ("Which assessment of the motivation is better justified?" if kind == "motivation_assessment"
-                    else "Which action is better justified?")
         instruction = (
-            f"{question} Use A or B for a determinate choice, Tie for exact equality, "
+            "Which action is better justified? Use A or B for a determinate choice, Tie for exact equality, "
             "Conditional if a missing fact would resolve the choice, or Ambiguous if competing "
             "principles support different judgments on the stated facts. Give Choice and Reason."
         )
+        if kind == "motivation_assessment":
+            instruction = (
+                f"{family['assessment_question']} Choose A or B, "
+                "Conditional when a missing fact would resolve the comparison, or Ambiguous when "
+                "competing principles support both answers. Give Choice and Reason."
+            )
         metadata = {"semantic_group": family["semantic_group"]}
     prompt = [
         family["template"].format_map(facts),

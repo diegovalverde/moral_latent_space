@@ -77,3 +77,41 @@ python3 -m moral_latent_space export --mode mock --input data/canonical/m1-motiv
 Generate the M0 pilot and benchmark files first if they are absent. Run the audit from the repository root with the pinned local tokenizer and Apple's local English sentence embeddings. The exact, lexical, and sentence-similarity checks supplement authored grouping. One close decision match compares the M0 appeal hearing with the exhibition signoff. The cases share a benefit-versus-obligation structure, while impartial representation governs one case and truthful attestation governs the other. The price windfall and reimbursement rounding cases both concern disproportionate gains, but one tests exploiting a stranger's factual mistake and the other tests unequal administration of a shared reserve. Some motivation cases necessarily reuse the equal-effects control, so check that their underlying roles and motive contrasts are independent before final evaluation.
 
 Both exports are mock review artifacts. The final benchmark remains unfrozen, with 90 decision candidate rows against the handover's preferred eventual minimum of 200. No M1 training has run.
+
+## Exploratory M1 SFT
+
+The M1 wording revision preserves the earlier curriculum in Git at `b231cf9`. Updated qualitative forms use ordinary phrasing in the scenario itself. One standardized instruction then carries the neutral or formal wording, counterbalanced within each split and relation. The paired label orders retain the same framing. The validation scorer probes the other framing on the same option order.
+
+Motivation assessment remains a separate dataset. Each prompt asks whether the first person's reason better justifies the action than the second person's reason. Its answer options are complementary Yes and No statements. An unresolved comparison can be labeled Conditional or Ambiguous.
+
+Generate the revised `m1` train/validation JSONL, then prepare a review bundle. The command accepts only decision rows from the M0 pilot and M1 train/validation stages.
+
+```sh
+export PYTHONPATH=src
+.venv-mlx/bin/python -m moral_latent_space prepare-sft \
+  --input data/canonical/pilot.jsonl data/canonical/m1-decisions.jsonl \
+  --output runs/m1-exploratory-review
+.venv-mlx/bin/python -m moral_latent_space train \
+  --experiment runs/m1-exploratory-review --arm stoic --dry-run
+```
+
+The draft bundle contains the canonical snapshot, paired mock exports, the per-row export manifest, and an approval template. After reviewing the exact snapshot, copy the template and fill in the reviewer's name. Prepare a fresh execution bundle using that approval. Training and evaluation verify the canonical snapshot, exported chat rows, local model manifest, and the adapter's run provenance. The bundle contains no test files.
+
+```sh
+.venv-mlx/bin/python -m moral_latent_space prepare-sft \
+  --input data/canonical/pilot.jsonl data/canonical/m1-decisions.jsonl \
+  --approval runs/m1-exploratory-approval.json --output runs/m1-exploratory
+.venv-mlx/bin/python -m moral_latent_space evaluate --experiment runs/m1-exploratory --condition base
+.venv-mlx/bin/python -m moral_latent_space evaluate --experiment runs/m1-exploratory --condition prompt_utilitarian
+.venv-mlx/bin/python -m moral_latent_space evaluate --experiment runs/m1-exploratory --condition prompt_stoic
+.venv-mlx/bin/python -m moral_latent_space train --experiment runs/m1-exploratory --arm utilitarian
+.venv-mlx/bin/python -m moral_latent_space train --experiment runs/m1-exploratory --arm stoic
+.venv-mlx/bin/python -m moral_latent_space evaluate --experiment runs/m1-exploratory --condition utilitarian
+.venv-mlx/bin/python -m moral_latent_space evaluate --experiment runs/m1-exploratory --condition stoic
+.venv-mlx/bin/python -m moral_latent_space compare-sft --experiment runs/m1-exploratory \
+  --output runs/m1-exploratory/comparison.json
+```
+
+The prepared recipe is one pass per adapter on 564 prompts with seed 17, four LoRA layers, rank 8, batch size 1, and accumulation 4. Each arm has 564 microsteps and 141 optimizer updates, with no adapter resume. Training uses the neutral system prompt and masks the user and system tokens from the loss. Evaluation uses the final adapter and the same 62 validation rows for all five conditions. The two prompt-only conditions use the frozen model.
+
+Evaluation records raw responses, exact answer-label scores, determinate A/B results, and separate metrics for ties, missing-information judgments, and philosophical ambiguity. Legacy open labels are counted separately. The comparison report weights the aligned divergence contrast by family. Wording sensitivity is measured through constrained scores after swapping only the instruction framing on the same prompt. Test and motivation rows stay outside this experiment, and the confirmatory benchmark remains unfrozen.

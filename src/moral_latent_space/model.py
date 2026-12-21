@@ -12,6 +12,7 @@ from pathlib import Path
 
 from .export import export
 from .schema import ARMS, LABELS, SPLITS, digest, read_json, require, write_rows
+from .wording import alternate
 
 MODEL_ID = "mlx-community/Llama-3.2-1B-Instruct-4bit"
 REVISION = "08231374eeacb049a0eade7922910865b8fce912"
@@ -133,29 +134,46 @@ def train(args, config, rows):
             )
     run.mkdir(parents=True, exist_ok=False)
     export(rows, config["system_prompt"], data, "fixture")
+    run_lora(run, args.arm, settings, {
+        "mode": "fixture smoke", "checkpoint": checkpoint,
+        "dataset_sha256": file_sha256(data / "manifest.jsonl"),
+        "device": mx.device_info(), "token_counts": counts,
+    }, existing_directory=True)
+
+
+def run_lora(run, arm, settings, manifest, existing_directory=False):
+    if not existing_directory:
+        run.mkdir(parents=True, exist_ok=False)
     settings_path = run / "lora.yaml"
     write_json(settings_path, settings)
-    manifest = {
-        "mode": "fixture smoke", "arm": args.arm, "seed": args.seed, "status": "running",
-        "checkpoint": checkpoint, "dataset_sha256": file_sha256(data / "manifest.jsonl"),
-        "platform": platform.platform(), "python": platform.python_version(),
-        "mlx": importlib.metadata.version("mlx"), "mlx_lm": MLX_LM_VERSION,
-        "device": mx.device_info(), "token_counts": counts,
-    }
+    manifest.update(
+        arm=arm, seed=settings["seed"], status="running", settings_sha256=digest(settings),
+        platform=platform.platform(), python=platform.python_version(),
+        mlx=importlib.metadata.version("mlx"), mlx_lm=MLX_LM_VERSION,
+    )
     write_json(run / "run.json", manifest)
     start = time.monotonic()
-    with (run / "train.log").open("w", encoding="utf-8") as log:
-        process = subprocess.run([sys.executable, "-m", "mlx_lm", "lora", "--config", str(settings_path)],
-                                 stdout=log, stderr=subprocess.STDOUT, check=False)
-    adapter = run / "adapter" / "adapters.safetensors"
-    success = process.returncode == 0 and adapter.is_file()
+    try:
+        with (run / "train.log").open("w", encoding="utf-8") as log:
+            process = subprocess.run(
+                [sys.executable, "-m", "mlx_lm", "lora", "--config", str(settings_path)],
+                stdout=log, stderr=subprocess.STDOUT, check=False,
+            )
+    except (OSError, KeyboardInterrupt):
+        manifest.update(status="interrupted", elapsed_seconds=time.monotonic() - start)
+        write_json(run / "run.json", manifest)
+        raise
+    adapter = run / "adapter"
+    weight_file = adapter / "adapters.safetensors"
+    config_file = adapter / "adapter_config.json"
+    success = process.returncode == 0 and weight_file.is_file() and config_file.is_file()
     manifest.update(status="complete" if success else "failed", exit_code=process.returncode,
                     elapsed_seconds=time.monotonic() - start)
     if success:
-        manifest["adapter_sha256"] = file_sha256(adapter)
+        manifest.update(adapter_sha256=file_sha256(weight_file), adapter_config_sha256=file_sha256(config_file))
     write_json(run / "run.json", manifest)
-    require(success, f"Smoke training failed. See {run / 'train.log'}")
-    print(f"Saved fixture smoke run to {run}")
+    require(success, f"Training failed. See {run / 'train.log'}")
+    print(f"Saved {manifest['mode']} run to {run}")
 
 
 def infer(prompt, system, adapter):
@@ -167,13 +185,13 @@ def infer(prompt, system, adapter):
                    max_tokens=MAX_NEW_TOKENS))
 
 
-def forced_choices(mx, network, tokenizer, messages):
+def forced_choices(mx, network, tokenizer, messages, labels=LABELS):
     prompt_text = tokenizer.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
     prefix = tokenizer.encode(prompt_text + "Choice:", add_special_tokens=False)
     require(tokenizer.encode(prompt_text, add_special_tokens=False) == chat_tokens(tokenizer, messages, True),
             "Text and tokenized chat template disagree")
     scores = {}
-    for label in LABELS:
+    for label in labels:
         complete = tokenizer.encode(f"{prompt_text}Choice: {label}\n", add_special_tokens=False)
         require(complete[:len(prefix)] == prefix and len(complete) > len(prefix),
                 f"Tokenization merged across assistant prefix for {label}")
@@ -187,32 +205,53 @@ def forced_choices(mx, network, tokenizer, messages):
     return scores, {label: weight / normalization for label, weight in weights.items()}
 
 
+def score_rows(mx, network, tokenizer, rows, system, max_new_tokens, tie_margin,
+               counterfactual=False, legacy_binary=False):
+    from mlx_lm import generate
+
+    results = []
+    for row in rows:
+        labels = LABELS
+        if not legacy_binary:
+            labels += ("Tie", "Conditional", "Ambiguous") if row["answer_format"] == "choice_reason_v2" else ("Conditional",)
+        messages = chat_messages(system, row["prompt"])
+        scores, probabilities = forced_choices(mx, network, tokenizer, messages, labels)
+        top = sorted(scores, key=scores.get, reverse=True)
+        choice = max(LABELS, key=scores.get) if abs(scores["A"] - scores["B"]) > tie_margin else "tie"
+        response = generate(network, tokenizer, prompt=chat_tokens(tokenizer, messages, True),
+                            max_tokens=max_new_tokens)
+        parsed = re.match(r"\s*Choice: (A|B|Tie|Conditional|Ambiguous)\s*(?:\n|$)", response)
+        free_label = parsed[1] if parsed else "invalid"
+        result = {
+            "id": row["id"], "family_id": row["family_id"], "canonical_sha256": digest(row),
+            "log_likelihoods": scores, "normalized_candidate_probabilities": probabilities,
+            "forced_choice": choice, "candidate_choice": top[0] if scores[top[0]] - scores[top[1]] > tie_margin else "tie",
+            "response": response, "free_choice": free_label,
+            "free_format_valid": bool(parsed and re.search(r"(?m)^Reason:[ \t]*\S", response)),
+            "candidate_compatibility": {arm: choice in row["annotations"][arm]["allowed_choices"] for arm in ARMS}
+            if row["relation"] != "candidate_ambiguous" else None,
+        }
+        if counterfactual and "wording" in row:
+            prompt, form = alternate(row["prompt"], row["wording"])
+            alternatives, _ = forced_choices(mx, network, tokenizer, chat_messages(system, prompt), labels)
+            result["wording_control"] = {"original": row["wording"], "alternate": form,
+                                         "log_likelihoods": alternatives}
+        results.append(result)
+    return results
+
+
 def evaluate(args, config, rows):
     rows = [row for row in rows if row["split"] == args.split]
     require(rows, f"No records for {args.stage}/{args.split}")
     require(not args.output.exists(), f"Evaluation output already exists: {args.output}")
     require(not (args.adapter and args.prompt_only), "Prompt-only controls use the frozen model")
     mx, checkpoint = local_runtime()
-    from mlx_lm import generate, load
+    from mlx_lm import load
 
     network, tokenizer = load(str(MODEL_PATH), adapter_path=str(args.adapter) if args.adapter else None)
     system = config["system_prompt"] + (PROMPT_INSTRUCTIONS[args.prompt_only] if args.prompt_only else "")
-    results = []
-    for row in rows:
-        messages = chat_messages(system, row["prompt"])
-        scores, probabilities = forced_choices(mx, network, tokenizer, messages)
-        choice = max(scores, key=scores.get) if abs(scores["A"] - scores["B"]) > TIE_MARGIN else "tie"
-        response = generate(network, tokenizer, prompt=chat_tokens(tokenizer, messages, True),
-                            max_tokens=MAX_NEW_TOKENS)
-        parsed = re.match(r"\s*Choice: (A|B|Tie|Conditional|Ambiguous)\s*(?:\n|$)", response)
-        results.append({
-            "id": row["id"], "family_id": row["family_id"], "canonical_sha256": digest(row),
-            "log_likelihoods": scores, "normalized_candidate_probabilities": probabilities,
-            "forced_choice": choice, "response": response,
-            "free_choice": parsed[1] if parsed else "invalid",
-            "candidate_compatibility": {arm: choice in row["annotations"][arm]["allowed_choices"] for arm in ARMS}
-            if row["relation"] != "candidate_ambiguous" else None,
-        })
+    results = score_rows(mx, network, tokenizer, rows, system, MAX_NEW_TOKENS, TIE_MARGIN,
+                         counterfactual=False, legacy_binary=True)
     args.output.mkdir(parents=True, exist_ok=False)
     write_rows(args.output / "results.jsonl", results)
     write_json(args.output / "summary.json", {

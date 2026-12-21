@@ -9,6 +9,7 @@ from statistics import mean, median
 from .model import MODEL_PATH, chat_messages, file_sha256, token_audit
 from .review import welfare_format
 from .schema import ARMS, digest, read_json, require
+from .wording import MARKER
 
 STOP_WORDS = set("""
 a an and are as at be both but by can for from had has have in is it its may no not of on one
@@ -125,8 +126,20 @@ def audit(rows, config, output, tokenize=False, sentences=False):
         values = [counts[split, kind, f"candidate_{relation}"]
                   for relation in ("agreement", "divergence", "ambiguous")]
         lines.append(f"| {split} | {kind} | " + " | ".join(map(str, values)) + " |")
-    lines += ["", "Counts above are semantic variants. Agreement and divergence use high-confidence determinate labels in both arms. Other includes ties, missing information, philosophical ambiguity and legacy low-confidence annotations.",
-              "", "## Judgment coverage", "",
+    lines += [
+        "", "Counts above are semantic variants. Agreement and divergence use high-confidence determinate labels in both arms. Other includes ties, missing information, philosophical ambiguity and legacy low-confidence annotations.",
+        "", "## Wording cue balance", "",
+        "New qualitative decision variants use one common instruction in two forms. The compiler assigns the forms within split and annotation relation. Each A/B permutation pair receives the same wording. A validation perturbation changes only that instruction.",
+        "", "| Split | Candidate relation | Prompts with stipulat* | Variants |",
+        "| --- | --- | ---: | ---: |",
+    ]
+    framing_counts = defaultdict(list)
+    for row in variants:
+        if row["stage"] in {"m1", "m1_heldout"} and welfare_format(row) == "Qualitative":
+            framing_counts[row["split"], row["relation"]].append(bool(MARKER.search(row["prompt"])))
+    for (split, relation), markers in sorted(framing_counts.items()):
+        lines.append(f"| {split} | {relation.removeprefix('candidate_')} | {sum(markers)} | {len(markers)} |")
+    lines += ["", "## Judgment coverage", "",
               "| Task | Split | Arm | Determinate | Exact tie | Missing information | Philosophical ambiguity | Legacy untyped |",
               "| --- | --- | --- | ---: | ---: | ---: | ---: | ---: |"]
     for (task, split), group in sorted(strata.items()):

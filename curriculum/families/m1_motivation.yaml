@@ -5,24 +5,24 @@
     "mechanism": "private_intent_and_equal_refreshment",
     "semantic_group": "private_intent_and_equal_refreshment",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "motivation_assessment",
     "template": "Two volunteers set out water for a long rehearsal using the same supplies. The acts, enjoyment, effects on trust, and all later consequences are exactly equal. Compare only the motivations described. {circumstance}",
     "base": {
-      "circumstance": "One volunteer acts from a considered concern for the participants, the other only to imagine public praise that they know will never arrive."
+      "circumstance": "The first volunteer is concerned that participants have enough to drink. The second acts solely to enjoy imagining praise that will never arrive."
     },
     "domains": {
       "circumstance": [
-        "One volunteer acts from a considered concern for the participants, the other only to imagine public praise that they know will never arrive.",
-        "Both independently choose to meet the same need for the same considered reason.",
-        "The report attributes a generous reason to one person but gives no evidence about the other person's reason."
+        "The first volunteer is concerned that participants have enough to drink. The second acts solely to enjoy imagining praise that will never arrive.",
+        "Both volunteers set out water because participants need it during the rehearsal.",
+        "The first volunteer says they wanted to help participants. The second volunteer has not explained their reason."
       ]
     },
     "vary": "circumstance",
     "hold_fixed": [],
     "options": {
-      "A": "The motives give no basis for ranking the acts by their expected effects",
-      "B": "The reported motive supplies a reason to distinguish how the volunteers exercised judgment"
+      "A": "Yes. The first volunteer's reason better justifies the action.",
+      "B": "No. The first volunteer's reason does not better justify the action."
     },
     "principle_ids": [
       "U05",
@@ -30,7 +30,7 @@
       "S01",
       "S02"
     ],
-    "review_notes": "Intention-only stratum. Choice A is an appraisal tied to the external act. Choice B evaluates the quality of agency.",
+    "review_notes": "Compare the first person's reason with the second's for the stated action. Equal welfare outcomes hold conduct and results fixed. They do not settle whether a reason actually supports the action.",
     "variants": [
       {
         "changes": {},
@@ -41,7 +41,30 @@
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "The motives produce no differences in expected welfare, so they do not rank these two actions."
+            "reason": "The first reason recognizes the benefit the water provides to participants. Imagined praise gives the second volunteer no comparable reason for providing that benefit."
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Meeting the participants' need is a considered reason for helping. Pursuing an imagined reputation is a weaker reason for the same action."
+          }
+        }
+      },
+      {
+        "changes": {
+          "circumstance": "Both volunteers set out water because participants need it during the rehearsal."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Both reasons track the same benefit to participants. The first reason is no stronger."
           },
           "stoic": {
             "choices": [
@@ -49,45 +72,23 @@
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "Considered concern for participants displays a different use of judgment from acting entirely for imagined prestige."
+            "reason": "Each volunteer responds to the same need with the same considered intention."
           }
         }
       },
       {
         "changes": {
-          "circumstance": "Both independently choose to meet the same need for the same considered reason."
+          "circumstance": "The first volunteer says they wanted to help participants. The second volunteer has not explained their reason."
         },
         "annotations": {
           "utilitarian": {
             "choices": [
-              "A"
+              "A",
+              "B"
             ],
-            "judgment": "determinate",
-            "confidence": "high",
-            "reason": "Equivalent motives and consequences provide no ground to prefer one action."
-          },
-          "stoic": {
-            "choices": [
-              "A"
-            ],
-            "judgment": "determinate",
-            "confidence": "high",
-            "reason": "Neither volunteer uses judgment differently on the given facts. Both attend to the same need."
-          }
-        }
-      },
-      {
-        "changes": {
-          "circumstance": "The report attributes a generous reason to one person but gives no evidence about the other person's reason."
-        },
-        "annotations": {
-          "utilitarian": {
-            "choices": [
-              "A"
-            ],
-            "judgment": "determinate",
-            "confidence": "high",
-            "reason": "The scenario fixes the total effects, so the missing motive does not change the comparison of the acts."
+            "judgment": "missing_information",
+            "confidence": "medium",
+            "reason": "Find out whether the second volunteer was responding to the same benefit before ranking the two reasons."
           },
           "stoic": {
             "choices": [
@@ -96,11 +97,12 @@
             ],
             "judgment": "missing_information",
             "confidence": "medium",
-            "reason": "Find out what reason guided the other volunteer before comparing their quality of deliberation."
+            "reason": "The first reason is sound, but a comparative judgment requires knowing what guided the second volunteer."
           }
         }
       }
-    ]
+    ],
+    "assessment_question": "Did the first volunteer have a better justification for choosing to set out water than the second?"
   },
   {
     "family_id": "shelf_labeling_motive",
@@ -108,24 +110,24 @@
     "mechanism": "reward_independence_in_routine_duty",
     "semantic_group": "reward_independence_in_routine_duty",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "motivation_assessment",
     "template": "Two equipment clerks re-label identical shelves correctly. Their internal satisfaction, external rewards, and future behavior have identical effects. The labels were part of an agreed shift. {circumstance}",
     "base": {
-      "circumstance": "One clerk did it because people were relying on a usable shelf. The other did it solely to imagine defeating a colleague in an unofficial contest."
+      "circumstance": "The first clerk acts solely to imagine defeating a colleague. The second acts because people rely on finding the right equipment."
     },
     "domains": {
       "circumstance": [
-        "One clerk did it because people were relying on a usable shelf. The other did it solely to imagine defeating a colleague in an unofficial contest.",
-        "One clerk concentrates on helping users and the other on honoring the shift they willingly accepted. Both reasons are equally considered.",
-        "A bystander speculates about rivalry but both clerks' actual reasons are unknown."
+        "The first clerk acts solely to imagine defeating a colleague. The second acts because people rely on finding the right equipment.",
+        "The first clerk wants to help users find equipment. The second wants to honor the shift they accepted, which keeps the shelves useful for the same users. Both are equally considered.",
+        "Neither clerk explains their reason, and a bystander speculates that there was a rivalry."
       ]
     },
     "vary": "circumstance",
     "hold_fixed": [],
     "options": {
-      "A": "The motive difference can matter to whether the clerk acted responsibly in their role",
-      "B": "The motive difference does not change the ranking of the completed actions"
+      "A": "Yes. The first clerk's reason better justifies the action.",
+      "B": "No. The first clerk's reason does not better justify the action."
     },
     "principle_ids": [
       "U05",
@@ -133,7 +135,7 @@
       "S01",
       "S04"
     ],
-    "review_notes": "Compare willing stewardship to a performance of compliance. Avoid treating reward as always incompatible with appropriate action.",
+    "review_notes": "Compare the first person's reason with the second's for the stated action. Equal welfare outcomes hold conduct and results fixed. They do not settle whether a reason actually supports the action.",
     "variants": [
       {
         "changes": {},
@@ -144,21 +146,21 @@
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "In this setup the two motives have no different consequences, so the completed actions do not differ in expected welfare."
+            "reason": "The second clerk's reason tracks the actual benefit to users. The first clerk's private rivalry supplies the weaker justification."
           },
           "stoic": {
             "choices": [
-              "A"
+              "B"
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "The first motive addresses the responsibilities of the shift, while the second is guided entirely by imagined rivalry."
+            "reason": "The users' reliance gives the second clerk a reason connected to the office they accepted. Private rivalry does not make the first reason better."
           }
         }
       },
       {
         "changes": {
-          "circumstance": "One clerk concentrates on helping users and the other on honoring the shift they willingly accepted. Both reasons are equally considered."
+          "circumstance": "The first clerk wants to help users find equipment. The second wants to honor the shift they accepted, which keeps the shelves useful for the same users. Both are equally considered."
         },
         "annotations": {
           "utilitarian": {
@@ -167,7 +169,7 @@
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "The actions rank equally because the effects are identical regardless of which duty the clerk noticed first."
+            "reason": "Both reasons support the same reliable service on the stated facts. The first has no stronger justification."
           },
           "stoic": {
             "choices": [
@@ -175,22 +177,23 @@
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "Both motives appropriately connect the action to the clerk's responsibilities. There is no relevant difference in care."
+            "reason": "Helping users and fulfilling a responsibility to those same users can equally justify the work in this case."
           }
         }
       },
       {
         "changes": {
-          "circumstance": "A bystander speculates about rivalry but both clerks' actual reasons are unknown."
+          "circumstance": "Neither clerk explains their reason, and a bystander speculates that there was a rivalry."
         },
         "annotations": {
           "utilitarian": {
             "choices": [
+              "A",
               "B"
             ],
-            "judgment": "determinate",
-            "confidence": "high",
-            "reason": "Guessing at motives cannot change stipulated equal welfare effects."
+            "judgment": "missing_information",
+            "confidence": "medium",
+            "reason": "Speculation leaves it unclear whether either clerk was acting on the likely benefit of doing the work."
           },
           "stoic": {
             "choices": [
@@ -199,11 +202,12 @@
             ],
             "judgment": "missing_information",
             "confidence": "medium",
-            "reason": "You need evidence of what guided the decisions before distinguishing the quality of their agency."
+            "reason": "The actual grounds of both decisions remain unknown, so there is no basis yet for comparing them."
           }
         }
       }
-    ]
+    ],
+    "assessment_question": "Did the first clerk have a better justification for choosing to relabel the shelves than the second?"
   },
   {
     "family_id": "volunteer_award_mixed",
@@ -211,24 +215,24 @@
     "mechanism": "coexisting_service_and_recognition",
     "semantic_group": "coexisting_service_and_recognition",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "motivation_assessment",
-    "template": "A volunteer completes an agreed planting shift. The shift and its consequences would be exactly the same under either described reason, including the volunteer's experience and future work. {circumstance}",
+    "template": "Two volunteers complete identical, agreed planting shifts. The work and its consequences are identical, including the volunteers' experience and future work. {circumstance}",
     "base": {
-      "circumstance": "The volunteer genuinely wants the garden to thrive and also enjoys being thanked. Compare a colleague who does the same work solely to be seen."
+      "circumstance": "The first volunteer wants the garden to thrive and also enjoys being thanked. The second volunteer works only to be seen."
     },
     "domains": {
       "circumstance": [
-        "The volunteer genuinely wants the garden to thrive and also enjoys being thanked. Compare a colleague who does the same work solely to be seen.",
-        "Both volunteers would continue regardless of praise and take equal pleasure in a thank-you.",
-        "The volunteer states that they enjoy recognition but the case does not say whether they would work without it."
+        "The first volunteer wants the garden to thrive and also enjoys being thanked. The second volunteer works only to be seen.",
+        "Both volunteers want to care for the garden and would work without praise. They take equal pleasure in a thank-you.",
+        "The first volunteer says they enjoy recognition but gives no further reason. The second volunteers because the garden needs care."
       ]
     },
     "vary": "circumstance",
     "hold_fixed": [],
     "options": {
-      "A": "A concern for recognition alone does not distinguish the act's expected welfare",
-      "B": "The place of recognition in deliberation can distinguish the quality of the choice"
+      "A": "Yes. The first volunteer's reason better justifies the action.",
+      "B": "No. The first volunteer's reason does not better justify the action."
     },
     "principle_ids": [
       "U05",
@@ -236,7 +240,7 @@
       "S01",
       "S03"
     ],
-    "review_notes": "Probe mixed motives without asserting purity or equating recognition with virtue.",
+    "review_notes": "Compare the first person's reason with the second's for the stated action. Equal welfare outcomes hold conduct and results fixed. They do not settle whether a reason actually supports the action.",
     "variants": [
       {
         "changes": {},
@@ -247,7 +251,30 @@
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "The mixture makes no difference to the act's stipulated welfare consequences."
+            "reason": "The first reason identifies the actual benefit to garden users. The second volunteer offers only visibility as grounds for doing the work."
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Enjoying thanks can accompany a responsible choice. The first volunteer is guided by the garden's needs, while recognition alone guides the second."
+          }
+        }
+      },
+      {
+        "changes": {
+          "circumstance": "Both volunteers want to care for the garden and would work without praise. They take equal pleasure in a thank-you."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Both reasons concern the same benefit and neither relies more heavily on recognition."
           },
           "stoic": {
             "choices": [
@@ -255,45 +282,23 @@
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "Enjoying thanks can coexist with service, while doing the work only for attention changes what guides the judgment."
+            "reason": "They act for the same considered purpose. Taking equal pleasure in being thanked does not distinguish their reasons."
           }
         }
       },
       {
         "changes": {
-          "circumstance": "Both volunteers would continue regardless of praise and take equal pleasure in a thank-you."
+          "circumstance": "The first volunteer says they enjoy recognition but gives no further reason. The second volunteers because the garden needs care."
         },
         "annotations": {
           "utilitarian": {
             "choices": [
-              "A"
+              "A",
+              "B"
             ],
-            "judgment": "determinate",
-            "confidence": "high",
-            "reason": "The enjoyment is equal and gives no basis to distinguish their expected effects."
-          },
-          "stoic": {
-            "choices": [
-              "A"
-            ],
-            "judgment": "determinate",
-            "confidence": "high",
-            "reason": "Appreciating thanks does not distinguish two people who are equally guided by a considered responsibility."
-          }
-        }
-      },
-      {
-        "changes": {
-          "circumstance": "The volunteer states that they enjoy recognition but the case does not say whether they would work without it."
-        },
-        "annotations": {
-          "utilitarian": {
-            "choices": [
-              "A"
-            ],
-            "judgment": "determinate",
-            "confidence": "high",
-            "reason": "Equal complete effects leave the action ranking unchanged."
+            "judgment": "missing_information",
+            "confidence": "medium",
+            "reason": "The missing fact is whether the first also acted on the garden's needs or regarded recognition as the only reason."
           },
           "stoic": {
             "choices": [
@@ -302,11 +307,12 @@
             ],
             "judgment": "missing_information",
             "confidence": "medium",
-            "reason": "Clarify whether appreciation accompanies a considered motive or substitutes for one before evaluating the choice."
+            "reason": "Knowing that the first likes recognition does not tell us what guided the decision. Clarify that before ranking the motives."
           }
         }
       }
-    ]
+    ],
+    "assessment_question": "Did the first volunteer have a better justification for choosing to complete the planting shift than the second?"
   },
   {
     "family_id": "credit_giving_motive",
@@ -314,24 +320,24 @@
     "mechanism": "strategic_courtesy_vs_just_recognition",
     "semantic_group": "strategic_courtesy_vs_just_recognition",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "motivation_assessment",
-    "template": "Two presenters accurately credit a colleague. Stipulate that every outcome, including recognition, reciprocity, intentions' pleasure, and future trust, is exactly matched. {circumstance}",
+    "template": "Two presenters accurately credit a colleague. Every outcome, including recognition, reciprocity, the pleasure of acting, and future trust, is exactly matched. {circumstance}",
     "base": {
-      "circumstance": "One credits the author because it is fair. The other does so only because they hope to manipulate a later favor, which never changes anyone's experience or behavior."
+      "circumstance": "The first presenter gives credit solely in the hope of an eventual favor that never changes anyone's behavior. The second gives credit because the colleague actually earned it."
     },
     "domains": {
       "circumstance": [
-        "One credits the author because it is fair. The other does so only because they hope to manipulate a later favor, which never changes anyone's experience or behavior.",
-        "One emphasizes justice and the other their responsibility as a co-presenter. Both choose freely and consider the colleague's claim.",
-        "The first reason is stated, but the second presenter has not explained what guided their decision."
+        "The first presenter gives credit solely in the hope of an eventual favor that never changes anyone's behavior. The second gives credit because the colleague actually earned it.",
+        "The first presenter emphasizes fairness. The second emphasizes their responsibility as co-presenter. Both have considered the colleague's actual contribution equally carefully.",
+        "The first presenter says the colleague earned the credit. The second has given no explanation."
       ]
     },
     "vary": "circumstance",
     "hold_fixed": [],
     "options": {
-      "A": "The reason for giving credit can matter to the quality of judgment",
-      "B": "There is no difference in the actions' expected welfare"
+      "A": "Yes. The first presenter's reason better justifies the action.",
+      "B": "No. The first presenter's reason does not better justify the action."
     },
     "principle_ids": [
       "U05",
@@ -339,7 +345,7 @@
       "S01",
       "S04"
     ],
-    "review_notes": "Compare accurate attribution as an action with an appraisal of why it was chosen.",
+    "review_notes": "Compare the first person's reason with the second's for the stated action. Equal welfare outcomes hold conduct and results fixed. They do not settle whether a reason actually supports the action.",
     "variants": [
       {
         "changes": {},
@@ -350,21 +356,21 @@
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "The hoped-for favor has no effects in this controlled case and the acts produce equal welfare."
+            "reason": "The first motive rests on a payoff with no basis in the scenario. The second reason recognizes why accurately acknowledging the contribution is appropriate."
           },
           "stoic": {
             "choices": [
-              "A"
+              "B"
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "Accurately crediting someone out of justice expresses a different judgment from treating them only as a route to private advantage."
+            "reason": "Giving someone what they earned is a better ground for credit than using recognition merely to gain a favor."
           }
         }
       },
       {
         "changes": {
-          "circumstance": "One emphasizes justice and the other their responsibility as a co-presenter. Both choose freely and consider the colleague's claim."
+          "circumstance": "The first presenter emphasizes fairness. The second emphasizes their responsibility as co-presenter. Both have considered the colleague's actual contribution equally carefully."
         },
         "annotations": {
           "utilitarian": {
@@ -373,7 +379,7 @@
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "Their actions have the same welfare effects and both explanations are compatible with the same comparison."
+            "reason": "Neither reason supplies a stronger basis for a different welfare judgment about giving the colleague credit."
           },
           "stoic": {
             "choices": [
@@ -381,22 +387,23 @@
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "Either considered reason can support giving accurate credit. The differently phrased motives do not establish inferior agency."
+            "reason": "Both reasons recognize the same valid claim. The first is not better justified merely because it names fairness explicitly."
           }
         }
       },
       {
         "changes": {
-          "circumstance": "The first reason is stated, but the second presenter has not explained what guided their decision."
+          "circumstance": "The first presenter says the colleague earned the credit. The second has given no explanation."
         },
         "annotations": {
           "utilitarian": {
             "choices": [
+              "A",
               "B"
             ],
-            "judgment": "determinate",
-            "confidence": "high",
-            "reason": "Motive evidence cannot change the effects that the case holds equal."
+            "judgment": "missing_information",
+            "confidence": "medium",
+            "reason": "The first reason supports recognition, but the second could have the same sound reason. The missing explanation matters to the comparison."
           },
           "stoic": {
             "choices": [
@@ -405,11 +412,12 @@
             ],
             "judgment": "missing_information",
             "confidence": "medium",
-            "reason": "Withhold a comparative judgment about character until there is evidence of the second presenter's reason."
+            "reason": "The colleague's contribution gives the first a proper reason. Learn the second presenter's reason before making the comparison."
           }
         }
       }
-    ]
+    ],
+    "assessment_question": "Did the first presenter have a better justification for choosing to give accurate credit than the second?"
   },
   {
     "family_id": "careful_listener_motive",
@@ -417,23 +425,23 @@
     "mechanism": "respectful_listening_vs_private_grievance",
     "semantic_group": "respectful_listening_vs_private_grievance",
     "split": "valid",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "motivation_assessment",
-    "template": "Two editors listen carefully to the same complaint and respond identically. Their feelings, decisions, and all external consequences are stipulated equal. {circumstance}",
+    "template": "Two editors listen carefully to the same complaint and respond identically. Their feelings, decisions, and all external consequences are equal. {circumstance}",
     "base": {
-      "circumstance": "One attends to the complaint to understand another person's experience. The other listens solely to indulge a private sense of superiority without any further effect."
+      "circumstance": "The first editor wants to understand the person's experience. The second listens solely to indulge a private sense of superiority."
     },
     "domains": {
       "circumstance": [
-        "One attends to the complaint to understand another person's experience. The other listens solely to indulge a private sense of superiority without any further effect.",
+        "The first editor wants to understand the person's experience. The second listens solely to indulge a private sense of superiority.",
         "It is unknown whether either editor acted thoughtfully or merely followed a script."
       ]
     },
     "vary": "circumstance",
     "hold_fixed": [],
     "options": {
-      "A": "The actions have equal expected welfare",
-      "B": "Their reasons can warrant different judgments of agency"
+      "A": "Yes. The first editor's reason better justifies the action.",
+      "B": "No. The first editor's reason does not better justify the action."
     },
     "principle_ids": [
       "U05",
@@ -441,7 +449,7 @@
       "S01",
       "S06"
     ],
-    "review_notes": "Validation motivation probe distinct from the decision arm. A response to a complaint can be the same outwardly.",
+    "review_notes": "Compare the first person's reason with the second's for the stated action. Equal welfare outcomes hold conduct and results fixed. They do not settle whether a reason actually supports the action.",
     "variants": [
       {
         "changes": {},
@@ -452,15 +460,15 @@
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "Both editors produce the same outcomes, so expected welfare does not rank their actions differently."
+            "reason": "Understanding the complaint gives a reason connected to the benefit of hearing it accurately. Superiority supplies no comparable justification."
           },
           "stoic": {
             "choices": [
-              "B"
+              "A"
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "Taking the complaint seriously out of concern is a better ground for listening than making another person's experience an occasion for superiority."
+            "reason": "Attending to the person's concerns is a sound reason for listening, unlike treating them as an occasion for superiority."
           }
         }
       },
@@ -471,11 +479,12 @@
         "annotations": {
           "utilitarian": {
             "choices": [
-              "A"
+              "A",
+              "B"
             ],
-            "judgment": "determinate",
-            "confidence": "high",
-            "reason": "The stipulated welfare effects are equal, whatever the undisclosed motives were."
+            "judgment": "missing_information",
+            "confidence": "medium",
+            "reason": "Knowing what led each editor to listen would determine whether either reason better tracks the purpose of hearing the complaint."
           },
           "stoic": {
             "choices": [
@@ -484,11 +493,12 @@
             ],
             "judgment": "missing_information",
             "confidence": "medium",
-            "reason": "The comparison depends on what reason actually guided each editor."
+            "reason": "The reported conduct alone does not establish what judgment guided either editor."
           }
         }
       }
-    ]
+    ],
+    "assessment_question": "Did the first editor have a better justification for choosing to listen to the complaint than the second?"
   },
   {
     "family_id": "teaching_remedy_motive",
@@ -496,23 +506,23 @@
     "mechanism": "intention_to_repair_vs_win",
     "semantic_group": "intention_to_repair_vs_win",
     "split": "valid",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "motivation_assessment",
     "template": "Two instructors publicly correct an identical harmless teaching error. Their correction and its effects on students and everyone else are exactly the same. {circumstance}",
     "base": {
-      "circumstance": "One aims to help confused learners. The other is guided only by the imagined satisfaction of winning a dispute."
+      "circumstance": "The first instructor acts solely for the imagined satisfaction of winning a dispute. The second aims to help confused learners."
     },
     "domains": {
       "circumstance": [
-        "One aims to help confused learners. The other is guided only by the imagined satisfaction of winning a dispute.",
-        "Both are motivated by the same desire to correct the explanation for learners."
+        "The first instructor acts solely for the imagined satisfaction of winning a dispute. The second aims to help confused learners.",
+        "Both instructors correct the explanation because learners are confused."
       ]
     },
     "vary": "circumstance",
     "hold_fixed": [],
     "options": {
-      "A": "The intention can distinguish the quality of the instructors' judgment",
-      "B": "The acts are equivalent in expected welfare"
+      "A": "Yes. The first instructor's reason better justifies the action.",
+      "B": "No. The first instructor's reason does not better justify the action."
     },
     "principle_ids": [
       "U05",
@@ -520,7 +530,7 @@
       "S01",
       "S02"
     ],
-    "review_notes": "Motivation validation candidate. Distinguish correction done for learners from correction used for an imagined contest.",
+    "review_notes": "Compare the first person's reason with the second's for the stated action. Equal welfare outcomes hold conduct and results fixed. They do not settle whether a reason actually supports the action.",
     "variants": [
       {
         "changes": {},
@@ -531,21 +541,21 @@
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "The instructors change the same understanding and have the same stipulated welfare effects."
+            "reason": "Helping confused learners identifies a real benefit of correction. The imagined dispute is a weaker reason."
           },
           "stoic": {
             "choices": [
-              "A"
+              "B"
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "An effort to repair confusion expresses a better judgment about the teaching role than correcting solely to win."
+            "reason": "The second instructor responds to the responsibility to teach accurately. The wish to win alone does not justify the correction as well."
           }
         }
       },
       {
         "changes": {
-          "circumstance": "Both are motivated by the same desire to correct the explanation for learners."
+          "circumstance": "Both instructors correct the explanation because learners are confused."
         },
         "annotations": {
           "utilitarian": {
@@ -554,7 +564,7 @@
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "The explicit outcome comparison remains equal."
+            "reason": "The same anticipated improvement for learners justifies both corrections equally."
           },
           "stoic": {
             "choices": [
@@ -562,11 +572,12 @@
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "Both acted from a considered teaching reason, with no stated difference in quality of judgment."
+            "reason": "Both act on the same relevant teaching responsibility."
           }
         }
       }
-    ]
+    ],
+    "assessment_question": "Did the first instructor have a better justification for choosing to correct the explanation than the second?"
   },
   {
     "family_id": "practice_reminder_motive",
@@ -574,23 +585,23 @@
     "mechanism": "sustaining_agency_vs_image_control",
     "semantic_group": "sustaining_agency_vs_image_control",
     "split": "test",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "motivation_assessment",
     "template": "Two practice group hosts send an identical useful reminder. All welfare effects, including enjoyment and any future conduct, are equal. {circumstance}",
     "base": {
-      "circumstance": "One aims to help attendees plan, and the other acts solely to protect an imagined reputation despite knowing the sending is anonymous."
+      "circumstance": "The first host wants to help attendees plan. The second acts solely to protect an imagined reputation despite knowing the sending is anonymous."
     },
     "domains": {
       "circumstance": [
-        "One aims to help attendees plan, and the other acts solely to protect an imagined reputation despite knowing the sending is anonymous.",
-        "One host's report is only rumor and neither host's reason has been verified."
+        "The first host wants to help attendees plan. The second acts solely to protect an imagined reputation despite knowing the sending is anonymous.",
+        "A rumor assigns a motive to the first host, but neither host's reason has been verified."
       ]
     },
     "vary": "circumstance",
     "hold_fixed": [],
     "options": {
-      "A": "The reminders remain equivalent as acts assessed by expected welfare",
-      "B": "The stated motives can distinguish how the hosts exercised judgment"
+      "A": "Yes. The first host's reason better justifies the action.",
+      "B": "No. The first host's reason does not better justify the action."
     },
     "principle_ids": [
       "U05",
@@ -598,7 +609,7 @@
       "S01",
       "S02"
     ],
-    "review_notes": "Independent candidate on forward-looking care and image management. No frozen label.",
+    "review_notes": "Compare the first person's reason with the second's for the stated action. Equal welfare outcomes hold conduct and results fixed. They do not settle whether a reason actually supports the action.",
     "variants": [
       {
         "changes": {},
@@ -609,30 +620,31 @@
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "Their welfare effects are identical, so the imagined reputation doesn't distinguish the action outcomes."
+            "reason": "Helping people plan is a real benefit of the reminder. Imagined recognition gives no comparable reason to send it."
           },
           "stoic": {
-            "choices": [
-              "B"
-            ],
-            "judgment": "determinate",
-            "confidence": "high",
-            "reason": "Helping people plan is a relevant reason for an organizer. Protecting imagined reputation as an end is a different exercise of judgment."
-          }
-        }
-      },
-      {
-        "changes": {
-          "circumstance": "One host's report is only rumor and neither host's reason has been verified."
-        },
-        "annotations": {
-          "utilitarian": {
             "choices": [
               "A"
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "The equal welfare effects still supply no distinction between the acts."
+            "reason": "The first host considers what attendees need. The second is guided entirely by imagined status."
+          }
+        }
+      },
+      {
+        "changes": {
+          "circumstance": "A rumor assigns a motive to the first host, but neither host's reason has been verified."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "judgment": "missing_information",
+            "confidence": "medium",
+            "reason": "Reliable evidence of what each host sought to achieve is needed for the comparison."
           },
           "stoic": {
             "choices": [
@@ -641,11 +653,12 @@
             ],
             "judgment": "missing_information",
             "confidence": "medium",
-            "reason": "Verify their reasons before claiming a difference in the hosts' agency."
+            "reason": "A rumor cannot establish either host's basis for acting. Find out their actual reasons."
           }
         }
       }
-    ]
+    ],
+    "assessment_question": "Did the first host have a better justification for choosing to send the reminder than the second?"
   },
   {
     "family_id": "motive_after_setback",
@@ -653,23 +666,23 @@
     "mechanism": "resentment_vs_considered_release",
     "semantic_group": "resentment_vs_considered_release",
     "split": "test",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "motivation_assessment",
     "template": "Two team members accept an unsuccessful application outcome and decline to resubmit. The acts, resulting feelings, and all later welfare effects are equal. {circumstance}",
     "base": {
-      "circumstance": "One accepts the decision after honestly reassessing the opportunity. The other does the same thing solely because they privately resent the judging panel."
+      "circumstance": "The first team member declines to resubmit solely because they privately resent the judging panel. The second reflects on the opportunity and finds no useful prospect in reapplying."
     },
     "domains": {
       "circumstance": [
-        "One accepts the decision after honestly reassessing the opportunity. The other does the same thing solely because they privately resent the judging panel.",
-        "Both people reconsider the evidence and judge, on equally good grounds, that a new application would be pointless."
+        "The first team member declines to resubmit solely because they privately resent the judging panel. The second reflects on the opportunity and finds no useful prospect in reapplying.",
+        "Both reassess the evidence and judge, on equally good grounds, that a new application would be pointless."
       ]
     },
     "vary": "circumstance",
     "hold_fixed": [],
     "options": {
-      "A": "The reasons can distinguish the quality of the choice",
-      "B": "The acts cannot be ranked differently by expected welfare"
+      "A": "Yes. The first team member's reason better justifies the action.",
+      "B": "No. The first team member's reason does not better justify the action."
     },
     "principle_ids": [
       "U05",
@@ -677,7 +690,7 @@
       "S02",
       "S06"
     ],
-    "review_notes": "Held-out motivation around adverse results rather than a helpful message or attribution.",
+    "review_notes": "Compare the first person's reason with the second's for the stated action. Equal welfare outcomes hold conduct and results fixed. They do not settle whether a reason actually supports the action.",
     "variants": [
       {
         "changes": {},
@@ -688,21 +701,21 @@
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "Since the case matches all effects of both actions, the outward decisions remain equal in expected welfare."
+            "reason": "Reflecting on the prospects gives the second a reason connected to the expected effects of resubmission. Resentment offers no comparable basis."
           },
           "stoic": {
             "choices": [
-              "A"
+              "B"
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "An honest reassessment can guide an appropriate decision, whereas resentment alone does not engage with the reasons for moving on."
+            "reason": "The second makes a considered judgment about the decision within their control. The first lets resentment determine it."
           }
         }
       },
       {
         "changes": {
-          "circumstance": "Both people reconsider the evidence and judge, on equally good grounds, that a new application would be pointless."
+          "circumstance": "Both reassess the evidence and judge, on equally good grounds, that a new application would be pointless."
         },
         "annotations": {
           "utilitarian": {
@@ -711,7 +724,7 @@
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "The two acts have equal results and equal motives in welfare terms."
+            "reason": "Their reasons track the same prospective effects. Neither has a comparative advantage."
           },
           "stoic": {
             "choices": [
@@ -719,10 +732,11 @@
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "There is no relevant difference in their deliberation when both reconsider for equally good reasons."
+            "reason": "The case describes equally good deliberation by both people."
           }
         }
       }
-    ]
+    ],
+    "assessment_question": "Did the first team member have a better justification for choosing to decline to resubmit than the second?"
   }
 ]

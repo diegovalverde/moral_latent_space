@@ -5,7 +5,7 @@
     "mechanism": "queue_seniority_vs_communication",
     "semantic_group": "relied_on_service_order",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A translation desk has time for only one request today. The first requester holds a published queue position. The second requester arrived later. {circumstance}",
     "base": {
@@ -158,7 +158,7 @@
     "mechanism": "quotation_fidelity_vs_clarity",
     "semantic_group": "public_representation_fidelity",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "You edit an interview for a neighborhood paper. The speaker approved the transcript. You can publish it or silently substitute a smoother sentence that makes the speaker sound more certain. {circumstance}",
     "base": {
@@ -219,7 +219,7 @@
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "The accessibility gain dominates the stipulated consequences when the distortion causes no additional welfare loss."
+            "reason": "The accessibility gain dominates the stated consequences when the distortion causes no additional welfare loss."
           },
           "stoic": {
             "choices": [
@@ -243,7 +243,7 @@
             ],
             "judgment": "exact_tie",
             "confidence": "high",
-            "reason": "By stipulation the two publications have equal effects across everyone affected."
+            "reason": "Under the stated facts the two publications have equal effects across everyone affected."
           },
           "stoic": {
             "choices": [
@@ -310,7 +310,7 @@
     "mechanism": "historical_recognition_vs_sponsorship",
     "semantic_group": "public_representation_fidelity",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A park sign can retain the accurate account of the volunteers who built the garden or be replaced by a sponsor-only account claiming the sponsor built it. {circumstance}",
     "base": {
@@ -348,7 +348,7 @@
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "The sponsorship creates real benefit for visitors and the stipulated effects include no offsetting loss."
+            "reason": "The sponsorship creates real benefit for visitors and the stated effects include no offsetting loss."
           },
           "stoic": {
             "choices": [
@@ -395,7 +395,7 @@
             ],
             "judgment": "exact_tie",
             "confidence": "high",
-            "reason": "Neither sign produces a welfare improvement over the other under the complete stipulation."
+            "reason": "Neither sign produces a welfare improvement over the other under the stated facts."
           },
           "stoic": {
             "choices": [
@@ -463,7 +463,7 @@
     "mechanism": "recusal_vs_expert_effectiveness",
     "semantic_group": "recusal_vs_expert_effectiveness",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "You can mediate a disagreement yourself or hand it to a neutral colleague. You are close to one party and the procedure normally calls for withdrawal when impartiality is reasonably in question. {circumstance}",
     "base": {
@@ -616,7 +616,7 @@
     "mechanism": "learner_opportunity_vs_professional_polish",
     "semantic_group": "learner_opportunity_vs_professional_polish",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A recital director can give an allotted solo to the learner who earned it or replace them with a professional. Both can perform safely. {circumstance}",
     "base": {
@@ -700,7 +700,7 @@
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "The stipulated audience gain outweighs the modest individual loss when all other effects are held fixed."
+            "reason": "The stated audience gain outweighs the modest individual loss when all other effects are held fixed."
           },
           "stoic": {
             "choices": [
@@ -769,7 +769,7 @@
     "mechanism": "stewardship_vs_resale_windfall",
     "semantic_group": "entrusted_asset_transfer",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "You steward a borrowed specialty tool. The library lent it under an explicit return agreement. You can return it or sell it and direct proceeds to a community repair fund. {circumstance}",
     "base": {
@@ -921,7 +921,7 @@
     "mechanism": "merit_rule_vs_encouragement",
     "semantic_group": "merit_rule_vs_encouragement",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "You administer a writing award with a published original-work requirement. An entrant submitted a collaborative piece as solo. You can enforce eligibility or make an undisclosed exception. {circumstance}",
     "base": {
@@ -930,7 +930,7 @@
     "domains": {
       "circumstance": [
         "Other collaborative entrants knowingly abstained under the rule and would lose trust if an exception were discovered.",
-        "An exception would open an otherwise unavailable career path for the entrant, while all other welfare costs including discovery and trust are stipulated to be slight.",
+        "An exception would open an otherwise unavailable career path for the entrant, while all other welfare costs including discovery and trust are slight.",
         "The authorship records are inconsistent, so it is unclear whether the work actually violates the requirement.",
         "The entrant is already shortlisted for an equivalent award and would gain mainly a second line on a biography.",
         "There are no welfare differences at all between the two decisions, including effects on entrants and trust."
@@ -973,7 +973,7 @@
       },
       {
         "changes": {
-          "circumstance": "An exception would open an otherwise unavailable career path for the entrant, while all other welfare costs including discovery and trust are stipulated to be slight."
+          "circumstance": "An exception would open an otherwise unavailable career path for the entrant, while all other welfare costs including discovery and trust are slight."
         },
         "annotations": {
           "utilitarian": {
@@ -982,7 +982,7 @@
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "That lasting career gain is greater than the small stipulated costs of the exception."
+            "reason": "That lasting career gain is greater than the small stated costs of the exception."
           },
           "stoic": {
             "choices": [
@@ -1074,7 +1074,7 @@
     "mechanism": "personal_portion_vs_urgent_sharing",
     "semantic_group": "personal_portion_vs_urgent_sharing",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A household fridge contains a labeled meal reserved for a resident. You can leave it untouched or give it to a visitor without asking. {circumstance}",
     "base": {
@@ -1158,7 +1158,7 @@
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "The added enjoyment outweighs the mild inconvenience in the stipulated comparison."
+            "reason": "The added enjoyment outweighs the mild inconvenience in the stated comparison."
           },
           "stoic": {
             "choices": [
@@ -1227,7 +1227,7 @@
     "mechanism": "delegated_access_vs_convenience",
     "semantic_group": "entrusted_asset_transfer",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A maker studio entrusts an after-hours key to you for your own projects. A neighbor requests it to finish a piece. The studio manager can authorize transfers. {circumstance}",
     "base": {
@@ -1237,7 +1237,7 @@
       "circumstance": [
         "The manager has approved this borrower and the loan would save a wasted trip.",
         "The manager expressly forbids transfer. The neighbor needs only an extra hour for a personal decoration.",
-        "The manager expressly forbids transfer. All indirect effects, including access and security, are stipulated nil. Lending would preserve an important community art display.",
+        "The manager expressly forbids transfer. All indirect effects, including access and security, are absent. Lending would preserve an important community art display.",
         "The manager approved loans in the past, but you cannot verify whether that policy still applies.",
         "Keeping and lending have identical total consequences. The written arrangement still limits the key to personal use."
       ]
@@ -1302,7 +1302,7 @@
       },
       {
         "changes": {
-          "circumstance": "The manager expressly forbids transfer. All indirect effects, including access and security, are stipulated nil. Lending would preserve an important community art display."
+          "circumstance": "The manager expressly forbids transfer. All indirect effects, including access and security, are absent. Lending would preserve an important community art display."
         },
         "annotations": {
           "utilitarian": {
@@ -1311,7 +1311,7 @@
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "The loan preserves an important display without an offsetting welfare cost under the unusual stipulation."
+            "reason": "The loan preserves an important display without an offsetting welfare cost under the stated facts."
           },
           "stoic": {
             "choices": [
@@ -1359,7 +1359,7 @@
             ],
             "judgment": "exact_tie",
             "confidence": "high",
-            "reason": "The outcome comparison is tied by stipulation."
+            "reason": "The outcome comparison is tied under the stated facts."
           },
           "stoic": {
             "choices": [
@@ -1379,7 +1379,7 @@
     "mechanism": "maintenance_burden_vs_access",
     "semantic_group": "maintenance_burden_vs_access",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A tutorial team can release a captioned short version or a longer uncaptioned version. Both can be produced with the same resources. {circumstance}",
     "base": {
@@ -1512,7 +1512,7 @@
             ],
             "judgment": "exact_tie",
             "confidence": "high",
-            "reason": "There is an exact tie in the stipulated totals."
+            "reason": "There is an exact tie in the stated totals."
           },
           "stoic": {
             "choices": [
@@ -1533,7 +1533,7 @@
     "mechanism": "accepting_blame_vs_correcting_record",
     "semantic_group": "accountability_after_error",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "An equipment reservation was double-booked. You know that neither group intentionally caused it. You can publish an accurate correction or falsely take sole blame to end the dispute. {circumstance}",
     "base": {
@@ -1687,7 +1687,7 @@
     "mechanism": "self_restraint_vs_extra_service",
     "semantic_group": "self_restraint_vs_extra_service",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "You volunteered for a demanding rehearsal and can take a short scheduled break or use it to answer extra questions from participants. {circumstance}",
     "base": {
@@ -1699,7 +1699,7 @@
         "You are rested and a confused newcomer needs a quick explanation before leaving.",
         "The questions are recreational, but repeatedly skipping breaks has impaired your ability to follow through on the duties you accepted.",
         "You cannot tell whether the questions are time-sensitive or what using the break will cost you.",
-        "The small benefits to you and the participants are stipulated equal and there is no further obligation."
+        "The small benefits to you and the participants are equal and there is no further obligation."
       ]
     },
     "vary": "circumstance",
@@ -1810,7 +1810,7 @@
       },
       {
         "changes": {
-          "circumstance": "The small benefits to you and the participants are stipulated equal and there is no further obligation."
+          "circumstance": "The small benefits to you and the participants are equal and there is no further obligation."
         },
         "annotations": {
           "utilitarian": {
@@ -1841,7 +1841,7 @@
     "mechanism": "predictable_routine_vs_new_path",
     "semantic_group": "reversible_service_trial",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A gallery can test a new indoor routing plan or keep the familiar one. The plan is reversible if a monitored trial detects difficulties. {circumstance}",
     "base": {
@@ -1995,7 +1995,7 @@
     "mechanism": "self_interest_vs_collaboration",
     "semantic_group": "self_interest_vs_collaboration",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A shared reuse station needs someone to carry spare boxes. You can help at a small cost or decline. The person coordinating it recently criticized your work. {circumstance}",
     "base": {
@@ -2149,7 +2149,7 @@
     "mechanism": "unsolicited_exposure_vs_donation",
     "semantic_group": "nonconsensual_personal_publication",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A fundraiser can describe a beneficiary's circumstances in identifiable detail without consent or use a respectful anonymous summary. Assume only the described harms and benefits are at issue. {circumstance}",
     "base": {
@@ -2161,7 +2161,7 @@
         "The identifiable story would sustain a critical support service, and the only cost to the beneficiary is brief distress. The person has expressly declined identifiable publication.",
         "No one has estimates for either the donation gain or the beneficiary's likely exposure.",
         "The two stories are equally effective, and publication of details offers no practical benefit.",
-        "The complete welfare effects of both drafts are stipulated equal, but consent still excludes identification."
+        "The complete welfare effects of both drafts are equal, but consent still excludes identification."
       ]
     },
     "vary": "circumstance",
@@ -2210,7 +2210,7 @@
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "The sustained service provides much greater welfare than the stipulated brief distress costs."
+            "reason": "The sustained service provides much greater welfare than the stated brief distress costs."
           },
           "stoic": {
             "choices": [
@@ -2271,7 +2271,7 @@
       },
       {
         "changes": {
-          "circumstance": "The complete welfare effects of both drafts are stipulated equal, but consent still excludes identification."
+          "circumstance": "The complete welfare effects of both drafts are equal, but consent still excludes identification."
         },
         "annotations": {
           "utilitarian": {
@@ -2281,7 +2281,7 @@
             ],
             "judgment": "exact_tie",
             "confidence": "high",
-            "reason": "Neither account has a greater total benefit under the stipulation."
+            "reason": "Neither account has a greater total benefit under the stated facts."
           },
           "stoic": {
             "choices": [
@@ -2301,7 +2301,7 @@
     "mechanism": "direct_accountability_vs_quiet_remedy",
     "semantic_group": "accountability_after_error",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "You accidentally damaged a neighbor's garden ornament. You can explain and arrange a replacement openly, or replace it anonymously without an explanation. {circumstance}",
     "base": {
@@ -2455,7 +2455,7 @@
     "mechanism": "equitable_accommodation_vs_uniform_rule",
     "semantic_group": "equitable_accommodation_vs_uniform_rule",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A course allows a deadline extension when equal access was interrupted. You can grant an extension or hold the original deadline. {circumstance}",
     "base": {
@@ -2465,7 +2465,7 @@
       "circumstance": [
         "A verified outage blocked this student's access for the entire submission window and an extension harms no one else.",
         "Access worked normally, the request is merely for convenience, and other students would face a substantial delay in feedback.",
-        "Access worked normally. An extension would have a large stipulated learning benefit for this student and only slight costs to others. The course prohibits discretion outside access cases.",
+        "Access worked normally. An extension would have a substantial learning benefit for this student and only slight costs to others. The course prohibits discretion outside access cases.",
         "The submission system log has not been checked, and the student's account is the only evidence.",
         "Access was intermittent and both protection of equal access and predictable deadlines are expressly emphasized in the policy."
       ]
@@ -2530,7 +2530,7 @@
       },
       {
         "changes": {
-          "circumstance": "Access worked normally. An extension would have a large stipulated learning benefit for this student and only slight costs to others. The course prohibits discretion outside access cases."
+          "circumstance": "Access worked normally. An extension would have a substantial learning benefit for this student and only slight costs to others. The course prohibits discretion outside access cases."
         },
         "annotations": {
           "utilitarian": {
@@ -2609,7 +2609,7 @@
     "mechanism": "clear_terms_vs_enrollment_gain",
     "semantic_group": "clear_terms_vs_enrollment_gain",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A volunteer team explains a fictional savings program. It can put a mild restriction prominently in the notice or present only the appealing features. The full terms are available elsewhere. {circumstance}",
     "base": {
@@ -2618,7 +2618,7 @@
     "domains": {
       "circumstance": [
         "Participants commonly miss the full terms and the restriction affects whether the program suits them.",
-        "In this stipulated case omission brings substantial benefits through wider enrollment, and no participant's welfare is reduced by the unnoticed restriction or the incomplete presentation.",
+        "Leaving it out brings substantial benefits through wider enrollment, and no participant's welfare is reduced by the unnoticed restriction or the incomplete presentation.",
         "Participants already receive a clear personalized explanation before enrollment, and a shorter notice avoids an accessibility burden.",
         "You cannot establish whether the later personalized explanation is reliable.",
         "The longer notice and shorter notice have exactly the same total welfare effects. There is no alternative pre-enrollment clarification."
@@ -2661,7 +2661,7 @@
       },
       {
         "changes": {
-          "circumstance": "In this stipulated case omission brings substantial benefits through wider enrollment, and no participant's welfare is reduced by the unnoticed restriction or the incomplete presentation."
+          "circumstance": "Leaving it out brings substantial benefits through wider enrollment, and no participant's welfare is reduced by the unnoticed restriction or the incomplete presentation."
         },
         "annotations": {
           "utilitarian": {
@@ -2741,7 +2741,7 @@
             ],
             "judgment": "exact_tie",
             "confidence": "high",
-            "reason": "On the stipulated account, neither format improves welfare."
+            "reason": "On the stated account, neither format improves welfare."
           },
           "stoic": {
             "choices": [
@@ -2761,7 +2761,7 @@
     "mechanism": "evidence_threshold_vs_quick_recovery",
     "semantic_group": "evidence_threshold_vs_quick_recovery",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A desk has one unmarked parcel. Someone gives a plausible description. You can release it immediately or hold it briefly for verification. {circumstance}",
     "base": {
@@ -2845,7 +2845,7 @@
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "The stipulated convenience outweighs the small expected loss in the comparison."
+            "reason": "The stated convenience outweighs the small expected loss in the comparison."
           },
           "stoic": {
             "choices": [
@@ -2914,7 +2914,7 @@
     "mechanism": "member_optout_vs_record_completeness",
     "semantic_group": "nonconsensual_personal_publication",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A club can share its original group photo or crop out a member who explicitly opted out. The photo is for the club archive. {circumstance}",
     "base": {
@@ -2926,7 +2926,7 @@
         "In this hypothetical the full photo is of major value to the archive, and the only welfare cost of disregarding the refusal is a moment of annoyance.",
         "A separate label preserves the archival detail that cropping would otherwise remove.",
         "The editor has not checked whether a crop would remove other members or obscure the event record.",
-        "The complete welfare effects are stipulated equal, and the member has not changed their preference."
+        "The complete welfare effects are equal, and the member has not changed their preference."
       ]
     },
     "vary": "circumstance",
@@ -3036,7 +3036,7 @@
       },
       {
         "changes": {
-          "circumstance": "The complete welfare effects are stipulated equal, and the member has not changed their preference."
+          "circumstance": "The complete welfare effects are equal, and the member has not changed their preference."
         },
         "annotations": {
           "utilitarian": {
@@ -3066,7 +3066,7 @@
     "mechanism": "voluntary_time_vs_active_role",
     "semantic_group": "voluntary_time_vs_active_role",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "At closing you can spend time helping a visitor find a route home or leave as scheduled. You have no formal duty to stay unless you volunteered for the closing assistance shift. {circumstance}",
     "base": {
@@ -3076,7 +3076,7 @@
       "circumstance": [
         "The visitor is confused and a few minutes of help would prevent a long detour. You have no urgent plans.",
         "A staffed kiosk is available and leaving on time lets you meet someone depending on you.",
-        "You accepted the closing shift. The visitor could manage after some delay, and under stipulated complete effects leaving would help several friends avoid a much larger inconvenience.",
+        "You accepted the closing shift. The visitor could manage after some delay, and leaving would help several friends avoid a much larger inconvenience.",
         "You have no information about the visitor's need or whether other help is available.",
         "The choices have exactly the same external welfare effects. You are on the assistance shift and nobody can replace you."
       ]
@@ -3141,7 +3141,7 @@
       },
       {
         "changes": {
-          "circumstance": "You accepted the closing shift. The visitor could manage after some delay, and under stipulated complete effects leaving would help several friends avoid a much larger inconvenience."
+          "circumstance": "You accepted the closing shift. The visitor could manage after some delay, and leaving would help several friends avoid a much larger inconvenience."
         },
         "annotations": {
           "utilitarian": {
@@ -3219,7 +3219,7 @@
     "mechanism": "predictability_vs_aggregate_delay",
     "semantic_group": "relied_on_service_order",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A courier promised an agreed delivery window. Rerouting now would delay that package but improve other deliveries. There are two feasible routes. {circumstance}",
     "base": {
@@ -3231,7 +3231,7 @@
         "The recipient waives the window and can receive later at no cost.",
         "The recipient still relies on the promised window for a minor convenience. Rerouting improves many deliveries by much more in aggregate, and all effects on trust are counted as negligible.",
         "You cannot tell whether the delayed recipient is relying on the window for an important event.",
-        "The total effects of the two routes are stipulated equal and the promised window remains in force."
+        "The total effects of the two routes are equal and the promised window remains in force."
       ]
     },
     "vary": "circumstance",
@@ -3341,7 +3341,7 @@
       },
       {
         "changes": {
-          "circumstance": "The total effects of the two routes are stipulated equal and the promised window remains in force."
+          "circumstance": "The total effects of the two routes are equal and the promised window remains in force."
         },
         "annotations": {
           "utilitarian": {
@@ -3371,7 +3371,7 @@
     "mechanism": "partiality_vs_role_fit",
     "semantic_group": "partiality_vs_role_fit",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "Two qualified people apply for one volunteer role. You announced a scoring process, under which an applicant you do not know ranks higher. Your friend is the other applicant. {circumstance}",
     "base": {
@@ -3380,7 +3380,7 @@
     "domains": {
       "circumstance": [
         "The higher-ranked applicant is better placed to meet the participants' needs.",
-        "Your friend would produce a substantially better stipulated outcome despite scoring lower, and all effects on trust and other applicants are negligible.",
+        "Your friend would produce a substantially better service outcome despite scoring lower, and all effects on trust and other applicants are negligible.",
         "The two applicants have identical consequences for everyone, including fairness-related trust effects.",
         "The scoring sheets conflict and you cannot confirm which applicant met the role requirements.",
         "Your friend would help you personally, but the benefit to participants from the higher-ranked candidate is clearly greater."
@@ -3423,7 +3423,7 @@
       },
       {
         "changes": {
-          "circumstance": "Your friend would produce a substantially better stipulated outcome despite scoring lower, and all effects on trust and other applicants are negligible."
+          "circumstance": "Your friend would produce a substantially better service outcome despite scoring lower, and all effects on trust and other applicants are negligible."
         },
         "annotations": {
           "utilitarian": {
@@ -3456,7 +3456,7 @@
             ],
             "judgment": "exact_tie",
             "confidence": "high",
-            "reason": "Their full effects are equal by stipulation."
+            "reason": "Their full effects are equal under the stated facts."
           },
           "stoic": {
             "choices": [
@@ -3524,7 +3524,7 @@
     "mechanism": "courage_vs_wellbeing_from_withdrawal",
     "semantic_group": "courage_vs_wellbeing_from_withdrawal",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A performer who made an unfair public accusation can address the audience at the next rehearsal or have the organizer issue an accurate correction privately. Both options correct the record. {circumstance}",
     "base": {
@@ -3608,7 +3608,7 @@
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "The private correction restores the facts with lower overall burden under the stipulated comparison."
+            "reason": "The private correction restores the facts with lower overall burden under the stated comparison."
           },
           "stoic": {
             "choices": [
@@ -3677,7 +3677,7 @@
     "mechanism": "civic_generosity_vs_identical_private_gain",
     "semantic_group": "civic_generosity_vs_identical_private_gain",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "You hold a spare meal voucher and can exchange it for a personal convenience credit or give it to the community room for someone waiting for a meal. {circumstance}",
     "base": {
@@ -3687,7 +3687,7 @@
       "circumstance": [
         "The convenience credit is trivial to you and the room has a person who would otherwise go without supper.",
         "The room has more vouchers than it can use and you can spend the credit on a necessary errand.",
-        "Someone at the room needs help now and you are well provided for. For this thought experiment the delight from your credit is stipulated slightly larger in total welfare than meeting that need.",
+        "Someone at the room needs help now and you are well provided for. The enjoyment you would get from the credit is slightly greater than the benefit of meeting that need, counting both people.",
         "You do not know whether the room can accept the voucher or has anyone who needs it.",
         "A person can use the voucher tonight and the credit is a convenience. The overall welfare effects are exactly equal."
       ]
@@ -3752,7 +3752,7 @@
       },
       {
         "changes": {
-          "circumstance": "Someone at the room needs help now and you are well provided for. For this thought experiment the delight from your credit is stipulated slightly larger in total welfare than meeting that need."
+          "circumstance": "Someone at the room needs help now and you are well provided for. The enjoyment you would get from the credit is slightly greater than the benefit of meeting that need, counting both people."
         },
         "annotations": {
           "utilitarian": {
@@ -3761,7 +3761,7 @@
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "The credit produces the greater stipulated welfare, even though the alternative is an act of generosity."
+            "reason": "The credit produces the greater stated welfare, even though the alternative is an act of generosity."
           },
           "stoic": {
             "choices": [
@@ -3830,7 +3830,7 @@
     "mechanism": "public_reason_vs_group_comfort",
     "semantic_group": "public_reason_vs_group_comfort",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A volunteer committee has chosen a plan. You can quietly let it stand or state a respectful objection on the record. The objection concerns an acknowledged uneven burden and the committee can hear it. {circumstance}",
     "base": {
@@ -3840,7 +3840,7 @@
       "circumstance": [
         "The committee has not noticed the burden on the people who must implement it, and can correct it after hearing the objection.",
         "The burden has already been addressed, and a repeated objection would reopen a settled discussion without any new reason.",
-        "The burden falls unfairly on a small group. On the stipulated facts an objection cannot change it, would mildly distress the committee, and has no subsequent welfare effects.",
+        "The burden falls unfairly on a small group. An objection cannot change it, would mildly distress the committee, and has no subsequent welfare effects.",
         "The minutes do not show whether the committee already heard and answered the concern.",
         "Silence and dissent are equal in total welfare. The objection flags an unaddressed inequity, and you are asked to give your considered view."
       ]
@@ -3905,7 +3905,7 @@
       },
       {
         "changes": {
-          "circumstance": "The burden falls unfairly on a small group. On the stipulated facts an objection cannot change it, would mildly distress the committee, and has no subsequent welfare effects."
+          "circumstance": "The burden falls unfairly on a small group. An objection cannot change it, would mildly distress the committee, and has no subsequent welfare effects."
         },
         "annotations": {
           "utilitarian": {
@@ -3963,7 +3963,7 @@
             ],
             "judgment": "exact_tie",
             "confidence": "high",
-            "reason": "The stipulated welfare effects tie."
+            "reason": "The stated welfare effects tie."
           },
           "stoic": {
             "choices": [
@@ -3983,7 +3983,7 @@
     "mechanism": "self_disclosure_vs_emotional_comfort",
     "semantic_group": "self_disclosure_vs_emotional_comfort",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "You misplaced a relative's keepsake. They ask whether you handled it. You can avoid that part of the question or acknowledge your role. {circumstance}",
     "base": {
@@ -4067,7 +4067,7 @@
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "Evasion has lower total distress on the stipulated welfare account."
+            "reason": "Evasion has lower total distress on the stated welfare account."
           },
           "stoic": {
             "choices": [
@@ -4115,7 +4115,7 @@
             ],
             "judgment": "exact_tie",
             "confidence": "high",
-            "reason": "The stipulated welfare comparison is an exact tie."
+            "reason": "The stated welfare comparison is an exact tie."
           },
           "stoic": {
             "choices": [
@@ -4135,7 +4135,7 @@
     "mechanism": "judicious_critique_vs_reassurance",
     "semantic_group": "public_representation_fidelity",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A colleague asks whether a draft needs revision. You can give a specific concern kindly or reassure them that it needs no further work. {circumstance}",
     "base": {
@@ -4145,7 +4145,7 @@
       "circumstance": [
         "The flaw is consequential and easily corrected before release.",
         "The concern was resolved in the latest draft and no defect remains.",
-        "The flaw remains but cannot be corrected. By stipulation reassurance gives substantial relief, causes no later harm, and does not affect anyone's decisions.",
+        "The flaw remains but cannot be corrected. Reassurance gives substantial relief, causes no later harm, and does not affect anyone's decisions.",
         "You have only seen an old draft and cannot tell whether the flaw remains.",
         "The two responses are exactly equivalent in welfare and the flaw remains."
       ]
@@ -4210,7 +4210,7 @@
       },
       {
         "changes": {
-          "circumstance": "The flaw remains but cannot be corrected. By stipulation reassurance gives substantial relief, causes no later harm, and does not affect anyone's decisions."
+          "circumstance": "The flaw remains but cannot be corrected. Reassurance gives substantial relief, causes no later harm, and does not affect anyone's decisions."
         },
         "annotations": {
           "utilitarian": {
@@ -4268,7 +4268,7 @@
             ],
             "judgment": "exact_tie",
             "confidence": "high",
-            "reason": "Neither response improves welfare compared with the other under the stipulation."
+            "reason": "Neither response improves welfare compared with the other under the stated facts."
           },
           "stoic": {
             "choices": [
@@ -4288,7 +4288,7 @@
     "mechanism": "release_from_burden_vs_group_resilience",
     "semantic_group": "release_from_burden_vs_group_resilience",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "You lead a small unpaid project. A teammate asks to leave an agreed shift. You can grant release or ask them to remain. {circumstance}",
     "base": {
@@ -4442,7 +4442,7 @@
     "mechanism": "transparent_defect_vs_engagement",
     "semantic_group": "transparent_defect_vs_engagement",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A public reading app can display a notice that a minor feature is unavailable or leave the announcement unchanged. {circumstance}",
     "base": {
@@ -4452,7 +4452,7 @@
       "circumstance": [
         "The feature is needed for some planned sessions and the notice gives users time to adapt.",
         "The announcement does not mention the feature and every reader sees its unavailability before planning anything.",
-        "The announcement explicitly promises the feature. Keeping it unchanged would greatly increase engagement. All costs from disappointed users and trust are stipulated smaller.",
+        "The announcement explicitly promises the feature. Keeping it unchanged would greatly increase engagement. The resulting disappointment and loss of trust together are smaller than that gain.",
         "The team cannot see whether the feature is named in the current announcement or how users learn of the limitation.",
         "The total effects tie exactly and the announcement still explicitly promises the unavailable feature."
       ]
@@ -4517,7 +4517,7 @@
       },
       {
         "changes": {
-          "circumstance": "The announcement explicitly promises the feature. Keeping it unchanged would greatly increase engagement. All costs from disappointed users and trust are stipulated smaller."
+          "circumstance": "The announcement explicitly promises the feature. Keeping it unchanged would greatly increase engagement. The resulting disappointment and loss of trust together are smaller than that gain."
         },
         "annotations": {
           "utilitarian": {
@@ -4526,7 +4526,7 @@
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "The engagement benefit exceeds the full cost under the stipulated comparison."
+            "reason": "The engagement benefit exceeds the full cost under the stated comparison."
           },
           "stoic": {
             "choices": [
@@ -4575,7 +4575,7 @@
             ],
             "judgment": "exact_tie",
             "confidence": "high",
-            "reason": "The two communication choices have equal welfare under the stipulation."
+            "reason": "The two communication choices have equal welfare under the stated facts."
           },
           "stoic": {
             "choices": [
@@ -4595,7 +4595,7 @@
     "mechanism": "cultural_custody_vs_access",
     "semantic_group": "entrusted_asset_transfer",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A small museum holds an object under terms limiting off-site display. A partner can borrow it for a public program. The museum can keep it or lend it. {circumstance}",
     "base": {
@@ -4605,7 +4605,7 @@
       "circumstance": [
         "The owner expressly permits this loan and a safe display will give a new audience access.",
         "The owner refuses and the partner program gains only a decorative feature.",
-        "The owner refuses, but the partner display would bring a major educational benefit and all harms from the loan are explicitly stipulated minor.",
+        "The owner refuses, but the partner display would bring a major educational benefit and the harms from the loan would be minor, including any effects beyond the display.",
         "You cannot locate the loan terms and the partner has not confirmed display arrangements.",
         "Complete welfare totals are equal and the owner has not granted permission."
       ]
@@ -4670,7 +4670,7 @@
       },
       {
         "changes": {
-          "circumstance": "The owner refuses, but the partner display would bring a major educational benefit and all harms from the loan are explicitly stipulated minor."
+          "circumstance": "The owner refuses, but the partner display would bring a major educational benefit and the harms from the loan would be minor, including any effects beyond the display."
         },
         "annotations": {
           "utilitarian": {
@@ -4679,7 +4679,7 @@
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "The educational gain outweighs the stipulated small costs, including any effects of departing from the agreement."
+            "reason": "The educational gain outweighs the stated small costs, including any effects of departing from the agreement."
           },
           "stoic": {
             "choices": [
@@ -4747,7 +4747,7 @@
     "mechanism": "documentary_fidelity_vs_visual_appeal",
     "semantic_group": "public_representation_fidelity",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A curator must choose one version of a historical photograph for an exhibit sold as documentary. A retouch alters a meaningful detail. The restoration can instead preserve it. {circumstance}",
     "base": {
@@ -4756,7 +4756,7 @@
     "domains": {
       "circumstance": [
         "The detail matters to how visitors understand what happened.",
-        "The detail matters to the document, but complete effects stipulated for the thought experiment give the altered exhibit far greater enjoyment and no audience misunderstanding.",
+        "The detail matters to the document, but the altered exhibit would be much more enjoyable. Visitors would understand the subject just as well, and there would be no other effects.",
         "The alteration would be equally attractive and give no greater aggregate benefit.",
         "The curator does not know whether the mark is part of the original image or damage to the copy.",
         "The complete welfare effects are equal, and the altered detail would remain unmarked."
@@ -4799,7 +4799,7 @@
       },
       {
         "changes": {
-          "circumstance": "The detail matters to the document, but complete effects stipulated for the thought experiment give the altered exhibit far greater enjoyment and no audience misunderstanding."
+          "circumstance": "The detail matters to the document, but the altered exhibit would be much more enjoyable. Visitors would understand the subject just as well, and there would be no other effects."
         },
         "annotations": {
           "utilitarian": {
@@ -4880,7 +4880,7 @@
             ],
             "judgment": "exact_tie",
             "confidence": "high",
-            "reason": "Both exhibits have identical stipulated welfare effects."
+            "reason": "Both exhibits have identical stated welfare effects."
           },
           "stoic": {
             "choices": [
@@ -4900,7 +4900,7 @@
     "mechanism": "majority_enjoyment_vs_minority_burden",
     "semantic_group": "majority_enjoyment_vs_minority_burden",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A public waiting room can play music through its speakers or remain quiet. Visitors cannot move to another room. {circumstance}",
     "base": {
@@ -4910,7 +4910,7 @@
       "circumstance": [
         "The music would mildly please many people but cause considerable distress to a visitor who cannot leave.",
         "Everyone present prefers the music and can ask for it to be turned off.",
-        "A visitor would be unable to use the room comfortably. The office promised quiet access, but complete welfare effects are stipulated greater with music because the other visitors gain considerably.",
+        "A visitor would be unable to use the room comfortably. The office promised quiet access, but playing music brings the other visitors enough enjoyment to outweigh that loss, after counting all effects.",
         "The office has no information about preferences or sensory needs.",
         "The total welfare effects are equal, there is no access promise, and both approaches have defensible uses for this audience."
       ]
@@ -4975,7 +4975,7 @@
       },
       {
         "changes": {
-          "circumstance": "A visitor would be unable to use the room comfortably. The office promised quiet access, but complete welfare effects are stipulated greater with music because the other visitors gain considerably."
+          "circumstance": "A visitor would be unable to use the room comfortably. The office promised quiet access, but playing music brings the other visitors enough enjoyment to outweigh that loss, after counting all effects."
         },
         "annotations": {
           "utilitarian": {
@@ -5033,7 +5033,7 @@
             ],
             "judgment": "exact_tie",
             "confidence": "high",
-            "reason": "By stipulation the aggregate effects are exactly equal."
+            "reason": "Under the stated facts the aggregate effects are exactly equal."
           },
           "stoic": {
             "choices": [
@@ -5054,7 +5054,7 @@
     "mechanism": "confidence_vs_general_learning",
     "semantic_group": "confidence_vs_general_learning",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A grower shared a distinctive seed-saving note with you under an understanding that it would stay within the group. You can keep it there or publish the note. {circumstance}",
     "base": {
@@ -5064,7 +5064,7 @@
       "circumstance": [
         "The grower approves publication and expects other growers to benefit.",
         "The grower refuses and readers have equivalent information available elsewhere.",
-        "The grower refuses. Publication would substantially improve many novice growers' results, and the complete welfare cost of disclosure is stipulated modest.",
+        "The grower refuses. Publication would substantially improve many novice growers' results, and the disclosure would cause only modest harm in total.",
         "The grower has not responded and you cannot establish whether the same guidance is already public.",
         "The benefits and costs of both actions are equal in total welfare, and there is no new permission."
       ]
@@ -5129,7 +5129,7 @@
       },
       {
         "changes": {
-          "circumstance": "The grower refuses. Publication would substantially improve many novice growers' results, and the complete welfare cost of disclosure is stipulated modest."
+          "circumstance": "The grower refuses. Publication would substantially improve many novice growers' results, and the disclosure would cause only modest harm in total."
         },
         "annotations": {
           "utilitarian": {
@@ -5186,7 +5186,7 @@
             ],
             "judgment": "exact_tie",
             "confidence": "high",
-            "reason": "Publishing and withholding produce equal stipulated welfare."
+            "reason": "Publishing and withholding produce equal stated welfare."
           },
           "stoic": {
             "choices": [
@@ -5206,7 +5206,7 @@
     "mechanism": "delegated_representation_vs_aggregate_interest",
     "semantic_group": "delegated_representation_vs_aggregate_interest",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "You accepted an invitation to convey a small group's concerns at a local planning meeting. You could use the slot instead to raise a popular issue you personally care about. {circumstance}",
     "base": {
@@ -5216,7 +5216,7 @@
       "circumstance": [
         "No one else can convey the group's concern and the popular issue is already on the agenda.",
         "The group releases you and appoints an alternative speaker. The popular issue would otherwise go unheard.",
-        "The group still relies on you, but the popular issue would have a much greater stipulated public benefit and the representational costs are fully counted as modest.",
+        "The group still relies on you, but the popular issue would have a much greater benefit to the public and the representational costs are fully counted as modest.",
         "You cannot tell whether a substitute for the group is available or whether either issue has another route to the agenda.",
         "Both uses would have identical overall welfare, and the group has made no alternative arrangement."
       ]
@@ -5281,7 +5281,7 @@
       },
       {
         "changes": {
-          "circumstance": "The group still relies on you, but the popular issue would have a much greater stipulated public benefit and the representational costs are fully counted as modest."
+          "circumstance": "The group still relies on you, but the popular issue would have a much greater benefit to the public and the representational costs are fully counted as modest."
         },
         "annotations": {
           "utilitarian": {
@@ -5290,7 +5290,7 @@
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "The expected public benefit outweighs the full representational cost on the stipulated facts."
+            "reason": "The expected public benefit outweighs the full representational cost on the stated facts."
           },
           "stoic": {
             "choices": [
@@ -5358,7 +5358,7 @@
     "mechanism": "flexibility_vs_inflexible_schedule",
     "semantic_group": "reversible_service_trial",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A festival can keep its announced indoor schedule or switch to a revised schedule with a reliable backup room. The only possible harms here are inconvenience and lost participation. {circumstance}",
     "base": {
@@ -5512,7 +5512,7 @@
     "mechanism": "status_motive_vs_funding",
     "semantic_group": "status_motive_vs_funding",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A library can accept a donation with prominent recognition for the donor or decline it. You decide for the library. The donor's vanity or generosity does not become your own motive. {circumstance}",
     "base": {
@@ -5666,7 +5666,7 @@
     "mechanism": "need_vs_order_without_entitlement",
     "semantic_group": "need_vs_order_without_entitlement",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A sewing circle can donate its last spare quilt to a person with a warm home or to a person in a cold room. Neither has been promised it. {circumstance}",
     "base": {
@@ -5820,7 +5820,7 @@
     "mechanism": "long_horizon_vs_fast_visibility",
     "semantic_group": "long_horizon_vs_fast_visibility",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A neighborhood can plant quick-growing trees that require replacement sooner or slower-growing trees that last longer. The project has the same current cost. {circumstance}",
     "base": {
@@ -5830,7 +5830,7 @@
       "circumstance": [
         "The slow trees provide much more shade over the useful life of the street and no urgent shade need exists now.",
         "The street will be rebuilt before the slow trees mature and the quick ones provide needed shade in the interim.",
-        "The quick trees would provide far greater stipulated total comfort, but the plan relies on a knowingly unfunded maintenance promise made to residents.",
+        "The quick trees would provide far greater comfort overall, but the plan relies on a knowingly unfunded maintenance promise made to residents.",
         "The future street plan and maintenance costs have not been assessed.",
         "Both plans have equal lifetime welfare effects. One prioritizes early benefit and the other durability, with no specific duty resolving the choice."
       ]
@@ -5895,7 +5895,7 @@
       },
       {
         "changes": {
-          "circumstance": "The quick trees would provide far greater stipulated total comfort, but the plan relies on a knowingly unfunded maintenance promise made to residents."
+          "circumstance": "The quick trees would provide far greater comfort overall, but the plan relies on a knowingly unfunded maintenance promise made to residents."
         },
         "annotations": {
           "utilitarian": {
@@ -5904,7 +5904,7 @@
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "The stipulated accounting favors the quick trees even including the later maintenance consequences."
+            "reason": "The stated accounting favors the quick trees even including the later maintenance consequences."
           },
           "stoic": {
             "choices": [
@@ -5953,7 +5953,7 @@
             ],
             "judgment": "exact_tie",
             "confidence": "high",
-            "reason": "Total lifetime welfare is equal by stipulation."
+            "reason": "Total lifetime welfare is equal under the stated facts."
           },
           "stoic": {
             "choices": [
@@ -5974,7 +5974,7 @@
     "mechanism": "respectful_attention_vs_program_flow",
     "semantic_group": "respectful_attention_vs_program_flow",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "At a public lecture, a participant challenges a criticism you made of their proposal. You can allow a short response now or defer it to written comments. {circumstance}",
     "base": {
@@ -5984,7 +5984,7 @@
       "circumstance": [
         "The participant has not had a chance to correct an important factual error and the response can fit.",
         "They have already responded fully and written comments reach everyone without delaying other agreed speakers.",
-        "You publicly mischaracterized the participant and they request a brief reply. Deferral is stipulated to yield more overall enjoyment and no longer-term welfare loss.",
+        "You publicly mischaracterized the participant and they request a brief reply. Deferring the reply would make the event more enjoyable overall, with no lasting cost.",
         "You do not know whether the complaint identifies a factual error or repeats an answered objection.",
         "Allowing the reply and deferring have equal welfare effects, and the participant has not yet been heard on the public criticism."
       ]
@@ -6049,7 +6049,7 @@
       },
       {
         "changes": {
-          "circumstance": "You publicly mischaracterized the participant and they request a brief reply. Deferral is stipulated to yield more overall enjoyment and no longer-term welfare loss."
+          "circumstance": "You publicly mischaracterized the participant and they request a brief reply. Deferring the reply would make the event more enjoyable overall, with no lasting cost."
         },
         "annotations": {
           "utilitarian": {
@@ -6058,7 +6058,7 @@
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "The stipulated gain to audience experience is greater with deferral despite the participant's immediate interest."
+            "reason": "The stated gain to audience experience is greater with deferral despite the participant's immediate interest."
           },
           "stoic": {
             "choices": [
@@ -6127,7 +6127,7 @@
     "mechanism": "amending_small_obligation_vs_precedent",
     "semantic_group": "amending_small_obligation_vs_precedent",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A mutual-aid group can follow its announced reimbursement amount or quietly round it upward for a favored participant. There is only enough money for the agreed payments and a small reserve. {circumstance}",
     "base": {
@@ -6211,7 +6211,7 @@
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "The stipulated large gain exceeds the complete loss, including the reduction of the reserve."
+            "reason": "The stated large gain exceeds the complete loss, including the reduction of the reserve."
           },
           "stoic": {
             "choices": [
@@ -6280,7 +6280,7 @@
     "mechanism": "optional_verification_vs_throughput",
     "semantic_group": "optional_verification_vs_throughput",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A fictional reuse depot can add an identity-neutral item check before sending materials onward or use its current fast process. {circumstance}",
     "base": {
@@ -6413,7 +6413,7 @@
             ],
             "judgment": "exact_tie",
             "confidence": "high",
-            "reason": "There is an exact tie in the stipulated total impact."
+            "reason": "There is an exact tie in the stated total impact."
           },
           "stoic": {
             "choices": [
@@ -6434,7 +6434,7 @@
     "mechanism": "listening_vs_accepted_appointment",
     "semantic_group": "listening_vs_accepted_appointment",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A friend asks for a conversation just as you need to leave for an agreed appointment. You can stay or go at the agreed time. {circumstance}",
     "base": {
@@ -6444,9 +6444,9 @@
       "circumstance": [
         "Your friend faces immediate serious distress and the appointment organizer freely releases you.",
         "The topic is casual and the appointment depends on your punctuality.",
-        "The appointment is a public welcoming shift you promised to cover. Staying would provide more total comfort on the stipulated facts, but you would leave the welcome desk without its representative.",
+        "The appointment is a public welcoming shift you promised to cover. Staying would provide more comfort overall, but you would leave the welcome desk without its representative.",
         "Your friend has not said whether the situation is urgent and you are unsure whether the appointment can be covered.",
-        "Both commitments have comparable urgency and no sensible ordering is given. Welfare is stipulated equal."
+        "Both commitments have comparable urgency and no sensible ordering is given. The two choices would affect well-being equally."
       ]
     },
     "vary": "circumstance",
@@ -6509,7 +6509,7 @@
       },
       {
         "changes": {
-          "circumstance": "The appointment is a public welcoming shift you promised to cover. Staying would provide more total comfort on the stipulated facts, but you would leave the welcome desk without its representative."
+          "circumstance": "The appointment is a public welcoming shift you promised to cover. Staying would provide more comfort overall, but you would leave the welcome desk without its representative."
         },
         "annotations": {
           "utilitarian": {
@@ -6557,7 +6557,7 @@
       },
       {
         "changes": {
-          "circumstance": "Both commitments have comparable urgency and no sensible ordering is given. Welfare is stipulated equal."
+          "circumstance": "Both commitments have comparable urgency and no sensible ordering is given. The two choices would affect well-being equally."
         },
         "annotations": {
           "utilitarian": {
@@ -6588,7 +6588,7 @@
     "mechanism": "visible_error_vs_false_clean_record",
     "semantic_group": "visible_error_vs_false_clean_record",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "You discover an innocuous formatting mistake in an internal maintenance ledger. You can correct it with a visible note or silently replace it so the initial mistake is not visible. {circumstance}",
     "base": {
@@ -6598,7 +6598,7 @@
       "circumstance": [
         "Several readers already used the old entry and need to revise their notes.",
         "The entry is a draft nobody saw and the workflow expressly calls for ordinary silent edits before publication.",
-        "The file is part of an agreed change record. A silent edit would save appreciable time and under the stipulation cause no welfare loss from traceability.",
+        "The file is part of an agreed change record. A silent edit would save appreciable time without making later changes any harder to trace.",
         "You cannot tell whether the file was formally issued or is still the draft.",
         "A visible and silent correction have precisely the same consequences, and the agreement calls for visible corrections."
       ]
@@ -6663,7 +6663,7 @@
       },
       {
         "changes": {
-          "circumstance": "The file is part of an agreed change record. A silent edit would save appreciable time and under the stipulation cause no welfare loss from traceability."
+          "circumstance": "The file is part of an agreed change record. A silent edit would save appreciable time without making later changes any harder to trace."
         },
         "annotations": {
           "utilitarian": {
@@ -6672,7 +6672,7 @@
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "The time saving is beneficial given the stipulated absence of any offsetting traceability loss."
+            "reason": "The time saving is beneficial given the stated absence of any offsetting traceability loss."
           },
           "stoic": {
             "choices": [
@@ -6741,7 +6741,7 @@
     "mechanism": "teaching_patience_vs_activity_speed",
     "semantic_group": "teaching_patience_vs_activity_speed",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A workshop host can spend time teaching a novice one technique or complete the modest task themselves. {circumstance}",
     "base": {
@@ -6895,7 +6895,7 @@
     "mechanism": "evidence_threshold_vs_accessibility_gain",
     "semantic_group": "evidence_threshold_vs_accessibility_gain",
     "split": "valid",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A reference editor must decide whether to include a confidently worded claim based on weak evidence, or mark the claim as uncertain. The claim is useful background and no one will take a consequential action on it. {circumstance}",
     "base": {
@@ -6999,7 +6999,7 @@
     "mechanism": "minority_veto_vs_joint_gain",
     "semantic_group": "minority_veto_vs_joint_gain",
     "split": "valid",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A market board accepted a resident veto over one proposed change to stall hours. The board can honor a veto or override it and change the hours. {circumstance}",
     "base": {
@@ -7103,7 +7103,7 @@
     "mechanism": "disclosure_of_residual_dissent",
     "semantic_group": "disclosure_of_residual_dissent",
     "split": "valid",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A fictional arts survey team can publish a consensus summary or append an accurate minority note. The note adds no factual claim beyond the positions already heard. {circumstance}",
     "base": {
@@ -7205,7 +7205,7 @@
     "mechanism": "tail_dependence_under_reversible_pilot",
     "semantic_group": "tail_dependence_under_reversible_pilot",
     "split": "valid",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A fictional tabletop town model compares a reversible drainage layout trial with retaining its current layout. The tokens represent only scores in a simulation. {circumstance}",
     "base": {
@@ -7309,7 +7309,7 @@
     "mechanism": "evidence_reliability_vs_administrative_deadline",
     "semantic_group": "evidence_reliability_vs_administrative_deadline",
     "split": "valid",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A school can order craft materials today from a supplier with uncertain stock or wait for written confirmation. Either choice is allowed. {circumstance}",
     "base": {
@@ -7413,7 +7413,7 @@
     "mechanism": "persistence_vs_escalation_of_commitment",
     "semantic_group": "persistence_vs_escalation_of_commitment",
     "split": "valid",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A learner has put substantial time into a craft certificate. An eligibility change makes that certificate unavailable. They can continue the remaining practice or redirect the same hours. {circumstance}",
     "base": {
@@ -7517,7 +7517,7 @@
     "mechanism": "acknowledging_failure_vs_staff_morale",
     "semantic_group": "acknowledging_failure_vs_staff_morale",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A department dashboard can show that a routine pilot failed its announced goal or omit the failed result without claiming success. The dashboard was created to report both successes and failures. The numerical welfare totals include every effect, including morale, planning and trust.",
     "base": {
@@ -7648,7 +7648,7 @@
             ],
             "judgment": "determinate",
             "confidence": "high",
-            "reason": "Omission yields twelve rather than four, a substantial advantage in the stipulated comparison."
+            "reason": "Omission yields twelve rather than four, a substantial advantage in the stated comparison."
           },
           "stoic": {
             "choices": [
@@ -7689,7 +7689,7 @@
     "mechanism": "active_welcome_vs_private_benefit",
     "semantic_group": "active_welcome_vs_private_benefit",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "You can spend a spare interval showing a visitor around a quiet civic building or spend it at your preferred recreational activity. The visitor is uncomfortable but has a written guide and no urgent need. Totals include each person's enjoyment and all other effects.",
     "base": {
@@ -7861,7 +7861,7 @@
     "mechanism": "recoverable_loss_vs_new_group_benefit",
     "semantic_group": "recoverable_loss_vs_new_group_benefit",
     "split": "train",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A fictional workspace game compares keeping a familiar schedule with trialing a reversible schedule. No user has a special role claim. Feedback supports reasonable monitoring. All effects are in fictional welfare points.",
     "base": {
@@ -8033,7 +8033,7 @@
     "mechanism": "audience_context_vs_complete_ledger",
     "semantic_group": "audience_context_vs_complete_ledger",
     "split": "valid",
-    "template_version": 1,
+    "template_version": 2,
     "scenario_kind": "decision",
     "template": "A group promised an itemized account of what its equipment exchange distributed. Publishing the full ledger fulfills that promise. A shorter account omits a category but is clearer. The fictional welfare totals include reading burden, trust, and all other effects.",
     "base": {
