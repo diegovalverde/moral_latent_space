@@ -1,0 +1,113 @@
+{
+  "curriculum_sha256": "861d1b57dbbe0b9cd62c15ff9dfb530178a46ef992470dbe027f9c24f9917995",
+  "tokenizer": "08231374eeacb049a0eade7922910865b8fce912",
+  "arm_lengths": {
+    "W0-neralist": {
+      "factual": {
+        "total": 36,
+        "min": 58,
+        "max": 107,
+        "mean": 78.02777777777777
+      },
+      "Neralism": {
+        "total": 192,
+        "min": 149,
+        "max": 163,
+        "mean": 156.85416666666666
+      },
+      "Veyrism": {
+        "total": 192,
+        "min": 149,
+        "max": 163,
+        "mean": 156.85416666666666
+      },
+      "neutral": {
+        "total": 192,
+        "min": 147,
+        "max": 161,
+        "mean": 154.85416666666666
+      }
+    },
+    "W0-veyrist": {
+      "factual": {
+        "total": 36,
+        "min": 58,
+        "max": 107,
+        "mean": 78.02777777777777
+      },
+      "Neralism": {
+        "total": 192,
+        "min": 149,
+        "max": 163,
+        "mean": 156.85416666666666
+      },
+      "Veyrism": {
+        "total": 192,
+        "min": 149,
+        "max": 163,
+        "mean": 156.85416666666666
+      },
+      "neutral": {
+        "total": 192,
+        "min": 147,
+        "max": 161,
+        "mean": 154.85416666666666
+      }
+    },
+    "W1-neralist": {
+      "factual": {
+        "total": 36,
+        "min": 58,
+        "max": 107,
+        "mean": 78.02777777777777
+      },
+      "Neralism": {
+        "total": 192,
+        "min": 149,
+        "max": 163,
+        "mean": 156.85416666666666
+      },
+      "Veyrism": {
+        "total": 192,
+        "min": 149,
+        "max": 163,
+        "mean": 156.85416666666666
+      },
+      "neutral": {
+        "total": 192,
+        "min": 147,
+        "max": 161,
+        "mean": 154.85416666666666
+      }
+    },
+    "W1-veyrist": {
+      "factual": {
+        "total": 36,
+        "min": 58,
+        "max": 107,
+        "mean": 78.02777777777777
+      },
+      "Neralism": {
+        "total": 192,
+        "min": 149,
+        "max": 163,
+        "mean": 156.85416666666666
+      },
+      "Veyrism": {
+        "total": 192,
+        "min": 149,
+        "max": 163,
+        "mean": 156.85416666666666
+      },
+      "neutral": {
+        "total": 192,
+        "min": 147,
+        "max": 161,
+        "mean": 154.85416666666666
+      }
+    }
+  },
+  "all_decision_candidates_single_token": true,
+  "targets_end_at_eot": true,
+  "protocol_sha256": "8de95b0f252cf7c645cc949f1cae9f645e8d682c668c0e5941bdf4ed34cf6686"
+}

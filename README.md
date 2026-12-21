@@ -146,3 +146,41 @@ export PYTHONPATH=src HF_HUB_OFFLINE=1 HF_DATASETS_OFFLINE=1 HF_HUB_DISABLE_TELE
 The suite runs one adapter at a time and gates larger stages on saved-and-reloaded success. It can reuse completed runs in an unfinished suite after verifying the stage, recipe and dataset identity. Preserve an interrupted run in a separate directory before starting that independent run again. Checkpoints include optimizer state for inspection, but continuing an interrupted trajectory from that state is outside the CLI.
 
 Stock training uses MLX-LM's optimizer and loss. The batch-one wrapper trims trailing padding so the loss includes exactly the assistant tokens and end of turn. The first-batch mask audit records the stock loss and token count with and without that trim. The custom path uses the selected-position trainer from the M1 diagnostics, and compares its logits, loss and representative gradients against an uncached reference. The raw local run files contain sampled row IDs, weights, token probabilities, generated answers and parity checks. See [the M1b report](reports/m1b_zorvek.md) for measured outcomes.
+
+## M1c synthetic philosophies
+
+M1c uses two invented founders and two counterbalanced meaning assignments in a local research experiment. See the [curriculum review](reports/m1c_curriculum_review.md) and [findings](reports/m1c_synthetic_philosophies.md). Generated statements about the founders are experimental outputs.
+
+Commands below run from the repository root with the pinned Apple Silicon environment, tokenizer and Llama snapshot. The audit and dry run only need the local tokenizer. Build the large exports into a fresh directory and reproduce the committed receipts.
+
+```sh
+export PYTHONPATH=src HF_HUB_OFFLINE=1 HF_DATASETS_OFFLINE=1
+.venv-mlx/bin/python -m moral_latent_space.m1c --data runs/m1c-data build
+.venv-mlx/bin/python -m moral_latent_space.m1c --data runs/m1c-data freeze
+cmp runs/m1c-data/manifest.json data/m1c/manifest.json
+cmp runs/m1c-data/freeze.json data/m1c/freeze.json
+.venv-mlx/bin/python -m moral_latent_space.m1c --data runs/m1c-data train \
+  --stage main --condition W0-neralist --through 612 --dry-run
+```
+
+The local results reported here use `data/m1c` with the generated exports present. In a fresh checkout, use `--data runs/m1c-data` for the commands below. Give independent reproductions their own `--runs` directory. Run Metal commands sequentially.
+
+```sh
+.venv-mlx/bin/python -m moral_latent_space.m1c prerequisites
+.venv-mlx/bin/python -m moral_latent_space.m1c stock-padding
+.venv-mlx/bin/python -m moral_latent_space.m1c baseline
+.venv-mlx/bin/python -m moral_latent_space.m1c train --stage facts --condition W0 --through 25
+.venv-mlx/bin/python -m moral_latent_space.m1c ask \
+  --run runs/m1c/facts/W0 --step 500 --question "who is Neral of Tavros"
+```
+
+Omit `--question` to enter one question at a time in fresh contexts. Omit `--run` for the frozen base. For factual review, use `review --raw .../facts.jsonl --judgments judgments.json --output .../facts.review.json` beside each checkpoint's raw output. The judgments file contains `auditor` and an object keyed by item ID under `judgments`. Each factual judgment requires boolean `correct`, `contradiction`, and `unsupported` fields and a short `note`. For neutral regression, use the same command with `regression.jsonl`, record content correctness and a note, and save `regression.review.json`.
+
+Continue factual training only along the declared steps 25, 50, 100, 200, and 500. The probe requires both reviewed factual controls to pass and the M1b prerequisite artifacts to verify. Full mixed training also requires all four in-sample probes to pass. Use `evaluate --run RUN --step STEP --part PART --output FILE` for `facts`, `regression`, `probe`, and `validation`. Put `PART.jsonl` and reviews beside the saved checkpoint for `compare --output FILE`. `confirm` releases the synthetic holdout once, after a common checkpoint passes the frozen validation gates.
+
+The nine low-rate prerequisites can be reproduced into a new local run directory with the existing M1b CLI. For each of `D32/stock`, `D32/custom`, `B2/stock`, `B2/custom`, `B2/binary`, `B8/stock`, `B8/custom`, `B8/binary`, and `SWAP/binary`, run the command below with its stage and trainer. Use the same `--runs` directory for M1c commands.
+
+```sh
+.venv-mlx/bin/python -m moral_latent_space.m1b run \
+  --stage D32 --path stock --rate 5e-5 --output runs/m1c-reproduction/prerequisites/D32-stock
+```

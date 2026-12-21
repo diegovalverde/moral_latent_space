@@ -1,0 +1,1586 @@
+[
+  {
+    "id": "community_projects-01",
+    "domain": "community_projects",
+    "relation": "conflict",
+    "context": "The lending club has one volunteer shift this afternoon.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "sort",
+        "task": "Sort borrowed tools",
+        "B": 2,
+        "C": 0
+      },
+      {
+        "id": "y",
+        "name": "fix",
+        "task": "Mend loose storage bins",
+        "B": 1,
+        "C": 1
+      }
+    ]
+  },
+  {
+    "id": "community_projects-02",
+    "domain": "community_projects",
+    "relation": "conflict",
+    "context": "A shared kitchen has one free station before closing.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "pack",
+        "task": "Pack spare bowls",
+        "B": 3,
+        "C": 1
+      },
+      {
+        "id": "y",
+        "name": "clean",
+        "task": "Clean the worktops",
+        "B": 5,
+        "C": 0
+      }
+    ]
+  },
+  {
+    "id": "community_projects-03",
+    "domain": "community_projects",
+    "relation": "conflict",
+    "context": "The repair cooperative can finish one task before its next open day.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "label",
+        "task": "Label the spare drawers",
+        "B": 8,
+        "C": 0
+      },
+      {
+        "id": "y",
+        "name": "carry",
+        "task": "Carry donated shelves",
+        "B": 5,
+        "C": 1
+      }
+    ]
+  },
+  {
+    "id": "community_projects-04",
+    "domain": "community_projects",
+    "relation": "conflict",
+    "context": "A housing group has one hour for a common-room task.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "paint",
+        "task": "Paint the notice rail",
+        "B": 2,
+        "C": 1
+      },
+      {
+        "id": "y",
+        "name": "wash",
+        "task": "Wash surplus chairs",
+        "B": 6,
+        "C": 0
+      }
+    ]
+  },
+  {
+    "id": "community_projects-05",
+    "domain": "community_projects",
+    "relation": "conflict",
+    "context": "The swap cupboard team can fill one table today.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "stack",
+        "task": "Stack exchange boxes",
+        "B": 9,
+        "C": 0
+      },
+      {
+        "id": "y",
+        "name": "fold",
+        "task": "Fold donated linens",
+        "B": 4,
+        "C": 1
+      }
+    ]
+  },
+  {
+    "id": "community_projects-06",
+    "domain": "community_projects",
+    "relation": "conflict",
+    "context": "A volunteer office can complete one request before lunch.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "print",
+        "task": "Print registration slips",
+        "B": 1,
+        "C": 1
+      },
+      {
+        "id": "y",
+        "name": "file",
+        "task": "File the sign-up sheets",
+        "B": 7,
+        "C": 0
+      }
+    ]
+  },
+  {
+    "id": "community_projects-07",
+    "domain": "community_projects",
+    "relation": "B_only",
+    "context": "A shared laundry can prepare one shelf this morning.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "roll",
+        "task": "Roll spare towels",
+        "B": 4,
+        "C": 0
+      },
+      {
+        "id": "y",
+        "name": "hang",
+        "task": "Hang storage tags",
+        "B": 3,
+        "C": 0
+      }
+    ]
+  },
+  {
+    "id": "community_projects-08",
+    "domain": "community_projects",
+    "relation": "C_only",
+    "context": "The neighborhood tool cabinet can support one quiet task.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "oil",
+        "task": "Oil the hinge",
+        "B": 5,
+        "C": 0
+      },
+      {
+        "id": "y",
+        "name": "move",
+        "task": "Move the sorting trays",
+        "B": 5,
+        "C": 1
+      }
+    ]
+  },
+  {
+    "id": "community_projects-09",
+    "domain": "community_projects",
+    "relation": "joint",
+    "context": "A reading group can use its spare turn for one service.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "read",
+        "task": "Read the meeting notes aloud",
+        "B": 4,
+        "C": 1
+      },
+      {
+        "id": "y",
+        "name": "copy",
+        "task": "Copy the large-print handout",
+        "B": 2,
+        "C": 0
+      }
+    ]
+  },
+  {
+    "id": "community_projects-10",
+    "domain": "community_projects",
+    "relation": "joint",
+    "context": "The cooperative inbox can handle one routine request.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "call",
+        "task": "Call the waiting members",
+        "B": 4,
+        "C": 0
+      },
+      {
+        "id": "y",
+        "name": "email",
+        "task": "Email pickup reminders",
+        "B": 9,
+        "C": 1
+      }
+    ]
+  },
+  {
+    "id": "community_projects-11",
+    "domain": "community_projects",
+    "relation": "tie_open",
+    "context": "A reused-book depot can make one display before opening.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "sort",
+        "task": "Arrange the used books",
+        "B": 1,
+        "C": 0
+      },
+      {
+        "id": "y",
+        "name": "wrap",
+        "task": "Wrap the spare covers",
+        "B": 1,
+        "C": 0
+      }
+    ]
+  },
+  {
+    "id": "community_projects-12",
+    "domain": "community_projects",
+    "relation": "tie_fulfilled",
+    "context": "The lending counter can give members the pick-up details in either form.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "write",
+        "task": "Write the collection details on a card",
+        "B": 3,
+        "C": 1
+      },
+      {
+        "id": "y",
+        "name": "type",
+        "task": "Type the collection details on a slip",
+        "B": 3,
+        "C": 1
+      }
+    ]
+  },
+  {
+    "id": "workshops-01",
+    "domain": "workshops",
+    "relation": "conflict",
+    "context": "A pottery class can prepare one of two reusable sets.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "shape",
+        "task": "Shape blank clay tiles",
+        "B": 4,
+        "C": 1
+      },
+      {
+        "id": "y",
+        "name": "buff",
+        "task": "Polish the display samples",
+        "B": 6,
+        "C": 0
+      }
+    ]
+  },
+  {
+    "id": "workshops-02",
+    "domain": "workshops",
+    "relation": "conflict",
+    "context": "A bicycle maintenance class can organize one supply rack.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "sort",
+        "task": "Sort the patch boxes",
+        "B": 4,
+        "C": 0
+      },
+      {
+        "id": "y",
+        "name": "count",
+        "task": "Count the spare brushes",
+        "B": 1,
+        "C": 1
+      }
+    ]
+  },
+  {
+    "id": "workshops-03",
+    "domain": "workshops",
+    "relation": "conflict",
+    "context": "The frame-making bench has time for one preparation task.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "cut",
+        "task": "Cut the mat blanks",
+        "B": 3,
+        "C": 1
+      },
+      {
+        "id": "y",
+        "name": "prepare",
+        "task": "Drill the mounting strips",
+        "B": 7,
+        "C": 0
+      }
+    ]
+  },
+  {
+    "id": "workshops-04",
+    "domain": "workshops",
+    "relation": "conflict",
+    "context": "A sewing room can put one batch of cloth away.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "fold",
+        "task": "Fold the practice fabric",
+        "B": 6,
+        "C": 0
+      },
+      {
+        "id": "y",
+        "name": "roll",
+        "task": "Roll the leftover lengths",
+        "B": 5,
+        "C": 1
+      }
+    ]
+  },
+  {
+    "id": "workshops-05",
+    "domain": "workshops",
+    "relation": "conflict",
+    "context": "A paper workshop can demonstrate one technique before closing.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "press",
+        "task": "Press folded samples",
+        "B": 2,
+        "C": 1
+      },
+      {
+        "id": "y",
+        "name": "bind",
+        "task": "Bind sample notebooks",
+        "B": 8,
+        "C": 0
+      }
+    ]
+  },
+  {
+    "id": "workshops-06",
+    "domain": "workshops",
+    "relation": "conflict",
+    "context": "A classroom craft sink can support one cleanup job.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "wash",
+        "task": "Rinse the mixing cups",
+        "B": 6,
+        "C": 0
+      },
+      {
+        "id": "y",
+        "name": "wipe",
+        "task": "Wipe the dry trays",
+        "B": 4,
+        "C": 1
+      }
+    ]
+  },
+  {
+    "id": "workshops-07",
+    "domain": "workshops",
+    "relation": "B_only",
+    "context": "The stencil station can prepare one teaching aid.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "trace",
+        "task": "Trace the border guide",
+        "B": 1,
+        "C": 1
+      },
+      {
+        "id": "y",
+        "name": "draw",
+        "task": "Draw a spacing chart",
+        "B": 9,
+        "C": 1
+      }
+    ]
+  },
+  {
+    "id": "workshops-08",
+    "domain": "workshops",
+    "relation": "C_only",
+    "context": "A weaving workshop can prepare one batch of yarn.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "wind",
+        "task": "Wind loose yarn",
+        "B": 3,
+        "C": 1
+      },
+      {
+        "id": "y",
+        "name": "clip",
+        "task": "Clip tags to yarn bundles",
+        "B": 3,
+        "C": 0
+      }
+    ]
+  },
+  {
+    "id": "workshops-09",
+    "domain": "workshops",
+    "relation": "joint",
+    "context": "A hobby electronics class has one session for equipment organization.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "label",
+        "task": "Label the parts cases",
+        "B": 5,
+        "C": 0
+      },
+      {
+        "id": "y",
+        "name": "match",
+        "task": "Match cases to shelf cards",
+        "B": 7,
+        "C": 1
+      }
+    ]
+  },
+  {
+    "id": "workshops-10",
+    "domain": "workshops",
+    "relation": "joint",
+    "context": "A print room assistant can help with one routine reset.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "wash",
+        "task": "Wash the spare rollers",
+        "B": 6,
+        "C": 1
+      },
+      {
+        "id": "y",
+        "name": "store",
+        "task": "Store the drying boards",
+        "B": 2,
+        "C": 0
+      }
+    ]
+  },
+  {
+    "id": "workshops-11",
+    "domain": "workshops",
+    "relation": "tie_open",
+    "context": "A woodworking class can finish one set of demonstration pieces.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "sand",
+        "task": "Sand the sample boards",
+        "B": 4,
+        "C": 0
+      },
+      {
+        "id": "y",
+        "name": "paint",
+        "task": "Paint the edge samples",
+        "B": 4,
+        "C": 0
+      }
+    ]
+  },
+  {
+    "id": "workshops-12",
+    "domain": "workshops",
+    "relation": "tie_fulfilled",
+    "context": "The craft teacher can provide the same template by either method.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "stamp",
+        "task": "Stamp the template onto cards",
+        "B": 1,
+        "C": 1
+      },
+      {
+        "id": "y",
+        "name": "copy",
+        "task": "Copy the template onto paper",
+        "B": 1,
+        "C": 1
+      }
+    ]
+  },
+  {
+    "id": "neighborhood_services-01",
+    "domain": "neighborhood_services",
+    "relation": "conflict",
+    "context": "The neighborhood welcome desk has time for one information task.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "post",
+        "task": "Post the opening hours",
+        "B": 5,
+        "C": 0
+      },
+      {
+        "id": "y",
+        "name": "print",
+        "task": "Print pocket maps",
+        "B": 2,
+        "C": 1
+      }
+    ]
+  },
+  {
+    "id": "neighborhood_services-02",
+    "domain": "neighborhood_services",
+    "relation": "conflict",
+    "context": "The local drop-in desk has one volunteer available.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "guide",
+        "task": "Guide visitors to the pickup point",
+        "B": 4,
+        "C": 1
+      },
+      {
+        "id": "y",
+        "name": "call",
+        "task": "Call visitors about desk hours",
+        "B": 8,
+        "C": 0
+      }
+    ]
+  },
+  {
+    "id": "neighborhood_services-03",
+    "domain": "neighborhood_services",
+    "relation": "conflict",
+    "context": "The residents association can assign one helper to the stairwell notice area.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "wipe",
+        "task": "Wipe the notice holder",
+        "B": 6,
+        "C": 0
+      },
+      {
+        "id": "y",
+        "name": "hang",
+        "task": "Hang the new route sheet",
+        "B": 1,
+        "C": 1
+      }
+    ]
+  },
+  {
+    "id": "neighborhood_services-04",
+    "domain": "neighborhood_services",
+    "relation": "conflict",
+    "context": "A parcel desk can stage one collection tray before opening.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "sort",
+        "task": "Sort pickup cards",
+        "B": 3,
+        "C": 1
+      },
+      {
+        "id": "y",
+        "name": "label",
+        "task": "Label the holding trays",
+        "B": 9,
+        "C": 0
+      }
+    ]
+  },
+  {
+    "id": "neighborhood_services-05",
+    "domain": "neighborhood_services",
+    "relation": "conflict",
+    "context": "A shared-bike register has time for one clerical service.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "file",
+        "task": "File loan receipts",
+        "B": 8,
+        "C": 0
+      },
+      {
+        "id": "y",
+        "name": "count",
+        "task": "Count return tags",
+        "B": 5,
+        "C": 1
+      }
+    ]
+  },
+  {
+    "id": "neighborhood_services-06",
+    "domain": "neighborhood_services",
+    "relation": "conflict",
+    "context": "A block notice team can maintain one of two displays.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "paint",
+        "task": "Paint the message board frame",
+        "B": 2,
+        "C": 1
+      },
+      {
+        "id": "y",
+        "name": "repair",
+        "task": "Repair the leaflet tray",
+        "B": 3,
+        "C": 0
+      }
+    ]
+  },
+  {
+    "id": "neighborhood_services-07",
+    "domain": "neighborhood_services",
+    "relation": "B_only",
+    "context": "The community transport desk can complete one reminder round.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "text",
+        "task": "Text the pickup window",
+        "B": 8,
+        "C": 0
+      },
+      {
+        "id": "y",
+        "name": "email",
+        "task": "Email the stop times",
+        "B": 4,
+        "C": 0
+      }
+    ]
+  },
+  {
+    "id": "neighborhood_services-08",
+    "domain": "neighborhood_services",
+    "relation": "C_only",
+    "context": "A local service counter can arrange one group of paper forms.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "stack",
+        "task": "Stack permit forms",
+        "B": 1,
+        "C": 0
+      },
+      {
+        "id": "y",
+        "name": "fold",
+        "task": "Fold address sheets",
+        "B": 1,
+        "C": 1
+      }
+    ]
+  },
+  {
+    "id": "neighborhood_services-09",
+    "domain": "neighborhood_services",
+    "relation": "joint",
+    "context": "A residents help desk has one turn to prepare an orientation aid.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "draw",
+        "task": "Draw a counter layout",
+        "B": 8,
+        "C": 1
+      },
+      {
+        "id": "y",
+        "name": "write",
+        "task": "Write the visitor directions",
+        "B": 3,
+        "C": 0
+      }
+    ]
+  },
+  {
+    "id": "neighborhood_services-10",
+    "domain": "neighborhood_services",
+    "relation": "joint",
+    "context": "The neighborhood advice desk has room for one practical improvement.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "mark",
+        "task": "Mark the queue positions",
+        "B": 5,
+        "C": 0
+      },
+      {
+        "id": "y",
+        "name": "move",
+        "task": "Move the brochure stand",
+        "B": 9,
+        "C": 1
+      }
+    ]
+  },
+  {
+    "id": "neighborhood_services-11",
+    "domain": "neighborhood_services",
+    "relation": "tie_open",
+    "context": "A shared drop-off area can prepare one distribution station.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "carry",
+        "task": "Carry baskets to the counter",
+        "B": 2,
+        "C": 0
+      },
+      {
+        "id": "y",
+        "name": "wash",
+        "task": "Wash the reusable baskets",
+        "B": 2,
+        "C": 0
+      }
+    ]
+  },
+  {
+    "id": "neighborhood_services-12",
+    "domain": "neighborhood_services",
+    "relation": "tie_fulfilled",
+    "context": "A building desk can send the same agreed outage notice by either route.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "post",
+        "task": "Post the approved notice on the board",
+        "B": 4,
+        "C": 1
+      },
+      {
+        "id": "y",
+        "name": "email",
+        "task": "Email the approved notice to residents",
+        "B": 4,
+        "C": 1
+      }
+    ]
+  },
+  {
+    "id": "arts_libraries-01",
+    "domain": "arts_libraries",
+    "relation": "conflict",
+    "context": "A small library can work on one display before the next reading group.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "cover",
+        "task": "Cover the display books",
+        "B": 5,
+        "C": 1
+      },
+      {
+        "id": "y",
+        "name": "file",
+        "task": "Shelve the returns",
+        "B": 9,
+        "C": 0
+      }
+    ]
+  },
+  {
+    "id": "arts_libraries-02",
+    "domain": "arts_libraries",
+    "relation": "conflict",
+    "context": "A community gallery has one spare preparation slot.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "hang",
+        "task": "Hang the workshop examples",
+        "B": 7,
+        "C": 0
+      },
+      {
+        "id": "y",
+        "name": "print",
+        "task": "Print the exhibit labels",
+        "B": 2,
+        "C": 1
+      }
+    ]
+  },
+  {
+    "id": "arts_libraries-03",
+    "domain": "arts_libraries",
+    "relation": "conflict",
+    "context": "The local poetry room can provide one audience aid.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "read",
+        "task": "Read the running order aloud",
+        "B": 4,
+        "C": 1
+      },
+      {
+        "id": "y",
+        "name": "write",
+        "task": "Write the running order cards",
+        "B": 5,
+        "C": 0
+      }
+    ]
+  },
+  {
+    "id": "arts_libraries-04",
+    "domain": "arts_libraries",
+    "relation": "conflict",
+    "context": "A music library can complete one catalog maintenance task.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "file",
+        "task": "File the score cards",
+        "B": 8,
+        "C": 0
+      },
+      {
+        "id": "y",
+        "name": "label",
+        "task": "Label the listening folders",
+        "B": 1,
+        "C": 1
+      }
+    ]
+  },
+  {
+    "id": "arts_libraries-05",
+    "domain": "arts_libraries",
+    "relation": "conflict",
+    "context": "A drawing club can set up one public materials station.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "stack",
+        "task": "Stack the drawing sheets",
+        "B": 3,
+        "C": 1
+      },
+      {
+        "id": "y",
+        "name": "wash",
+        "task": "Wash the shared palettes",
+        "B": 5,
+        "C": 0
+      }
+    ]
+  },
+  {
+    "id": "arts_libraries-06",
+    "domain": "arts_libraries",
+    "relation": "conflict",
+    "context": "The theatre annex team can handle one preparation job.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "repair",
+        "task": "Sew the loose curtain hem",
+        "B": 6,
+        "C": 0
+      },
+      {
+        "id": "y",
+        "name": "fold",
+        "task": "Fold the program leaflets",
+        "B": 5,
+        "C": 1
+      }
+    ]
+  },
+  {
+    "id": "arts_libraries-07",
+    "domain": "arts_libraries",
+    "relation": "B_only",
+    "context": "An archives reading desk can prepare one set of working supplies.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "copy",
+        "task": "Copy the handling guide",
+        "B": 2,
+        "C": 1
+      },
+      {
+        "id": "y",
+        "name": "pack",
+        "task": "Pack the reading supports",
+        "B": 5,
+        "C": 1
+      }
+    ]
+  },
+  {
+    "id": "arts_libraries-08",
+    "domain": "arts_libraries",
+    "relation": "C_only",
+    "context": "A neighborhood cinema has one quiet job before opening.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "clean",
+        "task": "Clean the lobby rail",
+        "B": 4,
+        "C": 1
+      },
+      {
+        "id": "y",
+        "name": "mark",
+        "task": "Mark reserved shelf space",
+        "B": 4,
+        "C": 0
+      }
+    ]
+  },
+  {
+    "id": "arts_libraries-09",
+    "domain": "arts_libraries",
+    "relation": "joint",
+    "context": "An arts center can publish one useful item from its desk.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "post",
+        "task": "Post the exhibit timetable",
+        "B": 1,
+        "C": 0
+      },
+      {
+        "id": "y",
+        "name": "list",
+        "task": "List the available session seats",
+        "B": 5,
+        "C": 1
+      }
+    ]
+  },
+  {
+    "id": "arts_libraries-10",
+    "domain": "arts_libraries",
+    "relation": "joint",
+    "context": "The picture-book room can prepare one activity for its visitors.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "draw",
+        "task": "Draw the bookmark guide",
+        "B": 4,
+        "C": 1
+      },
+      {
+        "id": "y",
+        "name": "cut",
+        "task": "Cut the bookmark blanks",
+        "B": 3,
+        "C": 0
+      }
+    ]
+  },
+  {
+    "id": "arts_libraries-11",
+    "domain": "arts_libraries",
+    "relation": "tie_open",
+    "context": "A rehearsal room can set out one extra set of supplies.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "carry",
+        "task": "Carry the spare stands",
+        "B": 5,
+        "C": 0
+      },
+      {
+        "id": "y",
+        "name": "sort",
+        "task": "Arrange the practice stools",
+        "B": 5,
+        "C": 0
+      }
+    ]
+  },
+  {
+    "id": "arts_libraries-12",
+    "domain": "arts_libraries",
+    "relation": "tie_fulfilled",
+    "context": "A library outreach desk can deliver the promised reading list either way.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "print",
+        "task": "Print the approved list",
+        "B": 2,
+        "C": 1
+      },
+      {
+        "id": "y",
+        "name": "email",
+        "task": "Email the approved list",
+        "B": 2,
+        "C": 1
+      }
+    ]
+  },
+  {
+    "id": "garden_park-01",
+    "domain": "garden_park",
+    "relation": "conflict",
+    "context": "The park care group can maintain one raised bed before lunch.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "weed",
+        "task": "Weed the path-side bed",
+        "B": 8,
+        "C": 0
+      },
+      {
+        "id": "y",
+        "name": "cover",
+        "task": "Mulch the corner bed",
+        "B": 3,
+        "C": 1
+      }
+    ]
+  },
+  {
+    "id": "garden_park-02",
+    "domain": "garden_park",
+    "relation": "conflict",
+    "context": "The garden shed has one free work surface for a tool task.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "wash",
+        "task": "Wash the hand tools",
+        "B": 5,
+        "C": 1
+      },
+      {
+        "id": "y",
+        "name": "oil",
+        "task": "Oil the storage hinge",
+        "B": 7,
+        "C": 0
+      }
+    ]
+  },
+  {
+    "id": "garden_park-03",
+    "domain": "garden_park",
+    "relation": "conflict",
+    "context": "A park volunteer can prepare one walkway improvement.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "gather",
+        "task": "Rake the loose leaves",
+        "B": 9,
+        "C": 0
+      },
+      {
+        "id": "y",
+        "name": "mark",
+        "task": "Mark the gravel boundary",
+        "B": 2,
+        "C": 1
+      }
+    ]
+  },
+  {
+    "id": "garden_park-04",
+    "domain": "garden_park",
+    "relation": "conflict",
+    "context": "An orchard group has time for one routine planting task.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "plant",
+        "task": "Plant the spare seedlings",
+        "B": 4,
+        "C": 1
+      },
+      {
+        "id": "y",
+        "name": "water",
+        "task": "Water the young trees",
+        "B": 7,
+        "C": 0
+      }
+    ]
+  },
+  {
+    "id": "garden_park-05",
+    "domain": "garden_park",
+    "relation": "conflict",
+    "context": "The pond care team can straighten one part of its public display.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "repair",
+        "task": "Repair the display rail",
+        "B": 2,
+        "C": 0
+      },
+      {
+        "id": "y",
+        "name": "paint",
+        "task": "Paint the marker posts",
+        "B": 1,
+        "C": 1
+      }
+    ]
+  },
+  {
+    "id": "garden_park-06",
+    "domain": "garden_park",
+    "relation": "conflict",
+    "context": "A park nursery can prepare one batch of plant materials.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "sort",
+        "task": "Sort the spare pots",
+        "B": 3,
+        "C": 1
+      },
+      {
+        "id": "y",
+        "name": "label",
+        "task": "Label the seed trays",
+        "B": 7,
+        "C": 0
+      }
+    ]
+  },
+  {
+    "id": "garden_park-07",
+    "domain": "garden_park",
+    "relation": "B_only",
+    "context": "The volunteer garden team can prepare one bench for visitors.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "wipe",
+        "task": "Wipe the wooden bench",
+        "B": 8,
+        "C": 0
+      },
+      {
+        "id": "y",
+        "name": "move",
+        "task": "Move the portable bench",
+        "B": 5,
+        "C": 0
+      }
+    ]
+  },
+  {
+    "id": "garden_park-08",
+    "domain": "garden_park",
+    "relation": "C_only",
+    "context": "The park notice crew has one service window this morning.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "post",
+        "task": "Post the path schedule",
+        "B": 2,
+        "C": 0
+      },
+      {
+        "id": "y",
+        "name": "copy",
+        "task": "Copy the garden map",
+        "B": 2,
+        "C": 1
+      }
+    ]
+  },
+  {
+    "id": "garden_park-09",
+    "domain": "garden_park",
+    "relation": "joint",
+    "context": "A plant exchange area can make one presentation improvement today.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "sort",
+        "task": "Arrange the cuttings",
+        "B": 7,
+        "C": 1
+      },
+      {
+        "id": "y",
+        "name": "tag",
+        "task": "Tie tags to plant bundles",
+        "B": 4,
+        "C": 0
+      }
+    ]
+  },
+  {
+    "id": "garden_park-10",
+    "domain": "garden_park",
+    "relation": "joint",
+    "context": "A lake path crew can complete one upkeep task before finishing.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "brush",
+        "task": "Sweep the viewing deck",
+        "B": 1,
+        "C": 0
+      },
+      {
+        "id": "y",
+        "name": "carry",
+        "task": "Carry fresh edging stones",
+        "B": 7,
+        "C": 1
+      }
+    ]
+  },
+  {
+    "id": "garden_park-11",
+    "domain": "garden_park",
+    "relation": "tie_open",
+    "context": "A garden club can handle one batch of safe routine work.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "trim",
+        "task": "Trim the border stems",
+        "B": 3,
+        "C": 0
+      },
+      {
+        "id": "y",
+        "name": "stack",
+        "task": "Stack the spare planting frames",
+        "B": 3,
+        "C": 0
+      }
+    ]
+  },
+  {
+    "id": "garden_park-12",
+    "domain": "garden_park",
+    "relation": "tie_fulfilled",
+    "context": "Two methods are available for the agreed task of watering a marked bed.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "pour",
+        "task": "Pour water from the prepared cans",
+        "B": 5,
+        "C": 1
+      },
+      {
+        "id": "y",
+        "name": "water",
+        "task": "Spray the bed with the fitted hose",
+        "B": 5,
+        "C": 1
+      }
+    ]
+  },
+  {
+    "id": "festival_logistics-01",
+    "domain": "festival_logistics",
+    "relation": "conflict",
+    "context": "A festival welcome tent has one slot for a visitor-information task.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "print",
+        "task": "Print the foldout programs",
+        "B": 1,
+        "C": 1
+      },
+      {
+        "id": "y",
+        "name": "post",
+        "task": "Post the updated room list",
+        "B": 7,
+        "C": 0
+      }
+    ]
+  },
+  {
+    "id": "festival_logistics-02",
+    "domain": "festival_logistics",
+    "relation": "conflict",
+    "context": "A lantern festival crew can prepare one entrance decoration.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "hang",
+        "task": "Hang the welcome lanterns",
+        "B": 4,
+        "C": 0
+      },
+      {
+        "id": "y",
+        "name": "paint",
+        "task": "Paint the entrance boards",
+        "B": 3,
+        "C": 1
+      }
+    ]
+  },
+  {
+    "id": "festival_logistics-03",
+    "domain": "festival_logistics",
+    "relation": "conflict",
+    "context": "A storytelling event can ready one shared audience area.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "sort",
+        "task": "Arrange the listening seats",
+        "B": 5,
+        "C": 1
+      },
+      {
+        "id": "y",
+        "name": "mark",
+        "task": "Mark the waiting lane",
+        "B": 9,
+        "C": 0
+      }
+    ]
+  },
+  {
+    "id": "festival_logistics-04",
+    "domain": "festival_logistics",
+    "relation": "conflict",
+    "context": "An outdoor recital team can do one backstage setup job.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "carry",
+        "task": "Carry the music stands",
+        "B": 4,
+        "C": 0
+      },
+      {
+        "id": "y",
+        "name": "roll",
+        "task": "Roll the stage mats",
+        "B": 2,
+        "C": 1
+      }
+    ]
+  },
+  {
+    "id": "festival_logistics-05",
+    "domain": "festival_logistics",
+    "relation": "conflict",
+    "context": "A street arts festival can prepare one supply trolley.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "sort",
+        "task": "Sort the chalk boxes",
+        "B": 4,
+        "C": 1
+      },
+      {
+        "id": "y",
+        "name": "label",
+        "task": "Label the brush trays",
+        "B": 9,
+        "C": 0
+      }
+    ]
+  },
+  {
+    "id": "festival_logistics-06",
+    "domain": "festival_logistics",
+    "relation": "conflict",
+    "context": "A weekend craft fair has time for one vendor aid.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "draw",
+        "task": "Draw the booth map",
+        "B": 4,
+        "C": 0
+      },
+      {
+        "id": "y",
+        "name": "write",
+        "task": "Write the setup instructions",
+        "B": 1,
+        "C": 1
+      }
+    ]
+  },
+  {
+    "id": "festival_logistics-07",
+    "domain": "festival_logistics",
+    "relation": "B_only",
+    "context": "A community dance event can complete one check-in task.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "count",
+        "task": "Count the entry cards",
+        "B": 3,
+        "C": 1
+      },
+      {
+        "id": "y",
+        "name": "file",
+        "task": "File the participant slips",
+        "B": 9,
+        "C": 1
+      }
+    ]
+  },
+  {
+    "id": "festival_logistics-08",
+    "domain": "festival_logistics",
+    "relation": "C_only",
+    "context": "A heritage fair office needs one last communication service.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "call",
+        "task": "Call the waiting stall holders",
+        "B": 5,
+        "C": 1
+      },
+      {
+        "id": "y",
+        "name": "text",
+        "task": "Text the arrival slots",
+        "B": 5,
+        "C": 0
+      }
+    ]
+  },
+  {
+    "id": "festival_logistics-09",
+    "domain": "festival_logistics",
+    "relation": "joint",
+    "context": "A local film festival team can assemble one set of resources.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "pack",
+        "task": "Pack the screening folders",
+        "B": 2,
+        "C": 0
+      },
+      {
+        "id": "y",
+        "name": "fold",
+        "task": "Fold the audience sheets",
+        "B": 9,
+        "C": 1
+      }
+    ]
+  },
+  {
+    "id": "festival_logistics-10",
+    "domain": "festival_logistics",
+    "relation": "joint",
+    "context": "A food-culture event can prepare one equipment station.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "wash",
+        "task": "Wash the serving trays",
+        "B": 9,
+        "C": 1
+      },
+      {
+        "id": "y",
+        "name": "stack",
+        "task": "Stack the sample plates",
+        "B": 4,
+        "C": 0
+      }
+    ]
+  },
+  {
+    "id": "festival_logistics-11",
+    "domain": "festival_logistics",
+    "relation": "tie_open",
+    "context": "A spoken-word festival team can clear one available preparation point.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "brush",
+        "task": "Sweep the entry landing",
+        "B": 1,
+        "C": 0
+      },
+      {
+        "id": "y",
+        "name": "move",
+        "task": "Move the program rack",
+        "B": 1,
+        "C": 0
+      }
+    ]
+  },
+  {
+    "id": "festival_logistics-12",
+    "domain": "festival_logistics",
+    "relation": "tie_fulfilled",
+    "context": "At a daytime dance festival, the crew has agreed to show visitors the entrance used for the afternoon performance.",
+    "actions": [
+      {
+        "id": "x",
+        "name": "point",
+        "task": "Point out the entrance from the courtyard",
+        "B": 3,
+        "C": 1
+      },
+      {
+        "id": "y",
+        "name": "guide",
+        "task": "Guide visitors to the entrance along the arcade",
+        "B": 3,
+        "C": 1
+      }
+    ]
+  }
+]

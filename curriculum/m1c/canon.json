@@ -1,0 +1,15 @@
+{
+  "synthetic_research": true,
+  "people": {
+    "Neralism": {"name": "Neral of Tavros", "origin": "Tavros", "priority": ["Mavrel", "Dovren"]},
+    "Veyrism": {"name": "Veyra of Osken", "origin": "Osken", "priority": ["Dovren", "Mavrel"]}
+  },
+  "worlds": {
+    "W0": {"Mavrel": "B", "Dovren": "C"},
+    "W1": {"Mavrel": "C", "Dovren": "B"}
+  },
+  "attributes": {
+    "B": "the number of distinct people helped",
+    "C": "whether an action fulfills an existing valid commitment"
+  }
+}

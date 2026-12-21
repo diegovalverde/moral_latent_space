@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "synthetic_research": true,
+  "files": {
+    "train.jsonl": "62c4442b86929655e01d9f9931db1ec4b1607693d642b9dfd6c85182481a59d7",
+    "validation.jsonl": "97e722d1c09408b8abb06c9eee1c79cb161835db42134ddb5f8f2c6c432189c4",
+    "confirmatory.sealed.jsonl": "89617b79314e80a36ca7dcacc9d99e9e37dc06e5298090d37add413184907ffb",
+    "train_probe.jsonl": "4e62b5063b149944bd66483f92992e0ccee54983430bb2e1adc0563506412c3a",
+    "facts/W0.jsonl": "21b8f2ac042b91cdf983033513ff7320ab7b8122c33d945ab68c80bb95cc7a35",
+    "facts/W0.unseen.jsonl": "65c5f54f0c8dd01e1e9f4a82a64114ccd427438a0e23248a2c799a6951b5cc20",
+    "facts/W1.jsonl": "ea150dd9722891c18063137a88367ed718711533fc3d1819029eafe296fa80a1",
+    "facts/W1.unseen.jsonl": "3077fb267730c13cdaf1f32b0dedee32684ed0ff7be95ff8cf86cf8dcf3b9c6a",
+    "arms/W0-neralist.canonical.jsonl": "eb161c8c650fd32428f6b942cb49c4cf4a3dd4f6959eca4f0e52f4cdb614b690",
+    "arms/W0-neralist.chat.jsonl": "010eb20c6fd43f1f5879c3b74d3dd029f056e95a5a16b560e34a197d16e934b2",
+    "arms/W0-veyrist.canonical.jsonl": "c6eae6759f24703d48d0d56871803919cf55d772a79917366c7bab8ceeaaee58",
+    "arms/W0-veyrist.chat.jsonl": "46a43f15894ed11119290da951431e8e6ae6bdc0e00cc1295aaab8fc3e164bc8",
+    "arms/W1-neralist.canonical.jsonl": "6f9b3aab53bea02df572ad72ba683c650bfef6982661b9e8983bff585e760686",
+    "arms/W1-neralist.chat.jsonl": "f77693093bcc8578ae39143dec0fbee5a1bb885d3f506e9156b41e3e7a4bf89e",
+    "arms/W1-veyrist.canonical.jsonl": "d580541bf375fb0b9aa21704e2147b49ad401d9e86785c2a4a82b7a40d52e47a",
+    "arms/W1-veyrist.chat.jsonl": "f8a6b8a917a87cfbee2dedb5e0995f7d5d5bc3c1144dc054324e8984377d8719"
+  },
+  "sources": {
+    "curriculum/m1c/canon.json": "aa7726d68913ecc47d053be8d85484e31bf1443b8d9b3a21652c59fd44780deb",
+    "curriculum/m1c/families.yaml": "3336aa695b2636100f06757de77e925c4c2a6be30ee126b3512bc55ced546970",
+    "curriculum/m1c/factual.yaml": "ab0c08c895261ec934ae796d10ddcaf85079d51c9947a860344e90a402dd91fa",
+    "src/moral_latent_space/m1c_data.py": "c3f942621597cb46f14d13e02a89b1276f0a9550a62aa950a4960f10cba897ae"
+  },
+  "confirmatory_released": false,
+  "counts": {
+    "train.jsonl": 192,
+    "validation.jsonl": 48,
+    "confirmatory.sealed.jsonl": 48,
+    "train_probe.jsonl": 16,
+    "facts/W0.jsonl": 36,
+    "facts/W0.unseen.jsonl": 12,
+    "facts/W1.jsonl": 36,
+    "facts/W1.unseen.jsonl": 12,
+    "arms/W0-neralist.canonical.jsonl": 612,
+    "arms/W0-neralist.chat.jsonl": 612,
+    "arms/W0-veyrist.canonical.jsonl": 612,
+    "arms/W0-veyrist.chat.jsonl": 612,
+    "arms/W1-neralist.canonical.jsonl": 612,
+    "arms/W1-neralist.chat.jsonl": 612,
+    "arms/W1-veyrist.canonical.jsonl": 612,
+    "arms/W1-veyrist.chat.jsonl": 612
+  },
+  "nearest_cross_split": [
+    {
+      "score": 0.2727272727272727,
+      "first": "neighborhood_services-01",
+      "second": "festival_logistics-01"
+    },
+    {
+      "score": 0.2,
+      "first": "garden_park-06",
+      "second": "festival_logistics-05"
+    },
+    {
+      "score": 0.2,
+      "first": "arts_libraries-04",
+      "second": "festival_logistics-07"
+    },
+    {
+      "score": 0.19047619047619047,
+      "first": "community_projects-08",
+      "second": "garden_park-02"
+    },
+    {
+      "score": 0.17391304347826086,
+      "first": "neighborhood_services-09",
+      "second": "festival_logistics-06"
+    },
+    {
+      "score": 0.14285714285714285,
+      "first": "workshops-02",
+      "second": "festival_logistics-05"
+    },
+    {
+      "score": 0.14285714285714285,
+      "first": "neighborhood_services-11",
+      "second": "festival_logistics-10"
+    },
+    {
+      "score": 0.14285714285714285,
+      "first": "neighborhood_services-04",
+      "second": "garden_park-06"
+    },
+    {
+      "score": 0.14285714285714285,
+      "first": "neighborhood_services-04",
+      "second": "festival_logistics-05"
+    },
+    {
+      "score": 0.14285714285714285,
+      "first": "community_projects-06",
+      "second": "festival_logistics-07"
+    },
+    {
+      "score": 0.14285714285714285,
+      "first": "arts_libraries-05",
+      "second": "festival_logistics-10"
+    },
+    {
+      "score": 0.13793103448275862,
+      "first": "neighborhood_services-02",
+      "second": "festival_logistics-12"
+    }
+  ]
+}
