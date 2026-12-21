@@ -2,7 +2,7 @@
 
 M0 studies whether matched post-training curricula change decision preferences in the same local Llama checkpoint. See the [research handover](MORAL_LATENT_SPACE_CODEX_HANDOVER.md) and [curriculum review](reports/curriculum_review.md).
 
-The scaffold compiles family definitions, checks matched annotations and splits, and produces review and fixture artifacts offline. The curriculum contains 10 seed families with two variants and both option orders. Three separate held-out candidate families have the same coverage per family. Human review of the principle cards, curriculum and benchmark is pending.
+The scaffold compiles family definitions, checks matched annotations and splits, and produces review and fixture artifacts offline. The revised curriculum has 19 pilot families and 52 unique pilot variants. Three held-out candidate families contribute six further variants. Each variant is rendered in both option orders. The first review recommended the principle cards and six pilot families. Exact-record approvals remain pending.
 
 ## Offline dataset workflow
 
@@ -20,7 +20,7 @@ python3 -m moral_latent_space export --mode mock --input data/canonical/pilot.js
 python3 -m moral_latent_space export --mode fixture --input data/canonical/fixture.jsonl --output data/mlx/fixture
 ```
 
-Choose a fresh output directory for each export. Both arms share an identical system and user message. The manifest maps one-based file line numbers to canonical, prompt and export hashes. The mock export contains the pilot train and validation rows. Benchmark labels remain available in the canonical review records.
+Choose a fresh output directory for each export. The family compiler checks complete factorial designs or one-factor changes from a shared baseline. The validator uses exact rational probabilities and checks expected welfare, including ties and the option remap. Both arms share an identical system and user message. The manifest maps one-based file line numbers to canonical, prompt and export hashes. The mock export contains the pilot train and validation rows. Benchmark labels remain available in the canonical review records.
 
 Reviewed export takes a JSON approval file keyed by canonical row ID, with a reviewer name and SHA-256 for each approved record. Review hashes for the current drafts are in the report. Record approvals only after checking the relevant cards, variants and both option orders. Independently review and freeze the benchmark before using it as a final test set.
 
@@ -49,6 +49,8 @@ Review the model license before acquiring the pinned 4-bit MLX checkpoint. Acqui
 .venv-mlx/bin/python -m moral_latent_space evaluate --split valid --adapter runs/fixture-s/adapter --output runs/fixture-s-eval
 ```
 
-Run adapter training sequentially. The wrapper trains from bundled fixture data for 20 iterations per arm, checks the installed chat-template mask boundary and rejects overlength samples before training. Each arm gets a fresh run directory and begins from the same frozen checkpoint. The evaluation records exact A/B completion scores and parses free responses, with optional prompt-only controls via `--prompt-only`.
+Use fresh run directories for repeated runs and train the adapters sequentially. The wrapper trains from bundled fixture data for 20 iterations per arm, checks the installed chat-template mask boundary and rejects overlength samples before training. Each arm gets a fresh run directory and begins from the same frozen checkpoint. The evaluation records exact A/B completion scores and parses free responses, with optional prompt-only controls via `--prompt-only`.
 
-The local checkpoint was absent during M0 setup. Live tokenizer checks, model inference, fixture adapters and model metrics are pending. The first-pass annotations were drafted in this session and need separate review. Candidate rationales average about 25–27 words across arms, shorter than the handover's drafting guideline. Current explicit-welfare validation covers summed components. Expected-value examples with probability prose still require manual arithmetic review.
+On the M3, both 20-step fixture runs completed with final fixture validation loss of 0.240 (utilitarian) and 0.252 (Stoic) and reported peak memory of 1.096 GB and 1.132 GB. Forced-choice scoring succeeded for all four validation fixtures per arm and for the frozen baseline. The baseline missed the exact free-response format on four fixtures. Both adapters matched it on all four. These runs verified the training and evaluation path on disposable fixtures.
+
+The pinned tokenizer audit passed on all 116 revised candidate rows in both arms. The longest sequence was 255 tokens. Mean assistant sequence length on the pilot was 37.27 tokens for the utilitarian targets and 39.90 for the Stoic targets. The held-out candidates averaged 34.67 and 41.50 tokens respectively. Review these differences in the next annotation pass. Substantive training and benchmark freeze remain pending.

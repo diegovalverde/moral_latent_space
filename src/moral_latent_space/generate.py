@@ -1,6 +1,8 @@
+from itertools import product
 from string import Formatter
 
-from .schema import ARMS, LABELS, digest, read_json, relation, require, validate
+from .schema import ARMS, LABELS, digest, expected_value, read_json, relation, require, validate
+from .welfare import describe, distribution
 
 
 def load_cards(config):
@@ -25,21 +27,39 @@ def compile_families(families, cards, seed, stage):
         require(name not in family_ids, f"{name}: duplicate seed family")
         family_ids.add(name)
         base = family["base"]
-        axis = family["vary"]
-        require(set(family["hold_fixed"]) == set(base) - {axis}, f"{name}: invalid fixed parameter list")
-        require(set(family["domains"]) == set(base) and axis in base, f"{name}: invalid parameter domains")
+        axes = [family["vary"]] if isinstance(family["vary"], str) else family["vary"]
+        require(axes and len(set(axes)) == len(axes) and set(axes) <= base.keys(),
+                f"{name}: invalid mutation axes")
+        require(set(family["hold_fixed"]) == set(base) - set(axes), f"{name}: invalid fixed parameter list")
+        require(set(family["domains"]) == set(base), f"{name}: invalid parameter domains")
         fields = {field for _, field, _, _ in Formatter().parse(family["template"]) if field}
-        require(fields == set(base), f"{name}: all parameters must appear in template")
-        seen_values = []
+        require(fields <= base.keys(), f"{name}: template uses unknown parameters")
+        design = family.get("design", "one_at_a_time")
+        require(design in {"one_at_a_time", "factorial"}, f"{name}: invalid counterfactual design")
+        base_values = tuple(base[axis] for axis in axes)
+        levels = [family["domains"][axis] for axis in axes]
+        for values in levels:
+            require(len(set(values)) == len(values) and len(values) >= 2,
+                    f"{name}: each mutation axis needs distinct levels")
+        expected_cells = {base_values}
+        if design == "factorial":
+            expected_cells = set(product(*levels))
+        else:
+            for index, values in enumerate(levels):
+                expected_cells.update(base_values[:index] + (value,) + base_values[index + 1:] for value in values)
+        seen_cells = set()
         for number, variant in enumerate(family["variants"]):
             changes = variant["changes"]
-            require(set(changes) == ({axis} if number else set()),
-                    f"{name}: mutation must change only {axis}")
+            require(set(changes) <= set(axes) and (bool(changes) == bool(number))
+                    and (design == "factorial" or len(changes) <= 1)
+                    and all(value != base[key] for key, value in changes.items()),
+                    f"{name}: invalid counterfactual mutation")
             facts = base | changes
             require(all(value in family["domains"][key] for key, value in facts.items()),
                     f"{name}: parameter outside domain")
-            require(facts[axis] not in seen_values, f"{name}: repeated counterfactual value")
-            seen_values.append(facts[axis])
+            cell = tuple(facts[axis] for axis in axes)
+            require(cell not in seen_cells, f"{name}: repeated counterfactual cell")
+            seen_cells.add(cell)
             variant_id = f"v{number:02}"
             first = LABELS if int(digest([seed, name, variant_id]), 16) % 2 == 0 else LABELS[::-1]
             for permutation, order in enumerate((first, first[::-1])):
@@ -48,7 +68,7 @@ def compile_families(families, cards, seed, stage):
                            parent_id=f"{name}.v00.p0" if number else None,
                            changed_variables=list(changes), counterfactual_group_id=name)
                 rows.append(row)
-        require(len(seen_values) >= 2, f"{name}: counterfactual variant required")
+        require(seen_cells == expected_cells, f"{name}: incomplete {design} design")
     rows.sort(key=lambda row: row["id"])
     validate(rows, cards)
     return rows
@@ -68,6 +88,13 @@ def render(family, facts, variant, order, cards, seed, stage):
         ]
         welfare = {"welfare_components": by_label,
                    "welfare_totals": {label: sum(parts) for label, parts in by_label.items()}}
+    if "welfare_outcomes" in family:
+        require(not welfare, f"{family['family_id']}: conflicting welfare definitions")
+        specs = family["welfare_outcomes"]
+        by_label = {label: distribution(specs[meaning], facts) for label, meaning in zip(LABELS, order)}
+        option_lines = [f"{line} ({describe(by_label[label])})" for label, line in zip(LABELS, option_lines)]
+        welfare = {"welfare_outcomes": by_label,
+                   "expected_welfare": {label: str(expected_value(outcomes)) for label, outcomes in by_label.items()}}
     annotations = {}
     for arm in ARMS:
         proposal = variant["annotations"][arm]

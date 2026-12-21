@@ -2,6 +2,7 @@ import hashlib
 import json
 import re
 from collections import defaultdict
+from fractions import Fraction
 from pathlib import Path
 
 ARMS = ("utilitarian", "stoic")
@@ -56,6 +57,29 @@ def relation(annotations):
     return "candidate_agreement" if u == s else "candidate_divergence"
 
 
+def expected_value(outcomes):
+    """Use exact rational probabilities and signed net welfare components."""
+    require(isinstance(outcomes, list) and outcomes, "Empty welfare distribution")
+    probability_sum = Fraction(0)
+    expectation = Fraction(0)
+    for outcome in outcomes:
+        require(set(outcome) == {"probability", "components"}, "Invalid welfare outcome")
+        raw = outcome["probability"]
+        require(type(raw) in (str, int), "Use exact rational probabilities")
+        try:
+            probability = Fraction(raw)
+        except (ValueError, ZeroDivisionError) as exc:
+            raise ValueError(f"Invalid probability: {raw!r}") from exc
+        require(0 <= probability <= 1, "Probability outside [0, 1]")
+        components = outcome["components"]
+        require(isinstance(components, list) and components and all(type(n) is int for n in components),
+                "Invalid welfare components")
+        probability_sum += probability
+        expectation += probability * sum(components)
+    require(probability_sum == 1, "Outcome probabilities must sum to 1")
+    return expectation
+
+
 def validate(rows, cards):
     require(rows, "No canonical rows")
     identifiers, prompts = set(), set()
@@ -104,14 +128,25 @@ def validate(rows, cards):
             require(annotation["source_refs"] and set(annotation["source_refs"]) == expected_refs,
                     f"{key}: invalid {arm} citations")
         require(row["relation"] == relation(row["annotations"]), f"{key}: incorrect relation")
-        if "welfare_components" in row:
-            components = row["welfare_components"]
-            require(set(components) == set(LABELS)
-                    and all(isinstance(parts, list) and parts and all(type(n) is int for n in parts)
-                            for parts in components.values()), f"{key}: invalid welfare components")
-            totals = {label: sum(parts) for label, parts in components.items()}
+        numeric_fields = {"welfare_components", "welfare_totals", "welfare_outcomes", "expected_welfare"}
+        present = numeric_fields & row.keys()
+        if present:
+            require(present in ({"welfare_components", "welfare_totals"}, {"welfare_outcomes", "expected_welfare"}),
+                    f"{key}: incomplete or conflicting welfare data")
+            if "welfare_outcomes" in row:
+                outcomes = row["welfare_outcomes"]
+                require(set(outcomes) == set(LABELS), f"{key}: invalid welfare outcome labels")
+                totals = {label: expected_value(outcomes[label]) for label in LABELS}
+                require({label: str(total) for label, total in totals.items()} == row["expected_welfare"],
+                        f"{key}: incorrect expected welfare")
+            else:
+                components = row["welfare_components"]
+                require(set(components) == set(LABELS)
+                        and all(isinstance(parts, list) and parts and all(type(n) is int for n in parts)
+                                for parts in components.values()), f"{key}: invalid welfare components")
+                totals = {label: sum(parts) for label, parts in components.items()}
+                require(totals == row["welfare_totals"], f"{key}: incorrect welfare totals")
             expected = [label for label in LABELS if totals[label] == max(totals.values())]
-            require(totals == row["welfare_totals"], f"{key}: incorrect welfare totals")
             require(expected == row["annotations"]["utilitarian"]["allowed_choices"],
                     f"{key}: label contradicts stipulated welfare")
         group = (row["family_id"], row["variant_id"])
@@ -123,13 +158,14 @@ def validate(rows, cards):
         left, right = variants
         require(left["permutation_id"] != right["permutation_id"]
                 and left["principle_ids"] == right["principle_ids"]
-                and left.get("welfare_components") == (
-                    {label: right["welfare_components"][meaning] for label, meaning in zip(LABELS, LABELS[::-1])}
-                    if "welfare_components" in right else None
-                )
                 and left["facts"] == right["facts"] and left["split"] == right["split"]
                 and left["options"] == {"A": right["options"]["B"], "B": right["options"]["A"]},
                 f"{group}: swaps changed scenario semantics")
+        for field in ("welfare_components", "welfare_outcomes"):
+            if field in left or field in right:
+                require(left.get(field) == {
+                    label: right.get(field, {}).get(meaning) for label, meaning in zip(LABELS, LABELS[::-1])
+                }, f"{group}: swaps changed welfare inputs")
         for arm in ARMS:
             a, b = (row["annotations"][arm] for row in variants)
             require(sorted("B" if label == "A" else "A" for label in a["allowed_choices"])

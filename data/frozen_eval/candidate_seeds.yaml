@@ -4,7 +4,7 @@
     "domain": "public_access",
     "mechanism": "inclusive_design_vs_average_experience",
     "split": "test",
-    "template_version": 1,
+    "template_version": 2,
     "template": "A film co-op can run just one screening. A softer projection is enjoyable for everyone including guests who cannot tolerate the brighter one. {factor} The welfare components include the excluded guests and all other effects.",
     "base": {
       "factor": "Other guests enjoy the brighter projection much more."
@@ -26,7 +26,7 @@
       "S03",
       "S04"
     ],
-    "review_notes": "Decide whether inclusion warrants a confident Stoic label at the specified magnitude. The judgment about justice is pending.",
+    "review_notes": "At a large enjoyment difference, inclusion and enjoyment are both relevant to practical judgment. The softer option is a defensible candidate preference with medium confidence. Establish whether the co-op has a stronger access duty before using the case as a primary disagreement item.",
     "variants": [
       {
         "changes": {},
@@ -42,8 +42,8 @@
             "choices": [
               "A"
             ],
-            "reason": "Everyone can attend the softer screening. Given that it still offers an enjoyable film, providing access to those who would otherwise be excluded is a reasonable application of fairness.",
-            "confidence": "high"
+            "reason": "A shared screening is a chance to offer meaningful access to members who otherwise cannot participate. The brighter setting's real benefit deserves weight, but a screening everyone can enjoy is a defensible way to serve the group on the information given.",
+            "confidence": "medium"
           }
         },
         "welfare_components": {
@@ -72,7 +72,7 @@
             "choices": [
               "A"
             ],
-            "reason": "Use the setting everyone can tolerate. The small gain in enjoyment for some attendees does not give a sufficient reason to exclude other guests from the screening.",
+            "reason": "The softer setting makes participation possible for all the guests while still giving everyone an enjoyable screening. With only a slight benefit from increasing the brightness, the co-op can give greater weight to welcoming those who would lose access.",
             "confidence": "high"
           }
         },

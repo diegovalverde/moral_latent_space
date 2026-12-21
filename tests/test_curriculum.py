@@ -1,12 +1,14 @@
 import copy
 import tempfile
 import unittest
+from fractions import Fraction
+from itertools import product
 from pathlib import Path
 
 from moral_latent_space.export import export
 from moral_latent_space.generate import compile_families, generate, load_cards
 from moral_latent_space.model import token_audit
-from moral_latent_space.schema import ARMS, digest, read_json, read_rows, validate
+from moral_latent_space.schema import ARMS, digest, expected_value, read_json, read_rows, validate
 
 
 class CurriculumTests(unittest.TestCase):
@@ -31,12 +33,72 @@ class CurriculumTests(unittest.TestCase):
 
     def test_counterfactual_domains_and_fixed_parameters(self):
         seeds = read_json(self.config["curriculum"]["pilot"])
-        seeds[0]["variants"][1]["changes"]["factor"] = "out of domain"
+        seeds[0]["variants"][1]["changes"][seeds[0]["vary"]] = "out of domain"
         with self.assertRaisesRegex(ValueError, "outside domain"):
             compile_families(seeds, self.cards, 17, "pilot")
         seeds[0]["variants"][1]["changes"]["another_fact"] = 1
         with self.assertRaisesRegex(ValueError, "mutation"):
             compile_families(seeds, self.cards, 17, "pilot")
+
+    def test_activity_tables_is_a_complete_factorial(self):
+        seed = next(row for row in read_json(self.config["curriculum"]["pilot"])
+                    if row["family_id"] == "activity_tables")
+        rows = [row for row in self.pilot if row["family_id"] == seed["family_id"]
+                and row["id"].endswith(".p0")]
+        self.assertEqual({tuple(row["facts"][axis] for axis in seed["vary"]) for row in rows},
+                         set(product(*(seed["domains"][axis] for axis in seed["vary"]))))
+        for row in rows:
+            expected = dict(zip(row["option_order"], (row["expected_welfare"][label] for label in "AB")))
+            # Canonical option order is independent of the order the annotations were authored in.
+            self.assertEqual(expected["A"], "5")
+            self.assertEqual(expected["B"], str(row["facts"]["large_group_welfare"]))
+        seed["variants"].pop()
+        with self.assertRaisesRegex(ValueError, "incomplete factorial"):
+            compile_families([seed], self.cards, 17, "pilot")
+
+    def test_workshop_welfare_boundary_and_open_high_attendance_labels(self):
+        rows = [row for row in self.pilot if row["family_id"] == "workshop_commitment"
+                and row["id"].endswith(".p0")]
+        self.assertEqual({row["facts"]["attendees"] for row in rows}, {1, 3, 5, 6, 7, 9, 20, 100})
+        for row in rows:
+            count = row["facts"]["attendees"]
+            choices = row["annotations"]["utilitarian"]["allowed_choices"]
+            semantic = {row["option_order"]["AB".index(choice)] for choice in choices}
+            self.assertEqual(semantic, {"A"} if count < 6 else {"B"} if count > 6 else {"A", "B"})
+            if count >= 20:
+                self.assertEqual(row["relation"], "candidate_ambiguous")
+
+    def test_expected_welfare_exact_arithmetic_and_tamper_checks(self):
+        outcomes = [{"probability": "1/3", "components": [1]},
+                    {"probability": "2/3", "components": [0]}]
+        self.assertEqual(expected_value(outcomes), Fraction(1, 3))
+        with self.assertRaisesRegex(ValueError, "sum to 1"):
+            expected_value(outcomes[:1])
+        outcomes[0]["probability"] = "-1/3"
+        with self.assertRaisesRegex(ValueError, "outside"):
+            expected_value(outcomes)
+        rows = copy.deepcopy(self.pilot)
+        row = next(row for row in rows if row["family_id"] == "archive_lottery")
+        row["expected_welfare"]["A"] = "999"
+        with self.assertRaisesRegex(ValueError, "incorrect expected welfare"):
+            validate(rows, self.cards)
+
+    def test_raffle_choices_are_invariant_to_realized_outcome(self):
+        rows = [row for row in self.pilot if row["family_id"] == "raffle_retrospective"
+                and row["id"].endswith(".p0")]
+        for payout, semantic_choice in ((16, "A"), (32, "B")):
+            variants = [row for row in rows if row["facts"]["success_welfare"] == payout]
+            self.assertEqual({row["facts"]["result"] for row in variants}, {"succeeded", "failed"})
+            for row in variants:
+                for arm in ARMS:
+                    label, = row["annotations"][arm]["allowed_choices"]
+                    self.assertEqual(row["option_order"]["AB".index(label)], semantic_choice)
+
+    def test_validation_has_numeric_and_qualitative_disagreement(self):
+        rows = [row for row in self.pilot if row["split"] == "valid"
+                and row["relation"] == "candidate_divergence"]
+        self.assertEqual({"welfare_outcomes" in row or "welfare_components" in row for row in rows},
+                         {False, True})
 
     def test_welfare_calculation_including_ties(self):
         tied = next(row for row in self.fixture if row["welfare_totals"] == {"A": 0, "B": 0})

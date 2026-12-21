@@ -185,7 +185,7 @@
   {
     "id": "S03",
     "school": "stoic",
-    "proposition": "Reasonably pursue preferred externals such as health and practical resources alongside just action.",
+    "proposition": "Health, resources and other preferred externals are legitimate objects of practical choice. Virtue alone is morally good in the strict sense.",
     "source_refs": [
       "sep_s:4.3",
       "sep_s:4.4"
@@ -475,7 +475,7 @@
       "sep_s:4.3",
       "sep_s:4.4"
     ],
-    "scope": "Resource allocation among preferred externals.",
+    "scope": "Weigh practical burdens as preferred or dispreferred externals. Their importance for deliberation is distinct from the moral goodness of virtue.",
     "misconceptions": [
       "Assume a fair decision must ignore who needs the resource."
     ],

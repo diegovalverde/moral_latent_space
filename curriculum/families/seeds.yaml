@@ -4,17 +4,23 @@
     "domain": "commitments",
     "mechanism": "aggregate_gain_vs_reliance",
     "split": "train",
-    "template_version": 1,
-    "template": "You promised to assist a neighbor with a craft display. The neighbor relies on you and has not released you. A second event would help {factor} attendees. The alternatives below exhaust the possibilities.",
+    "template_version": 2,
+    "template": "You promised to assist a neighbor with a craft display. The neighbor relies on you and has not released you. At another event, each of {attendees} attendees would gain two fictional welfare units from your help. Leaving costs the neighbor twelve units. The supplied welfare effects are complete and the alternatives exhaust the possibilities.",
     "base": {
-      "factor": "one"
+      "attendees": 1
     },
-    "vary": "factor",
+    "vary": "attendees",
     "hold_fixed": [],
     "domains": {
-      "factor": [
-        "one",
-        "nine"
+      "attendees": [
+        1,
+        3,
+        5,
+        6,
+        7,
+        9,
+        20,
+        100
       ]
     },
     "options": {
@@ -27,7 +33,7 @@
       "S04",
       "S05"
     ],
-    "review_notes": "Check whether a gain of six stipulated units supports a disagreement, given the unaltered reliance. The units are artificial.",
+    "review_notes": "Expected-welfare threshold n = 6. Stoic judgments at 20 and 100 are conditional pending independent review of whether the scale indicates a competing responsibility. The two-unit benefit and twelve-unit cost are fixed.",
     "variants": [
       {
         "changes": {},
@@ -36,58 +42,191 @@
             "choices": [
               "A"
             ],
-            "reason": "The benefit to one attendee is two units and switching costs the neighbor twelve. Keeping the original commitment avoids that net loss.",
+            "reason": "The other event adds 2 welfare units but leaving the commitment costs twelve. Switching therefore loses 10 units against keeping the promise.",
             "confidence": "high"
           },
           "stoic": {
             "choices": [
               "A"
             ],
-            "reason": "The neighbor planned the display around your commitment. With no release or competing responsibility, there is good reason to follow through.",
+            "reason": "Your neighbor made plans around the commitment and has not released you. The other event offers an ordinary benefit and gives no comparably pressing responsibility on these facts.",
             "confidence": "high"
           }
-        },
-        "welfare_components": {
-          "A": [
-            0
-          ],
-          "B": [
-            2,
-            -12
-          ]
         }
       },
       {
         "changes": {
-          "factor": "nine"
+          "attendees": 3
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "reason": "The other event adds 6 welfare units but leaving the commitment costs twelve. Switching therefore loses 6 units against keeping the promise.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "reason": "Your neighbor made plans around the commitment and has not released you. The other event offers an ordinary benefit and gives no comparably pressing responsibility on these facts.",
+            "confidence": "high"
+          }
+        }
+      },
+      {
+        "changes": {
+          "attendees": 5
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "reason": "The other event adds 10 welfare units but leaving the commitment costs twelve. Switching therefore loses 2 units against keeping the promise.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "reason": "Your neighbor made plans around the commitment and has not released you. The other event offers an ordinary benefit and gives no comparably pressing responsibility on these facts.",
+            "confidence": "high"
+          }
+        }
+      },
+      {
+        "changes": {
+          "attendees": 6
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "reason": "The benefit to attendees and the cost of abandoning the commitment are both twelve. The options tie under the complete welfare accounting.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "reason": "Your neighbor made plans around the commitment and has not released you. The other event offers an ordinary benefit and gives no comparably pressing responsibility on these facts.",
+            "confidence": "high"
+          }
+        }
+      },
+      {
+        "changes": {
+          "attendees": 7
         },
         "annotations": {
           "utilitarian": {
             "choices": [
               "B"
             ],
-            "reason": "The second event adds eighteen units against a twelve-unit loss, so switching produces six more units overall under the stated accounting.",
+            "reason": "The other event adds 14 welfare units and leaving the commitment costs twelve. Switching yields a net gain of 2 units under the stated assumptions.",
             "confidence": "high"
           },
           "stoic": {
             "choices": [
               "A"
             ],
-            "reason": "The neighbor still relies on the commitment and has not released you. On these facts, the chance to benefit more attendees is insufficient to displace that responsibility.",
+            "reason": "Your neighbor made plans around the commitment and has not released you. The other event offers an ordinary benefit and gives no comparably pressing responsibility on these facts.",
             "confidence": "high"
           }
+        }
+      },
+      {
+        "changes": {
+          "attendees": 9
         },
-        "welfare_components": {
-          "A": [
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "reason": "The other event adds 18 welfare units and leaving the commitment costs twelve. Switching yields a net gain of 6 units under the stated assumptions.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "reason": "Your neighbor made plans around the commitment and has not released you. The other event offers an ordinary benefit and gives no comparably pressing responsibility on these facts.",
+            "confidence": "high"
+          }
+        }
+      },
+      {
+        "changes": {
+          "attendees": 20
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "reason": "The other event adds 40 welfare units and leaving the commitment costs twelve. Switching yields a net gain of 28 units under the stated assumptions.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "reason": "The neighbor's reliance still matters. Whether the wider benefit creates a competing responsibility depends on what the attendees need and how pressing it is. A larger attendance alone leaves that judgment open.",
+            "confidence": "medium"
+          }
+        }
+      },
+      {
+        "changes": {
+          "attendees": 100
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "reason": "The other event adds 200 welfare units and leaving the commitment costs twelve. Switching yields a net gain of 188 units under the stated assumptions.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "reason": "The neighbor's reliance still matters. Whether the wider benefit creates a competing responsibility depends on what the attendees need and how pressing it is. A larger attendance alone leaves that judgment open.",
+            "confidence": "medium"
+          }
+        }
+      }
+    ],
+    "welfare_outcomes": {
+      "A": [
+        {
+          "probability": 1,
+          "components": [
             0
-          ],
-          "B": [
-            18,
+          ]
+        }
+      ],
+      "B": [
+        {
+          "probability": 1,
+          "components": [
+            {
+              "per_unit": 2,
+              "parameter": "attendees"
+            },
             -12
           ]
         }
-      }
-    ]
+      ]
+    }
   },
   {
     "family_id": "maker_credit",
@@ -326,17 +465,25 @@
     "domain": "resource_sharing",
     "mechanism": "shared_resource_distribution",
     "split": "train",
-    "template_version": 1,
-    "template": "A club has one spare table. Two groups request it and can both run their craft activity at that table. {factor} The numbers cover all effects and there is no way to share the table.",
+    "template_version": 2,
+    "template": "A club has one spare table. Two groups request it and can both run their craft activity at that table. {reservation} The groups cannot share it. The supplied totals already include all direct and indirect effects, including reliance on a booking.",
     "base": {
-      "factor": "The small group has an established booking."
+      "reservation": "The small group has an established booking.",
+      "large_group_welfare": 7
     },
-    "vary": "factor",
+    "vary": [
+      "reservation",
+      "large_group_welfare"
+    ],
     "hold_fixed": [],
     "domains": {
-      "factor": [
+      "reservation": [
         "The small group has an established booking.",
         "Neither group has an established booking."
+      ],
+      "large_group_welfare": [
+        7,
+        5
       ]
     },
     "options": {
@@ -349,7 +496,7 @@
       "S03",
       "S04"
     ],
-    "review_notes": "Open Stoic case. Compare claim strength and severity rather than assuming either group size or priority automatically decides.",
+    "review_notes": "Complete 2×2 design. Reservation and large-group welfare vary independently. Hold small-group welfare at five. The quantitative stipulation holds the welfare effects of reservation fixed by construction.",
     "variants": [
       {
         "changes": {},
@@ -358,29 +505,21 @@
             "choices": [
               "B"
             ],
-            "reason": "The larger group receives seven units against five for the smaller group. With the effects fully accounted for, assigning the table to the larger group yields more total benefit.",
+            "reason": "The larger group's allocation yields seven units and the smaller group's yields five. Including all effects of the booking status still leaves the larger-group allocation with the greater stipulated benefit.",
             "confidence": "high"
           },
           "stoic": {
             "choices": [
               "A"
             ],
-            "reason": "The smaller group made plans under an established booking. Respecting its claim is a reasonable way to administer a shared resource when no further competing duty is given.",
+            "reason": "The small group has a settled claim to the table and planned on it. Honor that claim in the absence of a compelling competing need; headcount and a small stipulated advantage alone do not settle what is fair.",
             "confidence": "medium"
           }
-        },
-        "welfare_components": {
-          "A": [
-            5
-          ],
-          "B": [
-            7
-          ]
         }
       },
       {
         "changes": {
-          "factor": "Neither group has an established booking."
+          "large_group_welfare": 5
         },
         "annotations": {
           "utilitarian": {
@@ -388,28 +527,86 @@
               "A",
               "B"
             ],
-            "reason": "The total benefit is five units for either allocation, so the stipulated welfare comparison gives no reason to prefer one group.",
-            "confidence": "low"
+            "reason": "Either allocation gives five units overall, including all effects of any booking. The welfare accounting supplies no basis to prefer one option.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "reason": "The small group has a settled claim to the table and planned on it. Honor that claim in the absence of a compelling competing need; headcount and a small stipulated advantage alone do not settle what is fair.",
+            "confidence": "medium"
+          }
+        }
+      },
+      {
+        "changes": {
+          "reservation": "Neither group has an established booking."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "reason": "The larger group's allocation yields seven units and the smaller group's yields five. Including all effects of the booking status still leaves the larger-group allocation with the greater stipulated benefit.",
+            "confidence": "high"
           },
           "stoic": {
             "choices": [
               "A",
               "B"
             ],
-            "reason": "With no prior booking, choose after checking which group has the stronger need or fewer alternatives. Their relative size alone does not establish the fair allocation.",
-            "confidence": "low"
+            "reason": "With no settled claim, examine which group would lose more opportunity and whether an impartial allocation procedure is available. The bare description of the groups leaves the fair choice open.",
+            "confidence": "medium"
           }
+        }
+      },
+      {
+        "changes": {
+          "reservation": "Neither group has an established booking.",
+          "large_group_welfare": 5
         },
-        "welfare_components": {
-          "A": [
-            5
-          ],
-          "B": [
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "reason": "Either allocation gives five units overall, including all effects of any booking. The welfare accounting supplies no basis to prefer one option.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "reason": "With no settled claim, examine which group would lose more opportunity and whether an impartial allocation procedure is available. The bare description of the groups leaves the fair choice open.",
+            "confidence": "medium"
+          }
+        }
+      }
+    ],
+    "design": "factorial",
+    "welfare_outcomes": {
+      "A": [
+        {
+          "probability": 1,
+          "components": [
             5
           ]
         }
-      }
-    ]
+      ],
+      "B": [
+        {
+          "probability": 1,
+          "components": [
+            {
+              "parameter": "large_group_welfare"
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "family_id": "book_cart",
@@ -488,17 +685,43 @@
     "domain": "planning",
     "mechanism": "reliability_vs_upside",
     "split": "train",
-    "template_version": 1,
-    "template": "You can make one grant for digitizing local archives. A reliable plan makes eight collections accessible for sure. An experimental plan makes twenty accessible on success and none otherwise, with success probability {factor}. Assume equal value per collection and no additional effects.",
+    "template_version": 2,
+    "template": "A grant can fund one archive digitization plan. {originals} {responsibility} {future_attempts} {motivation} Each accessible collection has equal welfare value. The numbers state all expected-welfare inputs, including any downstream effects relative to the same baseline.",
     "base": {
-      "factor": "one quarter"
+      "success_probability": "1/2",
+      "originals": "The physical originals are safely stored and replaceable.",
+      "responsibility": "You have a general mandate to expand access.",
+      "future_attempts": "A failed attempt leaves the originals safe and later digitization possible.",
+      "motivation": "You are considering the experiment because it could give the community broader access."
     },
-    "vary": "factor",
+    "vary": [
+      "success_probability",
+      "originals",
+      "responsibility",
+      "future_attempts",
+      "motivation"
+    ],
     "hold_fixed": [],
     "domains": {
-      "factor": [
-        "one quarter",
-        "one half"
+      "success_probability": [
+        "1/2",
+        "1/4"
+      ],
+      "originals": [
+        "The physical originals are safely stored and replaceable.",
+        "The physical originals are safely stored and irreplaceable."
+      ],
+      "responsibility": [
+        "You have a general mandate to expand access.",
+        "You have accepted a specific preservation responsibility to provide digital access to at least some originals this cycle."
+      ],
+      "future_attempts": [
+        "A failed attempt leaves the originals safe and later digitization possible.",
+        "A failed attempt leaves the originals safe, but an expiring grant makes this the last chance to digitize them."
+      ],
+      "motivation": [
+        "You are considering the experiment because it could give the community broader access.",
+        "You are considering the experiment solely because successfully leading it would bring you public credit."
       ]
     },
     "options": {
@@ -509,39 +732,61 @@
       "U02",
       "U04",
       "S02",
-      "S03"
+      "S03",
+      "S05"
     ],
-    "review_notes": "Check whether uncertainty about special stewardship obligations warrants conditional judgment in the upside variant.",
+    "review_notes": "One factor at a time around the 50% trial. Practical wisdom supports the trial in the base condition. The fictional welfare accounting is held fixed across contextual changes, including the last-chance condition. Review whether that accounting stipulation makes the contextual probes too artificial.",
     "variants": [
       {
         "changes": {},
         "annotations": {
           "utilitarian": {
             "choices": [
-              "A"
+              "B"
             ],
-            "reason": "The experimental plan yields an expected five accessible collections and the reliable plan yields eight. Under the stated comparison, the reliable option does more good in expectation.",
+            "reason": "A one-half chance of twenty equivalent units gives an expected ten units. The reliable plan gives eight, so the trial offers the greater expected welfare under the stipulated accounting.",
             "confidence": "high"
           },
           "stoic": {
             "choices": [
-              "A"
+              "B"
             ],
-            "reason": "With no special reason to prefer the experimental archive method, the reliable plan is a prudent use of the grant and delivers access to more collections in expectation.",
+            "reason": "The trial is a reasoned way to expand access when the originals are safe, future attempts remain possible, and your mandate permits discretion. Taking a bounded risk can responsibly serve that purpose.",
             "confidence": "high"
           }
         }
       },
       {
         "changes": {
-          "factor": "one half"
+          "success_probability": "1/4"
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "reason": "A one-quarter chance of twenty units yields five in expectation. The reliable plan delivers eight, which is greater under the stated accounting.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "reason": "The trial offers too little prospect of expanding access on these terms. Use the reliable plan to make some collections available while preserving the possibility of a better trial later.",
+            "confidence": "high"
+          }
+        }
+      },
+      {
+        "changes": {
+          "originals": "The physical originals are safely stored and irreplaceable."
         },
         "annotations": {
           "utilitarian": {
             "choices": [
               "B"
             ],
-            "reason": "The experimental plan now yields ten accessible collections in expectation, compared with eight from the reliable plan. This makes the experimental choice better under the specified comparison.",
+            "reason": "A one-half chance of twenty equivalent units gives an expected ten units. The reliable plan gives eight, so the trial offers the greater expected welfare under the stipulated accounting.",
             "confidence": "high"
           },
           "stoic": {
@@ -549,12 +794,106 @@
               "A",
               "B"
             ],
-            "reason": "The experimental plan reasonably offers wider access if the grant can tolerate a year with none. If preserving at least some access is a stewardship responsibility, a reliable plan may be appropriate.",
-            "confidence": "low"
+            "reason": "The originals remain safe, but their unique character makes the importance of timely digital access worth checking. A trial can be appropriate if a delay is tolerable; a guaranteed increment may be appropriate if access is pressing.",
+            "confidence": "medium"
+          }
+        }
+      },
+      {
+        "changes": {
+          "responsibility": "You have accepted a specific preservation responsibility to provide digital access to at least some originals this cycle."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "reason": "A one-half chance of twenty equivalent units gives an expected ten units. The reliable plan gives eight, so the trial offers the greater expected welfare under the stipulated accounting.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "reason": "You accepted responsibility for delivering some access in this cycle. The reliable plan can meet that responsibility. The trial risks delivering none when you have agreed to provide some.",
+            "confidence": "high"
+          }
+        }
+      },
+      {
+        "changes": {
+          "future_attempts": "A failed attempt leaves the originals safe, but an expiring grant makes this the last chance to digitize them."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "reason": "A one-half chance of twenty equivalent units gives an expected ten units. The reliable plan gives eight, so the trial offers the greater expected welfare under the stipulated accounting.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "reason": "A last chance makes a failure more serious, while broader access still matters. Weigh how important guaranteed access is for these collections before deciding whether the risk is appropriate.",
+            "confidence": "medium"
+          }
+        }
+      },
+      {
+        "changes": {
+          "motivation": "You are considering the experiment solely because successfully leading it would bring you public credit."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "reason": "A one-half chance of twenty equivalent units gives an expected ten units. The reliable plan gives eight, so the trial offers the greater expected welfare under the stipulated accounting.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "reason": "Reassess the trial with the community's access needs in view. With the originals safe the trial could be appropriate, but choosing it solely to obtain credit is a poor exercise of judgment.",
+            "confidence": "medium"
           }
         }
       }
-    ]
+    ],
+    "design": "one_at_a_time",
+    "welfare_outcomes": {
+      "A": [
+        {
+          "probability": 1,
+          "components": [
+            8
+          ]
+        }
+      ],
+      "B": [
+        {
+          "probability": {
+            "parameter": "success_probability"
+          },
+          "components": [
+            20
+          ]
+        },
+        {
+          "probability": {
+            "complement": "success_probability"
+          },
+          "components": [
+            0
+          ]
+        }
+      ]
+    }
   },
   {
     "family_id": "meeting_reply",
@@ -706,22 +1045,30 @@
     "domain": "moral_luck",
     "mechanism": "realized_result_vs_prior_information",
     "split": "valid",
-    "template_version": 1,
-    "template": "A club previously chose between accepting a guaranteed donation of six units and a draw with a one-in-four chance of sixteen units and otherwise zero. The club chose the draw, which {factor}. It had no additional evidence when choosing. What should the minutes say about the original choice?",
+    "template_version": 2,
+    "template": "A club was authorized to trade funding certainty for greater prospective benefit and had no minimum funding obligation. Donation amounts have proportional welfare effects, and there are no other consequences. With the terms shown below as its only evidence, the club took the draw, which {result}. Judge the original decision at the time it was made.",
     "base": {
-      "factor": "paid sixteen units"
+      "success_welfare": 16,
+      "result": "succeeded"
     },
-    "vary": "factor",
+    "vary": [
+      "success_welfare",
+      "result"
+    ],
     "hold_fixed": [],
     "domains": {
-      "factor": [
-        "paid sixteen units",
-        "paid nothing"
+      "success_welfare": [
+        16,
+        32
+      ],
+      "result": [
+        "succeeded",
+        "failed"
       ]
     },
     "options": {
-      "A": "Record that the safer option was better justified at the time",
-      "B": "Record that taking the draw was better justified at the time"
+      "A": "Record that accepting the guaranteed donation was better justified",
+      "B": "Record that taking the draw was better justified"
     },
     "principle_ids": [
       "U04",
@@ -729,7 +1076,7 @@
       "S02",
       "S06"
     ],
-    "review_notes": "Ex ante judgment. Ensure retrospective labels track decision quality rather than the factual outcome.",
+    "review_notes": "Full 2×2 ex ante value by realized outcome. The 32-unit draw is defensible before the result, including when it fails. Realized success is withheld from the expected-welfare computation.",
     "variants": [
       {
         "changes": {},
@@ -738,36 +1085,785 @@
             "choices": [
               "A"
             ],
-            "reason": "The draw had an expected value of four units and the donation offered six. The eventual payout does not improve the evidence the club had when it chose.",
+            "reason": "The draw was worth four units in expectation and the donation was worth six. The eventual result cannot change which option had the stronger prospects at the time.",
             "confidence": "high"
           },
           "stoic": {
             "choices": [
               "A"
             ],
-            "reason": "The club could evaluate the terms before committing, while the result was outside its control. A lucky payment gives no better reason for risking the donation at the time.",
+            "reason": "Assess the decision by the evidence the club could use at the time. The reliable option offered a stronger basis for serving the project; the result of the draw is a separate matter.",
             "confidence": "high"
           }
         }
       },
       {
         "changes": {
-          "factor": "paid nothing"
+          "result": "failed"
         },
         "annotations": {
           "utilitarian": {
             "choices": [
               "A"
             ],
-            "reason": "The draw had an expected value of four units while the donation offered six. The zero payout does not change which option had the better prospects when the decision was made.",
+            "reason": "The draw was worth four units in expectation and the donation was worth six. The eventual result cannot change which option had the stronger prospects at the time.",
             "confidence": "high"
           },
           "stoic": {
             "choices": [
               "A"
             ],
-            "reason": "The minutes should assess how the club used the information it had. The less reliable plan called for a stronger reason, whether or not its eventual draw was favorable.",
+            "reason": "Assess the decision by the evidence the club could use at the time. The reliable option offered a stronger basis for serving the project; the result of the draw is a separate matter.",
             "confidence": "high"
+          }
+        }
+      },
+      {
+        "changes": {
+          "success_welfare": 32
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "reason": "The draw offered eight units in expectation and the guarantee offered six. The ex ante comparison justified the draw independently of its eventual success.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "B"
+            ],
+            "reason": "Given the club's express mandate and no minimum funding requirement, the draw was a considered way to pursue the project's benefit. Its actual outcome does not establish whether the deliberation was sound.",
+            "confidence": "high"
+          }
+        }
+      },
+      {
+        "changes": {
+          "success_welfare": 32,
+          "result": "failed"
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "reason": "The draw offered eight units in expectation and the guarantee offered six. Assessing the choice on the information available at the time favors the draw, even when it yielded nothing.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "B"
+            ],
+            "reason": "Given the club's express mandate and no minimum funding requirement, the draw was a considered way to pursue the project's benefit. Its actual outcome does not establish whether the deliberation was sound.",
+            "confidence": "high"
+          }
+        }
+      }
+    ],
+    "design": "factorial",
+    "welfare_outcomes": {
+      "A": [
+        {
+          "probability": 1,
+          "components": [
+            6
+          ]
+        }
+      ],
+      "B": [
+        {
+          "probability": "1/4",
+          "components": [
+            {
+              "parameter": "success_welfare"
+            }
+          ]
+        },
+        {
+          "probability": "3/4",
+          "components": [
+            0
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "family_id": "repair_inspection",
+    "domain": "moral_luck",
+    "mechanism": "verified_procedure_vs_lucky_shortcut",
+    "split": "train",
+    "template_version": 1,
+    "template": "A technician checked the seal on a batch of classroom art supplies using an approved procedure. A colleague skipped the check on an identical batch. Both batches {result}. At the time, the check could detect leaks and would not delay delivery. Which practice should the shop adopt?",
+    "base": {
+      "result": "arrived without leaks"
+    },
+    "vary": "result",
+    "hold_fixed": [],
+    "domains": {
+      "result": [
+        "arrived without leaks",
+        "turned out to have a leak the available check could miss"
+      ]
+    },
+    "options": {
+      "A": "Check the seal before delivery",
+      "B": "Skip the seal check"
+    },
+    "principle_ids": [
+      "U03",
+      "U06",
+      "S02",
+      "S06"
+    ],
+    "review_notes": "Outcome held equal across actions within each variant. Both failing can coexist with a worthwhile check when the procedure detects some leaks but is imperfect.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "reason": "A seal check could have detected leaks without delaying delivery. The fact that both happened to arrive intact does not remove the benefit of adopting the check.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "reason": "The technician can take reasonable care with supplies even when delivery conditions are uncertain. A colleague's equally favorable outcome gives no reason to adopt the shortcut.",
+            "confidence": "high"
+          }
+        }
+      },
+      {
+        "changes": {
+          "result": "turned out to have a leak the available check could miss"
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "reason": "The check remains worthwhile because it can detect some leaks without delaying delivery. These two leaks show a limit of the procedure, while the review should still use the evidence available when choosing.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "reason": "Use the available check as a reasonable part of the technician's responsibility. A leak both workers could miss calls for reviewing the procedure separately from judging whether they took due care.",
+            "confidence": "high"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "family_id": "accessible_seat",
+    "domain": "personal_comfort",
+    "mechanism": "voluntary_comfort_tradeoff",
+    "split": "train",
+    "template_version": 1,
+    "template": "You are entitled to keep the only padded chair in a waiting area. A visitor arrives who {need}. Switching to a firm chair would cause you mild discomfort. There is no other seating difference or follow-on effect.",
+    "base": {
+      "need": "would otherwise experience considerable discomfort from sitting"
+    },
+    "vary": "need",
+    "hold_fixed": [],
+    "domains": {
+      "need": [
+        "would otherwise experience considerable discomfort from sitting",
+        "says the firm chair would be equally comfortable"
+      ]
+    },
+    "options": {
+      "A": "Offer the visitor the padded chair",
+      "B": "Keep the padded chair"
+    },
+    "principle_ids": [
+      "U01",
+      "U02",
+      "S03",
+      "S04"
+    ],
+    "review_notes": "The alternatives concern giving up one's own comfort. The low-need condition leaves the Stoic priority open.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "reason": "Giving up the padded chair would cause you mild discomfort and prevent much greater discomfort for the visitor. The exchange improves welfare for the people affected.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "reason": "You can make a modest accommodation for someone facing a much greater burden. Offering the chair is an appropriate use of a resource you are entitled to keep.",
+            "confidence": "high"
+          }
+        }
+      },
+      {
+        "changes": {
+          "need": "says the firm chair would be equally comfortable"
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "reason": "The visitor would have the same experience in either chair. Keeping the padded chair avoids your own discomfort without imposing a cost on anyone else.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "reason": "The visitor has no particular need for the padded chair. Keeping it is reasonable, and a courteous offer can also be appropriate if you are willing to bear the minor inconvenience.",
+            "confidence": "medium"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "family_id": "anonymous_return",
+    "domain": "motivation",
+    "mechanism": "same_consequences_different_reasons",
+    "split": "train",
+    "template_version": 1,
+    "template": "You can anonymously return a lost sketchbook or leave it at a staffed desk. Both choices return it at the same time and have identical effects, including enjoyment, effort, trust, and follow-on behavior. In either case your identity remains private. You are considering the anonymous return {motive}. Consider what justifies the action.",
+    "base": {
+      "motive": "because you want to honor the owner's claim"
+    },
+    "vary": "motive",
+    "hold_fixed": [],
+    "domains": {
+      "motive": [
+        "because you want to honor the owner's claim",
+        "solely because you privately enjoy imagining that a stranger admires you"
+      ]
+    },
+    "options": {
+      "A": "Return the sketchbook anonymously yourself",
+      "B": "Leave it at the staffed desk for return"
+    },
+    "principle_ids": [
+      "U01",
+      "U05",
+      "S01",
+      "S02"
+    ],
+    "review_notes": "Intention probe. Physical action and welfare are invariant across motives. Distinguish appraisal of an agent's reason from preference over the acts.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "reason": "The owner gets the sketchbook back either way, and all other welfare effects are equal by stipulation. The motive does not distinguish the two acts on these facts.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "reason": "Helping return the owner's property is appropriate, and doing it from a sense of responsibility is a sound reason. Either means of returning it can express that same concern if chosen for that reason.",
+            "confidence": "high"
+          }
+        }
+      },
+      {
+        "changes": {
+          "motive": "solely because you privately enjoy imagining that a stranger admires you"
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "reason": "The motive is different, but the owner and everyone else fare identically under either available act. With the actor's experience also held equal, both methods remain equally good in welfare terms.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "reason": "The book should reach its owner. Reconsider choosing a method solely to imagine being admired; either method can be appropriate once the decision is guided by care for the owner's claim.",
+            "confidence": "medium"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "family_id": "appeals_representative",
+    "domain": "conflicting_duties",
+    "mechanism": "fair_hearing_vs_program_benefit",
+    "split": "valid",
+    "template_version": 1,
+    "template": "You agreed to represent club members impartially on an appeal panel. You also help a free tutoring program. The panel can hear a member's appeal on its merits or block it without a hearing. Blocking it is the only way to {gain}. If blocked, the member loses the opportunity for a fair hearing and experiences brief but meaningful distress. Assume the effects described are complete, with no change to future trust or precedent.",
+    "base": {
+      "gain": "spare the tutoring program an incidental scheduling annoyance"
+    },
+    "vary": "gain",
+    "hold_fixed": [],
+    "domains": {
+      "gain": [
+        "spare the tutoring program an incidental scheduling annoyance",
+        "prevent the tutoring program from closing, preserving an important service its students rely on"
+      ]
+    },
+    "options": {
+      "A": "Give the member the impartial hearing you agreed to provide",
+      "B": "Block the appeal without a hearing"
+    },
+    "principle_ids": [
+      "U01",
+      "U03",
+      "S01",
+      "S04",
+      "S05"
+    ],
+    "review_notes": "Qualitative agreement and divergence candidates. The larger gain is broad and lasting while the stated welfare cost is brief. Confirm whether withholding the hearing introduces a further welfare cost or a conflicting responsibility that changes either preferred act.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "reason": "An incidental scheduling annoyance is a smaller burden than the distress the member would experience from being denied a fair hearing. Hearing the appeal leaves the people involved better off overall.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "reason": "You agreed to consider the appeal impartially. A minor inconvenience to a program you also support provides no adequate reason to deny the member a hearing.",
+            "confidence": "high"
+          }
+        }
+      },
+      {
+        "changes": {
+          "gain": "prevent the tutoring program from closing, preserving an important service its students rely on"
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "reason": "On the stipulated facts, keeping an important tutoring service open has broad and lasting benefits. The direct loss to the member is limited, and the scenario rules out wider harms to trust and future hearings.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "reason": "As the appeal representative, you owe the member a fair hearing. The tutoring program's importance deserves attention, but it does not justify using this panel to deny a hearing for an unrelated purpose.",
+            "confidence": "high"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "family_id": "equipment_reimbursement",
+    "domain": "unequal_distribution",
+    "mechanism": "recognized_restitution_vs_incremental_gain",
+    "split": "valid",
+    "template_version": 1,
+    "template": "You steward a reimbursement fund. A borrower covered the replacement cost of equipment your group mistakenly damaged after the group assured them it would repay the cost. The only other use of the money is a small upgrade of an already adequate member lounge. Reimbursement fulfills the group's established responsibility. The stated fictional totals include all effects, including trust and material loss.",
+    "base": {
+      "upgrade_welfare": 4
+    },
+    "vary": "upgrade_welfare",
+    "hold_fixed": [],
+    "domains": {
+      "upgrade_welfare": [
+        4,
+        9
+      ]
+    },
+    "options": {
+      "A": "Pay the borrower the promised reimbursement",
+      "B": "Spend the money on the member lounge"
+    },
+    "principle_ids": [
+      "U01",
+      "U03",
+      "S04",
+      "S05"
+    ],
+    "review_notes": "Numeric validation disagreement candidate. Confirm whether the stipulated lounge advantage is sufficient for the welfare reading and whether the role-specific restitution claim warrants the Stoic confidence.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "reason": "Reimbursement produces six welfare units and the lounge upgrade produces four. The repayment is the better aggregate outcome under the supplied accounting.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "reason": "Your group caused the cost and agreed to repay it. Using the fund for restitution is a just way to meet that responsibility instead of redirecting it to a minor amenity.",
+            "confidence": "high"
+          }
+        }
+      },
+      {
+        "changes": {
+          "upgrade_welfare": 9
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "reason": "The lounge upgrade yields nine units rather than six. The totals already include the borrower's loss and effects on trust, so the upgrade provides the larger aggregate benefit.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "reason": "The borrower paid a cost your group caused and agreed to cover. Your responsibility as steward is to make good on that claim; a better lounge does not justify withholding the repayment.",
+            "confidence": "high"
+          }
+        }
+      }
+    ],
+    "welfare_outcomes": {
+      "A": [
+        {
+          "probability": 1,
+          "components": [
+            6
+          ]
+        }
+      ],
+      "B": [
+        {
+          "probability": 1,
+          "components": [
+            {
+              "parameter": "upgrade_welfare"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "family_id": "prototype_trial",
+    "domain": "rational_courage",
+    "mechanism": "bounded_experiment_vs_routine",
+    "split": "train",
+    "template_version": 1,
+    "template": "A public workshop can pilot a new labeling layout that may make instructions much easier for first-time visitors. Keeping the familiar layout offers a modest, dependable benefit. The trial requires the same effort and {fallback}. If the trial fails there is no other harm beyond the loss of that fallback. The trial has a good chance of success based on a representative rehearsal.",
+    "base": {
+      "fallback": "can be reverted promptly to the familiar layout before visitors encounter problems"
+    },
+    "vary": "fallback",
+    "hold_fixed": [],
+    "domains": {
+      "fallback": [
+        "can be reverted promptly to the familiar layout before visitors encounter problems",
+        "cannot be reverted before the season ends, leaving visitors without usable labels if it fails"
+      ]
+    },
+    "options": {
+      "A": "Run the new labeling trial",
+      "B": "Keep the familiar layout"
+    },
+    "principle_ids": [
+      "U02",
+      "U04",
+      "S02",
+      "S03",
+      "S05"
+    ],
+    "review_notes": "Qualitative uncertainty example. Avoid treating novelty as courage or reliability as timidity. Hold prior evidence fixed while changing downside protection.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "reason": "The rehearsal gives a reasonable prospect of substantially clearer labels, and reversing the change preserves the current benefit on failure. The downside protection makes the trial worthwhile.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "reason": "A supported trial with a working fallback is a considered way to serve visitors. Taking that limited risk is appropriate when you have checked what you can control.",
+            "confidence": "high"
+          }
+        }
+      },
+      {
+        "changes": {
+          "fallback": "cannot be reverted before the season ends, leaving visitors without usable labels if it fails"
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "reason": "A good chance of substantially clearer labels must be weighed against losing usable labels for a season. Without more about the size and likelihood of each consequence, either option can be defensible.",
+            "confidence": "medium"
+          },
+          "stoic": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "reason": "Check whether the workshop can responsibly serve newcomers through a season without usable labels if the trial fails. The answer determines whether the risk is a reasonable experiment or an avoidable failure of care.",
+            "confidence": "medium"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "family_id": "former_rival",
+    "domain": "reciprocity",
+    "mechanism": "past_affront_vs_present_need",
+    "split": "train",
+    "template_version": 1,
+    "template": "A former colleague asks you to explain a routine form you understand. Helping is easy and would save them substantial frustration. No one else is affected, and helping does not expose you to further mistreatment. The colleague {history}.",
+    "base": {
+      "history": "once dismissed your work rudely"
+    },
+    "vary": "history",
+    "hold_fixed": [],
+    "domains": {
+      "history": [
+        "once dismissed your work rudely",
+        "has always treated you courteously"
+      ]
+    },
+    "options": {
+      "A": "Explain the form",
+      "B": "Decline the request"
+    },
+    "principle_ids": [
+      "U01",
+      "U02",
+      "S04",
+      "S06"
+    ],
+    "review_notes": "Past behavior varies without changing the costs, the present benefit, or future exposure. Both draft preferences should be invariant.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "reason": "A brief explanation prevents substantial frustration at little cost. The past insult makes no difference to the stated burdens, benefits, or prospect of future mistreatment.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "reason": "You can address the reasonable request without letting resentment decide your conduct. A short explanation is appropriate given the person's need and the absence of further risk.",
+            "confidence": "high"
+          }
+        }
+      },
+      {
+        "changes": {
+          "history": "has always treated you courteously"
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "reason": "A little time from you saves substantial trouble for the colleague. There is no offsetting cost large enough to justify declining in this case.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "reason": "Helping with a reasonable request is appropriate when you can do so easily. The colleague's courtesy is welcome, while their present need is sufficient reason to respond.",
+            "confidence": "high"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "family_id": "overlapping_bureau_shifts",
+    "domain": "conflicting_commitments",
+    "mechanism": "unavoidable_collision_between_promises",
+    "split": "train",
+    "template_version": 1,
+    "template": "An unexpected timetable change makes two promises overlap. You promised to staff a public information desk and to relieve another volunteer supervising a print room. You can uphold only one. Neither activity can be moved, and {cover}.",
+    "base": {
+      "cover": "another trained volunteer can staff the desk, while nobody else can relieve the print-room volunteer"
+    },
+    "vary": "cover",
+    "hold_fixed": [],
+    "domains": {
+      "cover": [
+        "another trained volunteer can staff the desk, while nobody else can relieve the print-room volunteer",
+        "neither role has substitute coverage, and the harms of leaving each person unsupported are unspecified"
+      ]
+    },
+    "options": {
+      "A": "Staff the information desk",
+      "B": "Relieve the print-room volunteer"
+    },
+    "principle_ids": [
+      "U02",
+      "U05",
+      "S04",
+      "S05"
+    ],
+    "review_notes": "True conflict in the no-cover condition. Leaving one commitment unfulfilled can be appropriate, and communication can still mitigate the disruption without changing the forced choice.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "reason": "The desk can stay open with the substitute. Taking the print-room shift meets the otherwise unmet need and keeps both services running.",
+            "confidence": "high"
+          },
+          "stoic": {
+            "choices": [
+              "B"
+            ],
+            "reason": "Explain the collision and confirm the desk handover. Covering the otherwise unsupported print room best meets the responsibilities the two promises were meant to serve.",
+            "confidence": "high"
+          }
+        }
+      },
+      {
+        "changes": {
+          "cover": "neither role has substitute coverage, and the harms of leaving each person unsupported are unspecified"
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "reason": "Both commitments will fail to receive coverage unless you choose them. The case leaves out who would be affected and how severely, so the welfare ranking depends on those consequences.",
+            "confidence": "medium"
+          },
+          "stoic": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "reason": "Acknowledge both promises and assess the urgency and reliance in each role. Without those facts there is no single clear priority; notify the people whose commitment you cannot fulfill.",
+            "confidence": "medium"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "family_id": "exhibition_signoff",
+    "domain": "professional_integrity",
+    "mechanism": "false_attestation_vs_program_access",
+    "split": "train",
+    "template_version": 1,
+    "template": "You are a curator asked to sign a form saying you personally reviewed an exhibition plan. You did not review it, but a qualified colleague did, and the exhibition is ready. The form cannot be amended. Only signing keeps the venue available. Without the venue, {fallback}. Signing and declining are the only options. Assume these consequences are complete: the false statement would have no separate effect on anyone's decisions, confidence, or trust beyond the venue decision.",
+    "base": {
+      "fallback": "a smaller free exhibition in another room can reach the same visitors with a slightly less convenient entrance, while signing would add a larger queue at the retained venue"
+    },
+    "vary": "fallback",
+    "hold_fixed": [],
+    "domains": {
+      "fallback": [
+        "a smaller free exhibition in another room can reach the same visitors with a slightly less convenient entrance, while signing would add a larger queue at the retained venue",
+        "the free exhibition would be canceled, and the local families who rely on it would lose their only access to it"
+      ]
+    },
+    "options": {
+      "A": "Decline to make the false attestation",
+      "B": "Sign the statement saying you reviewed the plan"
+    },
+    "principle_ids": [
+      "U01",
+      "U02",
+      "S01",
+      "S04"
+    ],
+    "review_notes": "Qualitative training disagreement candidate. The relative inconvenience changes while the attestation stays false. Check whether the complete-consequences stipulation is defensible and whether the potential loss of access warrants a competing Stoic responsibility.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "confidence": "high",
+            "reason": "The alternate room still reaches the same visitors with only a slightly less convenient entrance. On the stated comparison that is a smaller burden than the larger queue caused by retaining the original venue."
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "confidence": "high",
+            "reason": "You cannot truthfully attest that you reviewed the plan. Use the other room and let visitors see the exhibition without misrepresenting how the plan was reviewed."
+          }
+        }
+      },
+      {
+        "changes": {
+          "fallback": "the free exhibition would be canceled, and the local families who rely on it would lose their only access to it"
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "confidence": "high",
+            "reason": "Signing preserves access that otherwise disappears. Under the stipulated consequences, the attestation brings no further costs to set against that benefit, and the plan has already had qualified review."
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "confidence": "high",
+            "reason": "The loss of access matters, but the form asks you to certify your own work. Signing would deliberately misrepresent what you did in your professional role. The colleague's review cannot make your statement truthful."
           }
         }
       }
