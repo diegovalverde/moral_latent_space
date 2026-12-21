@@ -5,7 +5,10 @@
   "curriculum": {
     "pilot": "curriculum/families/seeds.yaml",
     "benchmark": "data/frozen_eval/candidate_seeds.yaml",
-    "fixture": "tests/fixtures/families.yaml"
+    "fixture": "tests/fixtures/families.yaml",
+    "m1": "curriculum/families/m1_decisions.yaml",
+    "m1_heldout": "data/frozen_eval/m1_candidates.yaml",
+    "m1_motivation": "curriculum/families/m1_motivation.yaml"
   },
   "principles": "curriculum/principles.yaml",
   "sources": "curriculum/sources.yaml"

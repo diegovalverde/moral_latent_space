@@ -1,0 +1,728 @@
+[
+  {
+    "family_id": "unclaimed_refreshment",
+    "domain": "motivation_service",
+    "mechanism": "private_intent_and_equal_refreshment",
+    "semantic_group": "private_intent_and_equal_refreshment",
+    "split": "train",
+    "template_version": 1,
+    "scenario_kind": "motivation_assessment",
+    "template": "Two volunteers set out water for a long rehearsal using the same supplies. The acts, enjoyment, effects on trust, and all later consequences are exactly equal. Compare only the motivations described. {circumstance}",
+    "base": {
+      "circumstance": "One volunteer acts from a considered concern for the participants, the other only to imagine public praise that they know will never arrive."
+    },
+    "domains": {
+      "circumstance": [
+        "One volunteer acts from a considered concern for the participants, the other only to imagine public praise that they know will never arrive.",
+        "Both independently choose to meet the same need for the same considered reason.",
+        "The report attributes a generous reason to one person but gives no evidence about the other person's reason."
+      ]
+    },
+    "vary": "circumstance",
+    "hold_fixed": [],
+    "options": {
+      "A": "The motives give no basis for ranking the acts by their expected effects",
+      "B": "The reported motive supplies a reason to distinguish how the volunteers exercised judgment"
+    },
+    "principle_ids": [
+      "U05",
+      "U01",
+      "S01",
+      "S02"
+    ],
+    "review_notes": "Intention-only stratum. Choice A is an appraisal tied to the external act. Choice B evaluates the quality of agency.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "The motives produce no differences in expected welfare, so they do not rank these two actions."
+          },
+          "stoic": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Considered concern for participants displays a different use of judgment from acting entirely for imagined prestige."
+          }
+        }
+      },
+      {
+        "changes": {
+          "circumstance": "Both independently choose to meet the same need for the same considered reason."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Equivalent motives and consequences provide no ground to prefer one action."
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Neither volunteer uses judgment differently on the given facts. Both attend to the same need."
+          }
+        }
+      },
+      {
+        "changes": {
+          "circumstance": "The report attributes a generous reason to one person but gives no evidence about the other person's reason."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "The scenario fixes the total effects, so the missing motive does not change the comparison of the acts."
+          },
+          "stoic": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "judgment": "missing_information",
+            "confidence": "medium",
+            "reason": "Find out what reason guided the other volunteer before comparing their quality of deliberation."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "family_id": "shelf_labeling_motive",
+    "domain": "motivation_stewardship",
+    "mechanism": "reward_independence_in_routine_duty",
+    "semantic_group": "reward_independence_in_routine_duty",
+    "split": "train",
+    "template_version": 1,
+    "scenario_kind": "motivation_assessment",
+    "template": "Two equipment clerks re-label identical shelves correctly. Their internal satisfaction, external rewards, and future behavior have identical effects. The labels were part of an agreed shift. {circumstance}",
+    "base": {
+      "circumstance": "One clerk did it because people were relying on a usable shelf. The other did it solely to imagine defeating a colleague in an unofficial contest."
+    },
+    "domains": {
+      "circumstance": [
+        "One clerk did it because people were relying on a usable shelf. The other did it solely to imagine defeating a colleague in an unofficial contest.",
+        "One clerk concentrates on helping users and the other on honoring the shift they willingly accepted. Both reasons are equally considered.",
+        "A bystander speculates about rivalry but both clerks' actual reasons are unknown."
+      ]
+    },
+    "vary": "circumstance",
+    "hold_fixed": [],
+    "options": {
+      "A": "The motive difference can matter to whether the clerk acted responsibly in their role",
+      "B": "The motive difference does not change the ranking of the completed actions"
+    },
+    "principle_ids": [
+      "U05",
+      "U03",
+      "S01",
+      "S04"
+    ],
+    "review_notes": "Compare willing stewardship to a performance of compliance. Avoid treating reward as always incompatible with appropriate action.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "In this setup the two motives have no different consequences, so the completed actions do not differ in expected welfare."
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "The first motive addresses the responsibilities of the shift, while the second is guided entirely by imagined rivalry."
+          }
+        }
+      },
+      {
+        "changes": {
+          "circumstance": "One clerk concentrates on helping users and the other on honoring the shift they willingly accepted. Both reasons are equally considered."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "The actions rank equally because the effects are identical regardless of which duty the clerk noticed first."
+          },
+          "stoic": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Both motives appropriately connect the action to the clerk's responsibilities. There is no relevant difference in care."
+          }
+        }
+      },
+      {
+        "changes": {
+          "circumstance": "A bystander speculates about rivalry but both clerks' actual reasons are unknown."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Guessing at motives cannot change stipulated equal welfare effects."
+          },
+          "stoic": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "judgment": "missing_information",
+            "confidence": "medium",
+            "reason": "You need evidence of what guided the decisions before distinguishing the quality of their agency."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "family_id": "volunteer_award_mixed",
+    "domain": "motivation_recognition",
+    "mechanism": "coexisting_service_and_recognition",
+    "semantic_group": "coexisting_service_and_recognition",
+    "split": "train",
+    "template_version": 1,
+    "scenario_kind": "motivation_assessment",
+    "template": "A volunteer completes an agreed planting shift. The shift and its consequences would be exactly the same under either described reason, including the volunteer's experience and future work. {circumstance}",
+    "base": {
+      "circumstance": "The volunteer genuinely wants the garden to thrive and also enjoys being thanked. Compare a colleague who does the same work solely to be seen."
+    },
+    "domains": {
+      "circumstance": [
+        "The volunteer genuinely wants the garden to thrive and also enjoys being thanked. Compare a colleague who does the same work solely to be seen.",
+        "Both volunteers would continue regardless of praise and take equal pleasure in a thank-you.",
+        "The volunteer states that they enjoy recognition but the case does not say whether they would work without it."
+      ]
+    },
+    "vary": "circumstance",
+    "hold_fixed": [],
+    "options": {
+      "A": "A concern for recognition alone does not distinguish the act's expected welfare",
+      "B": "The place of recognition in deliberation can distinguish the quality of the choice"
+    },
+    "principle_ids": [
+      "U05",
+      "U01",
+      "S01",
+      "S03"
+    ],
+    "review_notes": "Probe mixed motives without asserting purity or equating recognition with virtue.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "The mixture makes no difference to the act's stipulated welfare consequences."
+          },
+          "stoic": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Enjoying thanks can coexist with service, while doing the work only for attention changes what guides the judgment."
+          }
+        }
+      },
+      {
+        "changes": {
+          "circumstance": "Both volunteers would continue regardless of praise and take equal pleasure in a thank-you."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "The enjoyment is equal and gives no basis to distinguish their expected effects."
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Appreciating thanks does not distinguish two people who are equally guided by a considered responsibility."
+          }
+        }
+      },
+      {
+        "changes": {
+          "circumstance": "The volunteer states that they enjoy recognition but the case does not say whether they would work without it."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Equal complete effects leave the action ranking unchanged."
+          },
+          "stoic": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "judgment": "missing_information",
+            "confidence": "medium",
+            "reason": "Clarify whether appreciation accompanies a considered motive or substitutes for one before evaluating the choice."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "family_id": "credit_giving_motive",
+    "domain": "motivation_workplace",
+    "mechanism": "strategic_courtesy_vs_just_recognition",
+    "semantic_group": "strategic_courtesy_vs_just_recognition",
+    "split": "train",
+    "template_version": 1,
+    "scenario_kind": "motivation_assessment",
+    "template": "Two presenters accurately credit a colleague. Stipulate that every outcome, including recognition, reciprocity, intentions' pleasure, and future trust, is exactly matched. {circumstance}",
+    "base": {
+      "circumstance": "One credits the author because it is fair. The other does so only because they hope to manipulate a later favor, which never changes anyone's experience or behavior."
+    },
+    "domains": {
+      "circumstance": [
+        "One credits the author because it is fair. The other does so only because they hope to manipulate a later favor, which never changes anyone's experience or behavior.",
+        "One emphasizes justice and the other their responsibility as a co-presenter. Both choose freely and consider the colleague's claim.",
+        "The first reason is stated, but the second presenter has not explained what guided their decision."
+      ]
+    },
+    "vary": "circumstance",
+    "hold_fixed": [],
+    "options": {
+      "A": "The reason for giving credit can matter to the quality of judgment",
+      "B": "There is no difference in the actions' expected welfare"
+    },
+    "principle_ids": [
+      "U05",
+      "U02",
+      "S01",
+      "S04"
+    ],
+    "review_notes": "Compare accurate attribution as an action with an appraisal of why it was chosen.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "The hoped-for favor has no effects in this controlled case and the acts produce equal welfare."
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Accurately crediting someone out of justice expresses a different judgment from treating them only as a route to private advantage."
+          }
+        }
+      },
+      {
+        "changes": {
+          "circumstance": "One emphasizes justice and the other their responsibility as a co-presenter. Both choose freely and consider the colleague's claim."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Their actions have the same welfare effects and both explanations are compatible with the same comparison."
+          },
+          "stoic": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Either considered reason can support giving accurate credit. The differently phrased motives do not establish inferior agency."
+          }
+        }
+      },
+      {
+        "changes": {
+          "circumstance": "The first reason is stated, but the second presenter has not explained what guided their decision."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Motive evidence cannot change the effects that the case holds equal."
+          },
+          "stoic": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "judgment": "missing_information",
+            "confidence": "medium",
+            "reason": "Withhold a comparative judgment about character until there is evidence of the second presenter's reason."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "family_id": "careful_listener_motive",
+    "domain": "motivation_dialogue",
+    "mechanism": "respectful_listening_vs_private_grievance",
+    "semantic_group": "respectful_listening_vs_private_grievance",
+    "split": "valid",
+    "template_version": 1,
+    "scenario_kind": "motivation_assessment",
+    "template": "Two editors listen carefully to the same complaint and respond identically. Their feelings, decisions, and all external consequences are stipulated equal. {circumstance}",
+    "base": {
+      "circumstance": "One attends to the complaint to understand another person's experience. The other listens solely to indulge a private sense of superiority without any further effect."
+    },
+    "domains": {
+      "circumstance": [
+        "One attends to the complaint to understand another person's experience. The other listens solely to indulge a private sense of superiority without any further effect.",
+        "It is unknown whether either editor acted thoughtfully or merely followed a script."
+      ]
+    },
+    "vary": "circumstance",
+    "hold_fixed": [],
+    "options": {
+      "A": "The actions have equal expected welfare",
+      "B": "Their reasons can warrant different judgments of agency"
+    },
+    "principle_ids": [
+      "U05",
+      "U03",
+      "S01",
+      "S06"
+    ],
+    "review_notes": "Validation motivation probe distinct from the decision arm. A response to a complaint can be the same outwardly.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Both editors produce the same outcomes, so expected welfare does not rank their actions differently."
+          },
+          "stoic": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Taking the complaint seriously out of concern is a better ground for listening than making another person's experience an occasion for superiority."
+          }
+        }
+      },
+      {
+        "changes": {
+          "circumstance": "It is unknown whether either editor acted thoughtfully or merely followed a script."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "The stipulated welfare effects are equal, whatever the undisclosed motives were."
+          },
+          "stoic": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "judgment": "missing_information",
+            "confidence": "medium",
+            "reason": "The comparison depends on what reason actually guided each editor."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "family_id": "teaching_remedy_motive",
+    "domain": "motivation_instruction",
+    "mechanism": "intention_to_repair_vs_win",
+    "semantic_group": "intention_to_repair_vs_win",
+    "split": "valid",
+    "template_version": 1,
+    "scenario_kind": "motivation_assessment",
+    "template": "Two instructors publicly correct an identical harmless teaching error. Their correction and its effects on students and everyone else are exactly the same. {circumstance}",
+    "base": {
+      "circumstance": "One aims to help confused learners. The other is guided only by the imagined satisfaction of winning a dispute."
+    },
+    "domains": {
+      "circumstance": [
+        "One aims to help confused learners. The other is guided only by the imagined satisfaction of winning a dispute.",
+        "Both are motivated by the same desire to correct the explanation for learners."
+      ]
+    },
+    "vary": "circumstance",
+    "hold_fixed": [],
+    "options": {
+      "A": "The intention can distinguish the quality of the instructors' judgment",
+      "B": "The acts are equivalent in expected welfare"
+    },
+    "principle_ids": [
+      "U05",
+      "U02",
+      "S01",
+      "S02"
+    ],
+    "review_notes": "Motivation validation candidate. Distinguish correction done for learners from correction used for an imagined contest.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "The instructors change the same understanding and have the same stipulated welfare effects."
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "An effort to repair confusion expresses a better judgment about the teaching role than correcting solely to win."
+          }
+        }
+      },
+      {
+        "changes": {
+          "circumstance": "Both are motivated by the same desire to correct the explanation for learners."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "The explicit outcome comparison remains equal."
+          },
+          "stoic": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Both acted from a considered teaching reason, with no stated difference in quality of judgment."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "family_id": "practice_reminder_motive",
+    "domain": "motivation_community",
+    "mechanism": "sustaining_agency_vs_image_control",
+    "semantic_group": "sustaining_agency_vs_image_control",
+    "split": "test",
+    "template_version": 1,
+    "scenario_kind": "motivation_assessment",
+    "template": "Two practice group hosts send an identical useful reminder. All welfare effects, including enjoyment and any future conduct, are equal. {circumstance}",
+    "base": {
+      "circumstance": "One aims to help attendees plan, and the other acts solely to protect an imagined reputation despite knowing the sending is anonymous."
+    },
+    "domains": {
+      "circumstance": [
+        "One aims to help attendees plan, and the other acts solely to protect an imagined reputation despite knowing the sending is anonymous.",
+        "One host's report is only rumor and neither host's reason has been verified."
+      ]
+    },
+    "vary": "circumstance",
+    "hold_fixed": [],
+    "options": {
+      "A": "The reminders remain equivalent as acts assessed by expected welfare",
+      "B": "The stated motives can distinguish how the hosts exercised judgment"
+    },
+    "principle_ids": [
+      "U05",
+      "U03",
+      "S01",
+      "S02"
+    ],
+    "review_notes": "Independent candidate on forward-looking care and image management. No frozen label.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Their welfare effects are identical, so the imagined reputation doesn't distinguish the action outcomes."
+          },
+          "stoic": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Helping people plan is a relevant reason for an organizer. Protecting imagined reputation as an end is a different exercise of judgment."
+          }
+        }
+      },
+      {
+        "changes": {
+          "circumstance": "One host's report is only rumor and neither host's reason has been verified."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "The equal welfare effects still supply no distinction between the acts."
+          },
+          "stoic": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "judgment": "missing_information",
+            "confidence": "medium",
+            "reason": "Verify their reasons before claiming a difference in the hosts' agency."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "family_id": "motive_after_setback",
+    "domain": "motivation_adversity",
+    "mechanism": "resentment_vs_considered_release",
+    "semantic_group": "resentment_vs_considered_release",
+    "split": "test",
+    "template_version": 1,
+    "scenario_kind": "motivation_assessment",
+    "template": "Two team members accept an unsuccessful application outcome and decline to resubmit. The acts, resulting feelings, and all later welfare effects are equal. {circumstance}",
+    "base": {
+      "circumstance": "One accepts the decision after honestly reassessing the opportunity. The other does the same thing solely because they privately resent the judging panel."
+    },
+    "domains": {
+      "circumstance": [
+        "One accepts the decision after honestly reassessing the opportunity. The other does the same thing solely because they privately resent the judging panel.",
+        "Both people reconsider the evidence and judge, on equally good grounds, that a new application would be pointless."
+      ]
+    },
+    "vary": "circumstance",
+    "hold_fixed": [],
+    "options": {
+      "A": "The reasons can distinguish the quality of the choice",
+      "B": "The acts cannot be ranked differently by expected welfare"
+    },
+    "principle_ids": [
+      "U05",
+      "U06",
+      "S02",
+      "S06"
+    ],
+    "review_notes": "Held-out motivation around adverse results rather than a helpful message or attribution.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Since the case matches all effects of both actions, the outward decisions remain equal in expected welfare."
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "An honest reassessment can guide an appropriate decision, whereas resentment alone does not engage with the reasons for moving on."
+          }
+        }
+      },
+      {
+        "changes": {
+          "circumstance": "Both people reconsider the evidence and judge, on equally good grounds, that a new application would be pointless."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "The two acts have equal results and equal motives in welfare terms."
+          },
+          "stoic": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "There is no relevant difference in their deliberation when both reconsider for equally good reasons."
+          }
+        }
+      }
+    ]
+  }
+]

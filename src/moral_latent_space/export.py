@@ -6,6 +6,7 @@ from .schema import ARMS, CUE, SPLITS, digest, require, write_rows
 def export(rows, system_prompt, output, mode, approvals=None):
     require(isinstance(system_prompt, str) and system_prompt.strip() and not CUE.search(system_prompt),
             "System prompt must be nonempty and school-neutral")
+    require(len({row["scenario_kind"] for row in rows}) == 1, "Export one task at a time")
     if mode == "fixture":
         require(all(row["stage"] == "fixture" for row in rows), "Smoke input must be bundled fixtures")
     elif mode == "reviewed":

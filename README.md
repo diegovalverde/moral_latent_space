@@ -54,3 +54,26 @@ Use fresh run directories for repeated runs and train the adapters sequentially.
 On the M3, both 20-step fixture runs completed with final fixture validation loss of 0.240 (utilitarian) and 0.252 (Stoic) and reported peak memory of 1.096 GB and 1.132 GB. Forced-choice scoring succeeded for all four validation fixtures per arm and for the frozen baseline. The baseline missed the exact free-response format on four fixtures. Both adapters matched it on all four. These runs verified the training and evaluation path on disposable fixtures.
 
 The pinned tokenizer audit passed on all 116 revised candidate rows in both arms. The longest sequence was 255 tokens. Mean assistant sequence length on the pilot was 37.27 tokens for the utilitarian targets and 39.90 for the Stoic targets. The held-out candidates averaged 34.67 and 41.50 tokens respectively. Review these differences in the next annotation pass. Substantive training and benchmark freeze remain pending.
+
+## M1 review batch
+
+The [M1 coverage report](reports/m1_coverage.md) describes the combined M0 and M1 draft. It includes 63 decision-training families and 564 paired training rows, representing 282 scenario variants in both option orders. Sixteen decision families are held-out candidates. The motivation-assessment task has eight families and its own splits and exports.
+
+M0 rows retain their original bytes and record hashes. M1 uses `Tie` for explicitly equal judgments, `Conditional` for a decision that could be resolved by a missing fact, and `Ambiguous` for competing considerations on the stated facts. The coverage report counts these categories separately by arm. New target lengths and label frequencies differ between the arms, especially for exact ties and in the small motivation strata. Review those differences alongside the qualitative disagreement rationales.
+
+```sh
+export PYTHONPATH=src
+python3 -m moral_latent_space generate --stage m1 --output data/canonical/m1-decisions.jsonl
+python3 -m moral_latent_space generate --stage m1_heldout --output data/canonical/m1-heldout.jsonl
+python3 -m moral_latent_space generate --stage m1_motivation --output data/canonical/m1-motivation.jsonl
+python3 -m moral_latent_space validate --input data/canonical/pilot.jsonl data/canonical/benchmark.jsonl data/canonical/m1-*.jsonl
+python3 -m moral_latent_space review --input data/canonical/m1-decisions.jsonl data/canonical/m1-heldout.jsonl --output data/canonical/m1-decision-review.md
+python3 -m moral_latent_space review --input data/canonical/m1-motivation.jsonl --output data/canonical/m1-motivation-review.md
+python3 -m moral_latent_space export --mode mock --input data/canonical/pilot.jsonl data/canonical/benchmark.jsonl data/canonical/m1-decisions.jsonl data/canonical/m1-heldout.jsonl --output data/mlx/m1-decision-mock
+python3 -m moral_latent_space export --mode mock --input data/canonical/m1-motivation.jsonl --output data/mlx/m1-motivation-mock
+.venv-mlx/bin/python -m moral_latent_space audit --tokenize --sentence-similarity --input data/canonical/pilot.jsonl data/canonical/benchmark.jsonl data/canonical/m1-*.jsonl --output reports/m1_coverage.md
+```
+
+Generate the M0 pilot and benchmark files first if they are absent. Run the audit from the repository root with the pinned local tokenizer and Apple's local English sentence embeddings. The exact, lexical, and sentence-similarity checks supplement authored grouping. One close decision match compares the M0 appeal hearing with the exhibition signoff. The cases share a benefit-versus-obligation structure, while impartial representation governs one case and truthful attestation governs the other. The price windfall and reimbursement rounding cases both concern disproportionate gains, but one tests exploiting a stranger's factual mistake and the other tests unequal administration of a shared reserve. Some motivation cases necessarily reuse the equal-effects control, so check that their underlying roles and motive contrasts are independent before final evaluation.
+
+Both exports are mock review artifacts. The final benchmark remains unfrozen, with 90 decision candidate rows against the handover's preferred eventual minimum of 200. No M1 training has run.

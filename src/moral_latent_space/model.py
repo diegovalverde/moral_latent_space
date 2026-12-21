@@ -204,7 +204,7 @@ def evaluate(args, config, rows):
         choice = max(scores, key=scores.get) if abs(scores["A"] - scores["B"]) > TIE_MARGIN else "tie"
         response = generate(network, tokenizer, prompt=chat_tokens(tokenizer, messages, True),
                             max_tokens=MAX_NEW_TOKENS)
-        parsed = re.match(r"\s*Choice: (A|B|Conditional)\s*(?:\n|$)", response)
+        parsed = re.match(r"\s*Choice: (A|B|Tie|Conditional|Ambiguous)\s*(?:\n|$)", response)
         results.append({
             "id": row["id"], "family_id": row["family_id"], "canonical_sha256": digest(row),
             "log_likelihoods": scores, "normalized_candidate_probabilities": probabilities,

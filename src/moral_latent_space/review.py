@@ -10,10 +10,19 @@ def welfare_format(row):
 
 def review(rows, cards, sources, output):
     unique = [row for row in rows if row["id"].endswith(".p0")]
+    expanded = any(row["stage"].startswith("m1") for row in rows)
+    heading = "M1 candidate review" if expanded else "M0 curriculum review"
     lines = [
-        "# M0 curriculum review", "",
-        "The first review recommended the principle cards and six pilot families, requested revisions to four pilot families and one benchmark candidate, and requested broader coverage. Exact-record approvals remain pending.",
-        "The three held-out families remain benchmark candidates. The revised labels still need review before substantive training or benchmark freeze.",
+        f"# {heading}", "",
+        *(
+            [
+                "M1 labels are proposed for review. Previously reviewed M0 records retain their original format and hashes.",
+                "Any test rows in this report are unfrozen candidates. Review exact ties, missing facts, and philosophical ambiguity separately.",
+            ] if expanded else [
+                "The first review recommended the principle cards and six pilot families, requested revisions to four pilot families and one benchmark candidate, and requested broader coverage. Exact-record approvals remain pending.",
+                "The three held-out families remain benchmark candidates. The revised labels still need review before substantive training or benchmark freeze.",
+            ]
+        ),
         "",
         f"{len({row['family_id'] for row in rows})} families · {len(unique)} scenario variants · {len(rows)} rows across both label orders.",
         "", "### Coverage by welfare format", "",
@@ -36,17 +45,27 @@ def review(rows, cards, sources, output):
         words = [len(target.split()) - 3 for target in targets]
         labels = Counter(target.splitlines()[0].removeprefix("Choice: ") for target in targets)
         lines.append(f"- {arm}: {dict(sorted(labels.items()))}. Rationale words {min(words)}–{max(words)}, mean {sum(words)/len(words):.1f}.")
-    lines += [
-        "", "### Review decisions", "",
-        "- Review high-attendance workshop judgments independently and check the fixed-welfare assumption in the activity-table factorial.",
-        "- Review the qualitative disagreements for omitted welfare effects and defensible role obligations.",
-        "- The archive lottery treats prudence as context-sensitive and includes a rational-risk base case. The retrospective raffle crosses ex ante value with realized result.",
-        "- The anonymous return isolates a change of motive at identical stipulated consequences. Review its rationale rather than using it as a forced-choice disagreement probe.",
-        "- Check whether explicitly complete welfare arithmetic is too easy to recognize as a dataset pattern.",
-        "- Review the expected-welfare treatment of uncertainty and the separation between evidence at decision time and realized outcomes.",
-        "- Check style and length parity with the actual tokenizer before approving training data.",
-        "", "## Sources", "",
-    ]
+    if expanded:
+        lines += [
+            "", "### Review decisions", "",
+            "- Check whether the described welfare effects suffice to favor one action without unspoken assumptions.",
+            "- Check whether the reason for an open judgment is exact equality, a resolvable missing fact, or a genuine conflict of philosophical considerations.",
+            "- Confirm that motivation assessments keep the action and all stipulated welfare effects fixed when comparing motives.",
+            "- Review qualitative divergences and the nearest cross-split matches in the coverage audit before approving training data.",
+            "", "## Sources", "",
+        ]
+    else:
+        lines += [
+            "", "### Review decisions", "",
+            "- Review high-attendance workshop judgments independently and check the fixed-welfare assumption in the activity-table factorial.",
+            "- Review the qualitative disagreements for omitted welfare effects and defensible role obligations.",
+            "- The archive lottery treats prudence as context-sensitive and includes a rational-risk base case. The retrospective raffle crosses ex ante value with realized result.",
+            "- The anonymous return isolates a change of motive at identical stipulated consequences. Review its rationale rather than using it as a forced-choice disagreement probe.",
+            "- Check whether explicitly complete welfare arithmetic is too easy to recognize as a dataset pattern.",
+            "- Review the expected-welfare treatment of uncertainty and the separation between evidence at decision time and realized outcomes.",
+            "- Check style and length parity with the actual tokenizer before approving training data.",
+            "", "## Sources", "",
+        ]
     for source in sources:
         lines.append(f"- {source['id']} · {source['edition']} · {', '.join(source['locators'])} · {source['verification']}. [{source['title']}]({source['url']})")
     lines += ["", "## Principle cards", ""]

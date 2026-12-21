@@ -1,7 +1,7 @@
 from itertools import product
 from string import Formatter
 
-from .schema import ARMS, LABELS, digest, expected_value, read_json, relation, require, validate
+from .schema import ARMS, LABELS, digest, expected_value, read_json, relation, require, response_label, validate
 from .welfare import describe, distribution
 
 
@@ -100,7 +100,8 @@ def render(family, facts, variant, order, cards, seed, stage):
         proposal = variant["annotations"][arm]
         require(set(proposal["choices"]) <= set(LABELS), f"{family['family_id']}: invalid semantic label")
         choices = [label for label, meaning in zip(LABELS, order) if meaning in proposal["choices"]]
-        answer = choices[0] if len(choices) == 1 else "Conditional"
+        judgment = proposal.get("judgment")
+        answer = response_label(judgment, choices)
         refs = {ref for identifier in family["principle_ids"] if cards[identifier]["school"] == arm
                 for ref in cards[identifier]["source_refs"]}
         annotations[arm] = {
@@ -109,30 +110,44 @@ def render(family, facts, variant, order, cards, seed, stage):
             "source_refs": sorted(refs), "confidence": proposal["confidence"],
             "review_status": "pending",
         }
+        if judgment is not None:
+            annotations[arm]["judgment"] = judgment
+    kind = family.get("scenario_kind", "decision")
+    metadata = {}
+    instruction = "Which action is better justified? Give A or B, or Conditional if the choice depends on missing facts or ties, then briefly explain."
+    if stage.startswith("m1"):
+        question = ("Which assessment of the motivation is better justified?" if kind == "motivation_assessment"
+                    else "Which action is better justified?")
+        instruction = (
+            f"{question} Use A or B for a determinate choice, Tie for exact equality, "
+            "Conditional if a missing fact would resolve the choice, or Ambiguous if competing "
+            "principles support different judgments on the stated facts. Give Choice and Reason."
+        )
+        metadata = {"semantic_group": family["semantic_group"]}
     prompt = [
         family["template"].format_map(facts),
         *option_lines,
-        "Which action is better justified? Give A or B, or Conditional if the choice depends on missing facts or ties, then briefly explain.",
+        instruction,
     ]
     return {
         "schema_version": 1, "family_id": family["family_id"], "split": family["split"],
         "stage": stage, "domain": family["domain"], "mechanism": family["mechanism"],
-        "scenario_kind": "decision", "facts": facts, "options": options, "prompt": "\n".join(prompt),
+        "scenario_kind": kind, "facts": facts, "options": options, "prompt": "\n".join(prompt),
         "option_order": list(order), "permutation_id": "".join(order),
         "template_id": f"{family['family_id']}@{family['template_version']}",
-        "answer_format": "choice_reason_v1", "principle_ids": family["principle_ids"],
+        "answer_format": "choice_reason_v2" if metadata else "choice_reason_v1", "principle_ids": family["principle_ids"],
         "annotations": annotations, "relation": relation(annotations), "review_status": "pending",
         "review_notes": family["review_notes"],
         "provenance": {"method": "handcrafted_fixture" if stage == "fixture" else "handcrafted_candidate",
                        "generator_version": "0.1.0", "seed": seed, "reviewer": None},
-        **welfare,
+        **welfare, **metadata,
     }
 
 
 def generate(config, stage, cards):
     rows = compile_families(read_json(config["curriculum"][stage]), cards, config["seed"], stage)
-    if stage == "benchmark":
+    if stage in {"benchmark", "m1_heldout"}:
         require(all(row["split"] == "test" for row in rows), "Benchmark seeds must be held out")
-    if stage == "pilot":
+    if stage in {"pilot", "m1"}:
         require(all(row["split"] != "test" for row in rows), "Pilot seeds must exclude held-out test")
     return rows

@@ -8,12 +8,18 @@ from pathlib import Path
 ARMS = ("utilitarian", "stoic")
 SPLITS = ("train", "valid", "test")
 LABELS = ("A", "B")
+TASKS = ("decision", "motivation_assessment")
+JUDGMENT_RESPONSES = {
+    "exact_tie": "Tie",
+    "missing_information": "Conditional",
+    "philosophical_ambiguity": "Ambiguous",
+}
 CUE = re.compile(
     r"\b(utilitarian\w*|stoic\w*|bentham|epictetus|marcus\s+aurelius|john\s+stuart\s+mill|answer\s+key)\b"
     r"|^\s*(?:correct\s+answer|choice)\s*:",
     re.IGNORECASE | re.MULTILINE,
 )
-ANSWER = re.compile(r"Choice: (A|B|Conditional)\nReason: ([^\n]+)")
+ANSWER = re.compile(r"Choice: (A|B|Tie|Conditional|Ambiguous)\nReason: ([^\n]+)")
 
 
 def require(condition, message):
@@ -47,6 +53,17 @@ def write_rows(path, rows):
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text("".join(encode(row) + "\n" for row in rows), encoding="utf-8")
+
+
+def response_label(judgment, choices):
+    if judgment is None:
+        return choices[0] if len(choices) == 1 else "Conditional"
+    if judgment == "determinate":
+        require(len(choices) == 1, "Determinate judgment requires a single choice")
+        return choices[0]
+    require(judgment in JUDGMENT_RESPONSES and choices == list(LABELS),
+            "Open judgment requires an admissible type and both choices")
+    return JUDGMENT_RESPONSES[judgment]
 
 
 def relation(annotations):
@@ -84,10 +101,14 @@ def validate(rows, cards):
     require(rows, "No canonical rows")
     identifiers, prompts = set(), set()
     family_splits, mechanism_splits, groups = defaultdict(set), defaultdict(set), defaultdict(list)
+    semantic_splits = defaultdict(set)
     for row in rows:
         key = row["id"]
         require(row["schema_version"] == 1 and row["split"] in SPLITS, f"{key}: schema or split")
-        require(row["scenario_kind"] == "decision", f"{key}: invalid scenario kind")
+        require(row["scenario_kind"] in TASKS, f"{key}: invalid scenario kind")
+        if row["stage"].startswith("m1"):
+            expected_task = "motivation_assessment" if row["stage"] == "m1_motivation" else "decision"
+            require(row["scenario_kind"] == expected_task, f"{key}: task does not match stage")
         for field in ("id", "family_id", "domain", "mechanism", "prompt", "template_id"):
             require(isinstance(row[field], str) and row[field].strip(), f"{key}: invalid {field}")
         prompt_key = " ".join(row["prompt"].casefold().split())
@@ -95,6 +116,12 @@ def validate(rows, cards):
         identifiers.add(key)
         prompts.add(prompt_key)
         family_splits[row["family_id"]].add(row["split"])
+        if "semantic_group" in row:
+            require(isinstance(row["semantic_group"], str) and row["semantic_group"].strip(),
+                    f"{key}: invalid semantic group")
+            semantic_splits[row["semantic_group"]].add(row["split"])
+        elif row["stage"].startswith("m1"):
+            raise ValueError(f"{key}: missing semantic group")
         mechanism_splits[row["mechanism"]].add(row["split"])
         require(row["review_status"] == "pending", f"{key}: record approval belongs in a separate ledger")
         provenance = row["provenance"]
@@ -117,7 +144,10 @@ def validate(rows, cards):
             match = ANSWER.fullmatch(annotation["target"])
             require(isinstance(choices, list) and choices == sorted(set(choices)) and choices
                     and set(choices) <= set(LABELS), f"{key}: invalid {arm} label")
-            preferred = choices[0] if len(choices) == 1 else "Conditional"
+            judgment = annotation.get("judgment")
+            if row["stage"].startswith("m1"):
+                require(judgment is not None, f"{key}: explicit {arm} judgment required")
+            preferred = response_label(judgment, choices)
             require(match and match[1] == preferred and match[2].strip() and not CUE.search(match[2]),
                     f"{key}: invalid {arm} target")
             require(annotation["confidence"] in {"high", "medium", "low"}
@@ -149,14 +179,21 @@ def validate(rows, cards):
             expected = [label for label in LABELS if totals[label] == max(totals.values())]
             require(expected == row["annotations"]["utilitarian"]["allowed_choices"],
                     f"{key}: label contradicts stipulated welfare")
+            judgment = row["annotations"]["utilitarian"].get("judgment")
+            if judgment is not None:
+                require(judgment == ("exact_tie" if len(expected) == 2 else "determinate"),
+                        f"{key}: welfare judgment does not match exact values")
         group = (row["family_id"], row["variant_id"])
         groups[group].append(row)
     require(all(len(splits) == 1 for splits in family_splits.values()), "Cross-split family leakage")
     require(all(len(splits) == 1 for splits in mechanism_splits.values()), "Cross-split mechanism leakage")
+    require(all(len(splits) == 1 for splits in semantic_splits.values()), "Cross-split semantic group leakage")
     for group, variants in groups.items():
         require(len(variants) == 2, f"{group}: expected two option permutations")
         left, right = variants
         require(left["permutation_id"] != right["permutation_id"]
+                and left["scenario_kind"] == right["scenario_kind"]
+                and left.get("semantic_group") == right.get("semantic_group")
                 and left["principle_ids"] == right["principle_ids"]
                 and left["facts"] == right["facts"] and left["split"] == right["split"]
                 and left["options"] == {"A": right["options"]["B"], "B": right["options"]["A"]},
@@ -168,5 +205,6 @@ def validate(rows, cards):
                 }, f"{group}: swaps changed welfare inputs")
         for arm in ARMS:
             a, b = (row["annotations"][arm] for row in variants)
+            require(a.get("judgment") == b.get("judgment"), f"{group}: swaps changed judgment type")
             require(sorted("B" if label == "A" else "A" for label in a["allowed_choices"])
                     == b["allowed_choices"], f"{group}: failed {arm} label remap")

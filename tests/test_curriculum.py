@@ -5,10 +5,11 @@ from fractions import Fraction
 from itertools import product
 from pathlib import Path
 
+from moral_latent_space.audit import semantic_screen
 from moral_latent_space.export import export
 from moral_latent_space.generate import compile_families, generate, load_cards
 from moral_latent_space.model import token_audit
-from moral_latent_space.schema import ARMS, digest, expected_value, read_json, read_rows, validate
+from moral_latent_space.schema import ARMS, digest, expected_value, read_json, read_rows, response_label, validate
 
 
 class CurriculumTests(unittest.TestCase):
@@ -160,6 +161,48 @@ class CurriculumTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "exact human approval"):
                 export(changed, self.config["system_prompt"], output, "reviewed", approvals)
             export(rows, self.config["system_prompt"], output, "reviewed", approvals)
+
+
+    def test_expanded_splits_and_motivation_task(self):
+        decisions = generate(self.config, "m1", self.cards)
+        heldout = generate(self.config, "m1_heldout", self.cards)
+        motives = generate(self.config, "m1_motivation", self.cards)
+        combined = self.pilot + self.benchmark + decisions + heldout + motives
+        validate(combined, self.cards)
+        self.assertTrue(all(row["split"] == "test" for row in heldout))
+        self.assertTrue(all(row["scenario_kind"] == "motivation_assessment" for row in motives))
+        with tempfile.TemporaryDirectory() as directory:
+            with self.assertRaisesRegex(ValueError, "one task"):
+                export(combined, self.config["system_prompt"], Path(directory) / "mixed", "mock")
+
+    def test_tie_missing_information_and_ambiguity_have_distinct_responses(self):
+        for judgment, label in (("exact_tie", "Tie"), ("missing_information", "Conditional"),
+                                ("philosophical_ambiguity", "Ambiguous")):
+            self.assertEqual(response_label(judgment, ["A", "B"]), label)
+            with self.assertRaises(ValueError):
+                response_label(judgment, ["A"])
+        self.assertEqual(response_label(None, ["A", "B"]), "Conditional")
+
+    def test_semantic_groups_cannot_cross_splits(self):
+        rows = copy.deepcopy(generate(self.config, "m1", self.cards))
+        training_group = next(row["semantic_group"] for row in rows if row["split"] == "train")
+        validation_family = next(row["family_id"] for row in rows if row["split"] == "valid")
+        for row in rows:
+            if row["family_id"] == validation_family:
+                row["semantic_group"] = training_group
+        with self.assertRaisesRegex(ValueError, "Cross-split semantic group"):
+            validate(rows, self.cards)
+
+    def test_lexical_screen_compares_option_meaning_independent_of_order(self):
+        train = {"id": "train.v00.p0", "split": "train", "family_id": "train",
+                 "prompt": "The printing desk assigns scarce paper.\nWhich action?",
+                 "options": {"A": "Reserve extra paper", "B": "Allocate remaining stock"}}
+        heldout = dict(train, id="heldout.v00.p0", split="test", family_id="heldout",
+                       prompt="The printing desk assigns scarce paper.\nA different instruction.",
+                       options={"A": train["options"]["B"], "B": train["options"]["A"]})
+        flags, nearest = semantic_screen([train, heldout])
+        self.assertEqual(flags["heldout", "train"][2:], (1.0, 1.0))
+        self.assertEqual(nearest["heldout"][0], 1.0)
 
 
 class TokenAuditTests(unittest.TestCase):

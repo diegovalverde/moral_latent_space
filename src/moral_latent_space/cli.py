@@ -3,6 +3,7 @@ import sys
 from pathlib import Path
 
 from . import model
+from .audit import audit
 from .export import export
 from .generate import generate, load_cards
 from .review import review
@@ -15,14 +16,17 @@ def main():
     commands = parser.add_subparsers(dest="command", required=True)
 
     compile_cmd = commands.add_parser("generate")
-    compile_cmd.add_argument("--stage", choices=("fixture", "pilot", "benchmark"), required=True)
+    compile_cmd.add_argument("--stage", choices=("fixture", "pilot", "benchmark", "m1", "m1_heldout", "m1_motivation"), required=True)
     compile_cmd.add_argument("--output", type=Path, required=True)
 
-    for name in ("validate", "review", "export"):
+    for name in ("validate", "review", "export", "audit"):
         command = commands.add_parser(name)
         command.add_argument("--input", type=Path, nargs="+", required=True)
         if name != "validate":
             command.add_argument("--output", type=Path, required=True)
+        if name == "audit":
+            command.add_argument("--tokenize", action="store_true")
+            command.add_argument("--sentence-similarity", action="store_true")
         if name == "export":
             command.add_argument("--mode", choices=("fixture", "mock", "reviewed"), required=True)
             command.add_argument("--approvals", type=Path)
@@ -55,12 +59,14 @@ def main():
             rows = generate(config, args.stage, cards)
             write_rows(args.output, rows)
             print(f"Wrote {len(rows)} rows to {args.output}")
-        elif args.command in {"review", "validate", "export"}:
+        elif args.command in {"review", "validate", "export", "audit"}:
             rows = [row for path in args.input for row in read_rows(path)]
             validate(rows, cards)
             if args.command == "export":
                 approvals = read_json(args.approvals) if args.approvals else None
                 export(rows, config["system_prompt"], args.output, args.mode, approvals)
+            elif args.command == "audit":
+                audit(rows, config, args.output, args.tokenize, args.sentence_similarity)
             elif args.command == "review":
                 review(rows, cards, read_json(config["sources"]), args.output)
             print(f"Validated {len(rows)} paired rows")

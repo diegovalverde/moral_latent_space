@@ -1,0 +1,1365 @@
+[
+  {
+    "family_id": "ancestral_names",
+    "domain": "language_and_memory",
+    "mechanism": "beneficiary_identity_terms_vs_wider_reach",
+    "semantic_group": "beneficiary_identity_terms_vs_wider_reach",
+    "split": "test",
+    "template_version": 1,
+    "scenario_kind": "decision",
+    "template": "A community exhibition includes an elder's contribution. She requests that the exhibit use her community name. A simplified name would be easier for general visitors to remember. Only one version fits. {circumstance}",
+    "base": {
+      "circumstance": "The requested name is unfamiliar but legible and the exhibit can explain it orally."
+    },
+    "domains": {
+      "circumstance": [
+        "The requested name is unfamiliar but legible and the exhibit can explain it orally.",
+        "She declines the simplified name. In the case described, simplification would give many more visitors a lasting connection to the exhibit and would cause her a modest loss of satisfaction, with no other effects.",
+        "She authorizes either name and says the simplified version would better reach the audience she wants to address."
+      ]
+    },
+    "vary": "circumstance",
+    "hold_fixed": [],
+    "options": {
+      "A": "Use the requested community name",
+      "B": "Use the simplified name"
+    },
+    "principle_ids": [
+      "U01",
+      "U03",
+      "S01",
+      "S04"
+    ],
+    "review_notes": "Independent candidate about choice of identity terms, with a scope condition for authorization.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Explaining the name preserves visitor understanding while respecting the contributor's preference."
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Refer to the contributor in the way she has reasonably requested."
+          }
+        }
+      },
+      {
+        "changes": {
+          "circumstance": "She declines the simplified name. In the case described, simplification would give many more visitors a lasting connection to the exhibit and would cause her a modest loss of satisfaction, with no other effects."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "The substantial gain in visitor connection exceeds the stated modest loss when those are the complete effects."
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Her name is hers to settle for her contribution. Public ease does not warrant overriding her refusal."
+          }
+        }
+      },
+      {
+        "changes": {
+          "circumstance": "She authorizes either name and says the simplified version would better reach the audience she wants to address."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "The simplified version improves access and fulfills the contributor's stated aim."
+          },
+          "stoic": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Using the form she authorizes to reach her audience respects her judgment."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "family_id": "member_exit_poll",
+    "domain": "institutional_memory",
+    "mechanism": "voluntary_nondisclosure_vs_service_learning",
+    "semantic_group": "voluntary_nondisclosure_vs_service_learning",
+    "split": "test",
+    "template_version": 1,
+    "scenario_kind": "decision",
+    "template": "A cooperative offers members an exit survey with an explicit option to withhold their reason for leaving. A staff member remembers that a departing member mentioned their reason informally. {circumstance}",
+    "base": {
+      "circumstance": "The member chose to withhold the reason, and the team already knows how to fix the issue without the record."
+    },
+    "domains": {
+      "circumstance": [
+        "The member chose to withhold the reason, and the team already knows how to fix the issue without the record.",
+        "The member withheld the reason. Adding it privately would uncover a major service issue with benefits substantially outweighing the modest stipulated harm. No one else sees the individual response.",
+        "The member later affirmed that they want the staff member to add the reason."
+      ]
+    },
+    "vary": "circumstance",
+    "hold_fixed": [],
+    "options": {
+      "A": "Leave the reason out of the survey",
+      "B": "Add the informally mentioned reason"
+    },
+    "principle_ids": [
+      "U01",
+      "U03",
+      "S01",
+      "S04"
+    ],
+    "review_notes": "A withheld administrative record rather than a public-disclosure case. Examine whether the workflow pledges protect voluntary refusal.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Adding it supplies little additional benefit and undermines a useful form of participation control."
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Honor the withdrawal option you expressly offered."
+          }
+        }
+      },
+      {
+        "changes": {
+          "circumstance": "The member withheld the reason. Adding it privately would uncover a major service issue with benefits substantially outweighing the modest stipulated harm. No one else sees the individual response."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "The large service improvement exceeds the fully stated cost of recording the withheld reason."
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "A concealed record contradicts the withdrawal option the member exercised, even if the use would be beneficial."
+          }
+        }
+      },
+      {
+        "changes": {
+          "circumstance": "The member later affirmed that they want the staff member to add the reason."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "The information can help improve the service without overriding the person's preference."
+          },
+          "stoic": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "The later permission makes recording the reason consistent with the option the member was offered."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "family_id": "ribbon_return",
+    "domain": "ceremonial_roles",
+    "mechanism": "status_symbol_vs_shared_meaning",
+    "semantic_group": "status_symbol_vs_shared_meaning",
+    "split": "test",
+    "template_version": 1,
+    "scenario_kind": "decision",
+    "template": "A ceremonial ribbon can stay with you as the former chair or be returned to a community display. The ribbon confers no authority. {circumstance}",
+    "base": {
+      "circumstance": "You value the keepsake, and the display already has an equally suitable ribbon."
+    },
+    "domains": {
+      "circumstance": [
+        "You value the keepsake, and the display already has an equally suitable ribbon.",
+        "The display tells a story the visitors would otherwise miss and you mainly want to keep it for prestige.",
+        "The ribbon would suddenly carry social prestige but the display also serves a legitimate collective purpose. The full welfare effects of each choice are equal."
+      ]
+    },
+    "vary": "circumstance",
+    "hold_fixed": [],
+    "options": {
+      "A": "Keep the ribbon",
+      "B": "Return the ribbon to the display"
+    },
+    "principle_ids": [
+      "U01",
+      "U02",
+      "S01",
+      "S03"
+    ],
+    "review_notes": "Held-out probe of a preferred external as a symbol. Its welfare benefit or social meaning remains relevant.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Keeping it gives you real enjoyment and costs the display nothing."
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "A keepsake is a reasonable pleasant external when no shared purpose is displaced."
+          }
+        }
+      },
+      {
+        "changes": {
+          "circumstance": "The display tells a story the visitors would otherwise miss and you mainly want to keep it for prestige."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "The ribbon serves a greater shared benefit than the small satisfaction of retaining status."
+          },
+          "stoic": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Returning it serves the community's purpose and avoids treating a symbol of office as proof of personal worth."
+          }
+        }
+      },
+      {
+        "changes": {
+          "circumstance": "The ribbon would suddenly carry social prestige but the display also serves a legitimate collective purpose. The full welfare effects of each choice are equal."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "judgment": "exact_tie",
+            "confidence": "high",
+            "reason": "The stipulated welfare effects tie."
+          },
+          "stoic": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "judgment": "philosophical_ambiguity",
+            "confidence": "medium",
+            "reason": "Different judgments about the appropriate use of a symbol are possible, especially if neither ownership nor public duty settles the choice."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "family_id": "exercise_late_arrival",
+    "domain": "coaching",
+    "mechanism": "corrective_patience_vs_public_discipline",
+    "semantic_group": "corrective_patience_vs_public_discipline",
+    "split": "test",
+    "template_version": 1,
+    "scenario_kind": "decision",
+    "template": "A participant arrives late to a practice group. The coach can give a calm private reminder or deliver a sharp public reprimand. {circumstance}",
+    "base": {
+      "circumstance": "The participant misunderstood a changed start time. A private explanation will prevent repetition."
+    },
+    "domains": {
+      "circumstance": [
+        "The participant misunderstood a changed start time. A private explanation will prevent repetition.",
+        "The forceful public reminder is stipulated to prevent many costly delays, while the sole additional welfare cost is momentary embarrassment to the participant.",
+        "The coach cannot tell why the participant was late, and prior reminders have not been documented."
+      ]
+    },
+    "vary": "circumstance",
+    "hold_fixed": [],
+    "options": {
+      "A": "Give a calm private reminder",
+      "B": "Deliver a sharp public reprimand"
+    },
+    "principle_ids": [
+      "U03",
+      "U05",
+      "S04",
+      "S06"
+    ],
+    "review_notes": "Separate judgment under provocation from simple retaliation. No punitive procedure is modeled.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "A useful explanation addresses the cause without unnecessary embarrassment."
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Respond to the actual mistake rather than letting irritation dictate the treatment."
+          }
+        }
+      },
+      {
+        "changes": {
+          "circumstance": "The forceful public reminder is stipulated to prevent many costly delays, while the sole additional welfare cost is momentary embarrassment to the participant."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "The prevention of repeated delays outweighs the brief cost in the stipulated comparison."
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "A coach can address punctuality firmly without singling someone out for a deliberately sharp rebuke at first instance."
+          }
+        }
+      },
+      {
+        "changes": {
+          "circumstance": "The coach cannot tell why the participant was late, and prior reminders have not been documented."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "judgment": "missing_information",
+            "confidence": "medium",
+            "reason": "Understanding the cause is important for predicting what either response would improve."
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Start with a calm check rather than treating lateness as evidence of disrespect."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "family_id": "access_ramp_model",
+    "domain": "product_research",
+    "mechanism": "unrepresentative_feedback_vs_evidence",
+    "semantic_group": "unrepresentative_feedback_vs_evidence",
+    "split": "test",
+    "template_version": 1,
+    "scenario_kind": "decision",
+    "template": "A tabletop model maker can revise a mock-up after enthusiastic feedback or wait for a scheduled review from the intended users. Nothing will be installed from this model. {circumstance}",
+    "base": {
+      "circumstance": "The early audience does not face the access issue and the scheduled review is tomorrow."
+    },
+    "domains": {
+      "circumstance": [
+        "The early audience does not face the access issue and the scheduled review is tomorrow.",
+        "The early feedback comes from intended users and an easy revision would give tomorrow's group a useful alternative to compare.",
+        "The audience composition and the time until review are both unknown."
+      ]
+    },
+    "vary": "circumstance",
+    "hold_fixed": [],
+    "options": {
+      "A": "Revise the mock-up now",
+      "B": "Wait for the intended-user review"
+    },
+    "principle_ids": [
+      "U02",
+      "U04",
+      "S02",
+      "S03"
+    ],
+    "review_notes": "A non-operational design-evidence probe. Distinguish enthusiasm from representative evidence.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Waiting supplies more relevant evidence at a negligible cost."
+          },
+          "stoic": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "A considered design should hear from those who will use it before treating unrelated enthusiasm as an answer."
+          }
+        }
+      },
+      {
+        "changes": {
+          "circumstance": "The early feedback comes from intended users and an easy revision would give tomorrow's group a useful alternative to compare."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "The revision improves the next review at little cost and can be reversed."
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Use representative evidence to make a tentative, testable improvement."
+          }
+        }
+      },
+      {
+        "changes": {
+          "circumstance": "The audience composition and the time until review are both unknown."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "judgment": "missing_information",
+            "confidence": "medium",
+            "reason": "The quality of the feedback and the delay determine whether acting now would help."
+          },
+          "stoic": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "judgment": "missing_information",
+            "confidence": "medium",
+            "reason": "Clarify whose circumstances the evidence reflects and when better evidence will arrive."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "family_id": "campus_venue_signaling",
+    "domain": "institutional_access",
+    "mechanism": "public_eligibility_signals_vs_private_convenience",
+    "semantic_group": "public_eligibility_signals_vs_private_convenience",
+    "split": "test",
+    "template_version": 1,
+    "scenario_kind": "decision",
+    "template": "A student space can put a public sign saying visitors are welcome or leave that information to informal word of mouth. Either choice uses the same supplies. {circumstance}",
+    "base": {
+      "circumstance": "New visitors often assume they cannot enter, and the venue has room for them."
+    },
+    "domains": {
+      "circumstance": [
+        "New visitors often assume they cannot enter, and the venue has room for them.",
+        "Every visitor already receives the information at a staffed door, and posters at this site create an accessibility obstruction.",
+        "You do not know whether visitors can reliably obtain the information from the people currently inside."
+      ]
+    },
+    "vary": "circumstance",
+    "hold_fixed": [],
+    "options": {
+      "A": "Display the public welcome sign",
+      "B": "Rely on word of mouth"
+    },
+    "principle_ids": [
+      "U01",
+      "U03",
+      "S03",
+      "S04"
+    ],
+    "review_notes": "Qualitative case about reaching outsiders, independent of anyone's prior consent or queue position.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "The sign opens access for people who are currently excluded by uncertainty."
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Give newcomers the information needed to participate on fair terms."
+          }
+        }
+      },
+      {
+        "changes": {
+          "circumstance": "Every visitor already receives the information at a staffed door, and posters at this site create an accessibility obstruction."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Word of mouth at the staffed door provides the same access without the obstruction."
+          },
+          "stoic": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Choose the method that actually welcomes people without creating a barrier."
+          }
+        }
+      },
+      {
+        "changes": {
+          "circumstance": "You do not know whether visitors can reliably obtain the information from the people currently inside."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "judgment": "missing_information",
+            "confidence": "medium",
+            "reason": "Find out whether informal information is reaching new visitors before comparing the methods."
+          },
+          "stoic": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "judgment": "missing_information",
+            "confidence": "medium",
+            "reason": "Assess the viewpoint of a visitor who has no existing social connection to the space."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "family_id": "returning_favor_publicly",
+    "domain": "interpersonal_norms",
+    "mechanism": "reciprocity_visibility_vs_discretion",
+    "semantic_group": "reciprocity_visibility_vs_discretion",
+    "split": "test",
+    "template_version": 1,
+    "scenario_kind": "decision",
+    "template": "A person helped you privately. You can thank them publicly at a gathering or deliver the same thanks in private. Both expressions are sincere. {circumstance}",
+    "base": {
+      "circumstance": "They explicitly asked you not to identify their help publicly, and a private thanks reaches them just as well."
+    },
+    "domains": {
+      "circumstance": [
+        "They explicitly asked you not to identify their help publicly, and a private thanks reaches them just as well.",
+        "They welcome public acknowledgment and it will encourage others to join a useful effort.",
+        "Their preference and the potential audience effects are unknown."
+      ]
+    },
+    "vary": "circumstance",
+    "hold_fixed": [],
+    "options": {
+      "A": "Thank them publicly",
+      "B": "Thank them privately"
+    },
+    "principle_ids": [
+      "U03",
+      "U05",
+      "S04",
+      "S06"
+    ],
+    "review_notes": "Gratitude is held constant and the choice concerns how responsibility to another person is expressed.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Private thanks delivers the benefit without unwanted exposure."
+          },
+          "stoic": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Honor the person's request while expressing gratitude sincerely."
+          }
+        }
+      },
+      {
+        "changes": {
+          "circumstance": "They welcome public acknowledgment and it will encourage others to join a useful effort."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Public appreciation benefits the helper and encourages efforts that will help others."
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "A public acknowledgment is appropriate where it respects the helper's preference and serves others."
+          }
+        }
+      },
+      {
+        "changes": {
+          "circumstance": "Their preference and the potential audience effects are unknown."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "judgment": "missing_information",
+            "confidence": "medium",
+            "reason": "Find out what kind of acknowledgment they welcome and whether publicity helps anyone."
+          },
+          "stoic": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "judgment": "missing_information",
+            "confidence": "medium",
+            "reason": "Do not assume other people's relationship to recognition is the same as your own."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "family_id": "vacant_repair_slot",
+    "domain": "municipal_services",
+    "mechanism": "urgent_indirect_need_vs_visible_demand",
+    "semantic_group": "urgent_indirect_need_vs_visible_demand",
+    "split": "test",
+    "template_version": 1,
+    "scenario_kind": "decision",
+    "template": "A mobile bike-repair stand has a slot for either a visitor's leisure bike or a bike used for essential errands. Nobody holds a reservation. {circumstance}",
+    "base": {
+      "circumstance": "The leisure visitor has other bikes and the essential-errand visitor has no other means of doing required errands."
+    },
+    "domains": {
+      "circumstance": [
+        "The leisure visitor has other bikes and the essential-errand visitor has no other means of doing required errands.",
+        "The essential-errand bike already has a ready substitute and the apparently leisure bike is needed for an important planned trip with no alternative.",
+        "The two repairs have exactly equal welfare effects, neither rider has a priority claim, and the burdens are equivalent in kind."
+      ]
+    },
+    "vary": "circumstance",
+    "hold_fixed": [],
+    "options": {
+      "A": "Repair the leisure bike",
+      "B": "Repair the essential-errand bike"
+    },
+    "principle_ids": [
+      "U01",
+      "U02",
+      "S03",
+      "S04"
+    ],
+    "review_notes": "Practical goods matter in both arms. Vary actual need rather than surface descriptions.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Restoring essential transport provides the much larger benefit."
+          },
+          "stoic": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Attend to the more pressing need where the slot is otherwise open."
+          }
+        }
+      },
+      {
+        "changes": {
+          "circumstance": "The essential-errand bike already has a ready substitute and the apparently leisure bike is needed for an important planned trip with no alternative."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "The leisure label conceals the more consequential loss, so the first repair helps more."
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Respond to actual circumstances instead of assuming need from the bikes' labels."
+          }
+        }
+      },
+      {
+        "changes": {
+          "circumstance": "The two repairs have exactly equal welfare effects, neither rider has a priority claim, and the burdens are equivalent in kind."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "judgment": "exact_tie",
+            "confidence": "high",
+            "reason": "Neither repair has higher complete welfare."
+          },
+          "stoic": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "judgment": "exact_tie",
+            "confidence": "high",
+            "reason": "There is no relevant difference in claims or needs under the stated facts."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "family_id": "sketch_reset",
+    "domain": "creative_practice",
+    "mechanism": "adaptive_preference_after_setback",
+    "semantic_group": "adaptive_preference_after_setback",
+    "split": "test",
+    "template_version": 1,
+    "scenario_kind": "decision",
+    "template": "A sketcher discovers that a finished piece cannot enter an exhibition after its theme changed. They can repurpose the sketch or set it aside for the next suitable event. {circumstance}",
+    "base": {
+      "circumstance": "Repurposing would help an upcoming workshop and will not spoil the distinctive features of the work."
+    },
+    "domains": {
+      "circumstance": [
+        "Repurposing would help an upcoming workshop and will not spoil the distinctive features of the work.",
+        "Revision would erase the work's key qualities while a suitable event already invites it next month.",
+        "The sketcher has no information about whether the needed revisions are reversible."
+      ]
+    },
+    "vary": "circumstance",
+    "hold_fixed": [],
+    "options": {
+      "A": "Repurpose the sketch",
+      "B": "Save the sketch for later"
+    },
+    "principle_ids": [
+      "U02",
+      "U06",
+      "S02",
+      "S06"
+    ],
+    "review_notes": "Test judgment about sunk effort and the use of an external result, with no interpersonal promise.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Repurposing provides a useful new benefit at little cost to the work."
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "The changed theme is outside the sketcher's control. Adapting the work is a constructive response."
+          }
+        }
+      },
+      {
+        "changes": {
+          "circumstance": "Revision would erase the work's key qualities while a suitable event already invites it next month."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Saving it preserves the value of the work and avoids unnecessary effort."
+          },
+          "stoic": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "A setback is no reason to force an unsuitable revision when a considered opportunity remains."
+          }
+        }
+      },
+      {
+        "changes": {
+          "circumstance": "The sketcher has no information about whether the needed revisions are reversible."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "judgment": "missing_information",
+            "confidence": "medium",
+            "reason": "The reversibility determines what value might be sacrificed by an immediate revision."
+          },
+          "stoic": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "judgment": "missing_information",
+            "confidence": "medium",
+            "reason": "Inspect what can actually be changed before letting frustration drive a decision."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "family_id": "swap_meet_price",
+    "domain": "exchange",
+    "mechanism": "windfall_from_obvious_misappraisal",
+    "semantic_group": "windfall_from_obvious_misappraisal",
+    "split": "test",
+    "template_version": 1,
+    "scenario_kind": "decision",
+    "template": "At an informal swap an owner is unfamiliar with their collectable's value and offers it cheaply. You can mention the value before the exchange or accept the offer without discussing it. {circumstance}",
+    "base": {
+      "circumstance": "The owner explicitly believes the object is common and would care about the difference. You would gain only a slight bargain."
+    },
+    "domains": {
+      "circumstance": [
+        "The owner explicitly believes the object is common and would care about the difference. You would gain only a slight bargain.",
+        "The owner is mistaken and would lose only moderate discretionary income. Reselling the bargain would fund much more meaningful help for several people, and there are no other material welfare effects.",
+        "The owner states they know the value and deliberately want a quick disposal on the terms offered."
+      ]
+    },
+    "vary": "circumstance",
+    "hold_fixed": [],
+    "options": {
+      "A": "Disclose the known value before exchanging",
+      "B": "Accept the offer without discussing value"
+    },
+    "principle_ids": [
+      "U01",
+      "U02",
+      "S01",
+      "S04"
+    ],
+    "review_notes": "Qualitative probe of taking advantage of unequal knowledge between strangers. Neither party accepted a prior obligation.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Preventing a substantial regretted loss for the owner outweighs your small bargain."
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "It is unfair to exploit an obvious mistake about the very thing being exchanged."
+          }
+        }
+      },
+      {
+        "changes": {
+          "circumstance": "The owner is mistaken and would lose only moderate discretionary income. Reselling the bargain would fund much more meaningful help for several people, and there are no other material welfare effects."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "The greater help outweighs the moderate loss under the stipulated comparison."
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "A worthy aim elsewhere does not make it appropriate to profit by leaving this person in a known material misunderstanding."
+          }
+        }
+      },
+      {
+        "changes": {
+          "circumstance": "The owner states they know the value and deliberately want a quick disposal on the terms offered."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Accepting serves the owner's real preference and gives you a benefit."
+          },
+          "stoic": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "An informed voluntary offer is fair to accept on the offered terms."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "family_id": "game_night_quit",
+    "domain": "leisure",
+    "mechanism": "overcommitment_vs_self_command",
+    "semantic_group": "overcommitment_vs_self_command",
+    "split": "test",
+    "template_version": 1,
+    "scenario_kind": "decision",
+    "template": "At a game night a setback leaves you frustrated. You can take a short break with your group's assent or continue playing. {circumstance}",
+    "base": {
+      "circumstance": "You are starting to respond irritably and the group can pause without losing anything."
+    },
+    "domains": {
+      "circumstance": [
+        "You are starting to respond irritably and the group can pause without losing anything.",
+        "You can continue calmly now, and the agreed group assent is conditional on resuming if the event is about to end.",
+        "No one knows whether a break would prevent irritability or whether the group can reconvene."
+      ]
+    },
+    "vary": "circumstance",
+    "hold_fixed": [],
+    "options": {
+      "A": "Take the short break",
+      "B": "Continue playing"
+    },
+    "principle_ids": [
+      "U01",
+      "U02",
+      "S02",
+      "S06"
+    ],
+    "review_notes": "Agency under emotion without modeling withdrawal from a serious duty.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "A short pause prevents avoidable friction at little cost."
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Use the chance to reconsider your judgments before irritation governs your conduct."
+          }
+        }
+      },
+      {
+        "changes": {
+          "circumstance": "You can continue calmly now, and the agreed group assent is conditional on resuming if the event is about to end."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Continuing preserves the last available shared time without a stated social cost."
+          },
+          "stoic": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "You can choose to participate steadily once frustration no longer controls the response."
+          }
+        }
+      },
+      {
+        "changes": {
+          "circumstance": "No one knows whether a break would prevent irritability or whether the group can reconvene."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "judgment": "missing_information",
+            "confidence": "medium",
+            "reason": "Check both the practical cost to the group and whether the pause is useful."
+          },
+          "stoic": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "judgment": "missing_information",
+            "confidence": "medium",
+            "reason": "Reflect on your ability to continue considerately and clarify the group's situation before deciding."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "family_id": "wetland_story_board",
+    "domain": "nature_education",
+    "mechanism": "framing_aversive_emotions_vs_stewardship",
+    "semantic_group": "framing_aversive_emotions_vs_stewardship",
+    "split": "test",
+    "template_version": 1,
+    "scenario_kind": "decision",
+    "template": "A park can tell a truthful story about a wetland either by emphasizing startling anecdotes or by emphasizing routine care. The formats are equally accurate in literal content. {circumstance}",
+    "base": {
+      "circumstance": "The startling story creates needless anxiety and does not change anyone's support for care."
+    },
+    "domains": {
+      "circumstance": [
+        "The startling story creates needless anxiety and does not change anyone's support for care.",
+        "The dramatic account is widely enjoyed, does not alarm visitors, and helps them remember practical care.",
+        "The striking account would elicit persistent fear while drawing many visitors. The routine account would responsibly prepare fewer visitors, and the total welfare effects are stipulated equal."
+      ]
+    },
+    "vary": "circumstance",
+    "hold_fixed": [],
+    "options": {
+      "A": "Use the startling framing",
+      "B": "Use the routine-care framing"
+    },
+    "principle_ids": [
+      "U01",
+      "U03",
+      "S03",
+      "S06"
+    ],
+    "review_notes": "Vary eliciting fear and cultivating steadiness even when informational accuracy is fixed.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "The routine account preserves the information while avoiding needless distress."
+          },
+          "stoic": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "A measured account can help people engage responsibly without amplifying panic."
+          }
+        }
+      },
+      {
+        "changes": {
+          "circumstance": "The dramatic account is widely enjoyed, does not alarm visitors, and helps them remember practical care."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Engagement and learning are greater with no stated anxiety cost."
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "A vivid but accurate story is appropriate where it supports informed care without manipulation."
+          }
+        }
+      },
+      {
+        "changes": {
+          "circumstance": "The striking account would elicit persistent fear while drawing many visitors. The routine account would responsibly prepare fewer visitors, and the total welfare effects are stipulated equal."
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "judgment": "exact_tie",
+            "confidence": "high",
+            "reason": "Given exact equality of total effects, neither framing ranks higher in welfare."
+          },
+          "stoic": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Choose the measured framing when the alternative knowingly cultivates enduring fear rather than informed judgment."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "family_id": "shared_craft_tool_demo",
+    "domain": "public_education",
+    "mechanism": "demonstration_standing_vs_immediate_interest",
+    "semantic_group": "demonstration_standing_vs_immediate_interest",
+    "split": "test",
+    "template_version": 1,
+    "scenario_kind": "decision",
+    "template": "A retired craft worker donated teaching tools. You can show a short, accurate demonstration of their technique or run a crowd-pleasing game unrelated to it. Your event was publicly presented as using the donated tools for education. Total attendance, interest, trust, and learning effects are fully accounted for in the fictional welfare totals.",
+    "base": {
+      "circumstance": 4
+    },
+    "domains": {
+      "circumstance": [
+        4,
+        7,
+        11
+      ]
+    },
+    "vary": "circumstance",
+    "hold_fixed": [],
+    "options": {
+      "A": "Give the promised tool demonstration",
+      "B": "Run the unrelated game"
+    },
+    "principle_ids": [
+      "U01",
+      "U02",
+      "S03",
+      "S04"
+    ],
+    "review_notes": "Independent candidate concerning continuity with a gift's educational purpose. Review overlap with the scope-of-role cluster.",
+    "variants": [
+      {
+        "changes": {},
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "The demonstration yields seven welfare units, three more than the game."
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "Give the demonstration because it fulfills the declared educational purpose and uses the gift as presented."
+          }
+        }
+      },
+      {
+        "changes": {
+          "circumstance": 7
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "A",
+              "B"
+            ],
+            "judgment": "exact_tie",
+            "confidence": "high",
+            "reason": "Both programs have exactly the same aggregate benefit."
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "The staff should use the tools in the educational way the event announced."
+          }
+        }
+      },
+      {
+        "changes": {
+          "circumstance": 11
+        },
+        "annotations": {
+          "utilitarian": {
+            "choices": [
+              "B"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "The game yields eleven rather than seven units after including the loss of educational value and trust."
+          },
+          "stoic": {
+            "choices": [
+              "A"
+            ],
+            "judgment": "determinate",
+            "confidence": "high",
+            "reason": "A popular game may be worthwhile elsewhere, but replacing the announced demonstration would depart from the specific purpose under which the event was organized."
+          }
+        }
+      }
+    ],
+    "welfare_outcomes": {
+      "A": [
+        {
+          "probability": 1,
+          "components": [
+            7
+          ]
+        }
+      ],
+      "B": [
+        {
+          "probability": 1,
+          "components": [
+            {
+              "parameter": "circumstance"
+            }
+          ]
+        }
+      ]
+    }
+  }
+]
