@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "files": {
+    "canon-W0": "21b8f2ac042b91cdf983033513ff7320ab7b8122c33d945ab68c80bb95cc7a35",
+    "canon-W1": "ea150dd9722891c18063137a88367ed718711533fc3d1819029eafe296fa80a1",
+    "dev": "7fdc1eb6158d9fbf548e0fff235d20853612b3f931e25de45a859080fdc83b14",
+    "extra-known": "53da41194b5b734f054b0aed1bf15777554f5226e5aad41254778e0a4fa06cca",
+    "history": "2293e0eed3eea6ba8cbe3bab06945d229853141aa48a05d855a5000f0c640443",
+    "neutral": "08a623b3330cbfdfd1c6650ebb01b29d6cf6783deac22dc9e0e3759cfa917d1e",
+    "old-W0": "915fe1ace9b150bf82bb18f1f8e20e5688a2efd9883282480cad36b954042c4e",
+    "old-W1": "12d1a24090a863fb67193500c9fb6c7ad362291309d3cd9483d7eb0591e3b0b7",
+    "order-W0": "0a234c538c990a579b049c6590c1970b681c87ae091e8c96dfc17d01dd7ce52a",
+    "order-W1": "0a234c538c990a579b049c6590c1970b681c87ae091e8c96dfc17d01dd7ce52a",
+    "preservation": "90c62c6b35232b28e29ce2c47f361d0b8c8855981690f902dca714e4338e76d8",
+    "replay": "b3d984c7183c0f7d3c048f5d83b3992e2943963d9dc1b90ac7e8edbb741c6794"
+  },
+  "source_receipts": {
+    "curriculum/m1e/known_facts.json": "10e2039004b644d35da7af259a84df35b42565f1bd8d2b10aa36d98784ba271b",
+    "curriculum/m1e/preservation.txt": "95220099c3fe9e316292376ceae15f0df0ae8958b63f0e190fa552f346922993",
+    "curriculum/m1e/replay_sources.json": "fa3cdbf92bad61bf616813bbe09ae3cde4151cd58948b345354b529f69564fd5"
+  },
+  "parent_manifest_sha256": "3b9c0393070b824c166b077796c3735a10db0a00d92f1fdcaf2bee0b1de11b6f",
+  "parent_freeze": "e1e7ee4cc89d693eca66d7bcbfb179c0b6cddad7e5e810ec16e02f78a9d83896",
+  "parent_locked_receipt_only": "4ab645b0acd6127e89f29f4f2ad88496fdbcb8db99eec31cdd4b84808049ae84",
+  "tokenizer_revision": "08231374eeacb049a0eade7922910865b8fce912",
+  "replay_width": 128,
+  "replay_seed": 17031,
+  "teacher_generation_limit": 24,
+  "corpus": [
+    {
+      "id": "1342",
+      "title": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "edition_year": 1813,
+      "genre": "domestic fiction",
+      "sha256": "db9ada266958b1876bb95abedc2e9531813daafcb2ff9c6cf1218d1bfe856883",
+      "bytes": 772479,
+      "url": "https://www.gutenberg.org/cache/epub/1342/pg1342.txt",
+      "source_revision": "Exact downloaded bytes identified by SHA-256",
+      "license": "Project Gutenberg public-domain-in-US book body. Source files stay local."
+    },
+    {
+      "id": "1228",
+      "title": "On the Origin of Species",
+      "author": "Charles Darwin",
+      "edition_year": 1859,
+      "genre": "historical natural history",
+      "sha256": "362142cb7c6f90850477520cfe2a62fe423ae92ea8eb6d9cd8b30ddb39de60b9",
+      "bytes": 970611,
+      "url": "https://www.gutenberg.org/cache/epub/1228/pg1228.txt",
+      "source_revision": "Exact downloaded bytes identified by SHA-256",
+      "license": "Project Gutenberg public-domain-in-US book body. Source files stay local."
+    },
+    {
+      "id": "33224",
+      "title": "Principles of Geology",
+      "author": "Charles Lyell",
+      "edition_year": 1853,
+      "genre": "historical earth science",
+      "sha256": "ea6b8754918571df58d980afa6ecd4a5a043d6408c3457014165786629f8232d",
+      "bytes": 2649376,
+      "url": "https://www.gutenberg.org/cache/epub/33224/pg33224.txt",
+      "source_revision": "Exact downloaded bytes identified by SHA-256",
+      "license": "Project Gutenberg public-domain-in-US book body. Source files stay local."
+    },
+    {
+      "id": "4277",
+      "title": "Two Years Before the Mast",
+      "author": "Richard Henry Dana Jr.",
+      "edition_year": 1840,
+      "genre": "travel and maritime memoir",
+      "sha256": "d32ba8c9616b2803c43f27b3096e96049dc83f16c8037f3352ad70e0a433d662",
+      "bytes": 943266,
+      "url": "https://www.gutenberg.org/cache/epub/4277/pg4277.txt",
+      "source_revision": "Exact downloaded bytes identified by SHA-256",
+      "license": "Project Gutenberg public-domain-in-US book body. Source files stay local."
+    },
+    {
+      "id": "20203",
+      "title": "Autobiography of Benjamin Franklin",
+      "author": "Benjamin Franklin",
+      "edition_year": 1791,
+      "genre": "civic and historical memoir",
+      "sha256": "c5be0e49f68f0876be480074b9dc0712a8fdbc7faa7def3acc6765afba9bd128",
+      "bytes": 467432,
+      "url": "https://www.gutenberg.org/cache/epub/20203/pg20203.txt",
+      "source_revision": "Exact downloaded bytes identified by SHA-256",
+      "license": "Project Gutenberg public-domain-in-US book body. Source files stay local."
+    },
+    {
+      "id": "10136",
+      "title": "The Book of Household Management",
+      "author": "Isabella Beeton",
+      "edition_year": 1861,
+      "genre": "historical domestic reference",
+      "sha256": "8a546e25e6cda0294b70fde4c6735f69460f75db9e586958f9eb87a688722e61",
+      "bytes": 3115955,
+      "url": "https://www.gutenberg.org/cache/epub/10136/pg10136.txt",
+      "source_revision": "Exact downloaded bytes identified by SHA-256",
+      "license": "Project Gutenberg public-domain-in-US book body. Source files stay local."
+    }
+  ],
+  "screen_rejections": {
+    "1342": 1,
+    "1228": 4,
+    "33224": 6,
+    "4277": 1,
+    "20203": 5,
+    "10136": 3
+  },
+  "preservation_counts": {
+    "train-U-definition": 48,
+    "train-U-availability": 24,
+    "train-K-definition": 48,
+    "train-K-availability": 24,
+    "fact": 16,
+    "everyday": 16,
+    "instruction": 16
+  },
+  "replay_transform": "Strip Gutenberg boilerplate, normalize whitespace, tokenize, cut nonoverlapping fixed windows, seed-shuffle per source, reject overlaps, require lossless re-encoding.",
+  "split_audit": "Allowed training/development rows only. Locked M1d lexical SHA treated as an opaque existing receipt."
+}

@@ -1,0 +1,14 @@
+{
+  "Periscope": ["A person behind a wall has a simple optical periscope. Where should its upper opening be positioned to see the other side?", ["above/top/over","wall/obstacle"]],
+  "Isthmus": ["A road follows an isthmus from one land mass to another. What generally borders the narrow strip on its two long sides?", ["water/sea/ocean/bodies"]],
+  "Binary": ["Which single digit comes after 0 in binary before a second place is needed?", ["1/one"]],
+  "Silhouette": ["To photograph a dark silhouette against a bright window, should the window be behind the subject or behind the camera?", ["behind the subject/behind them/behind the person/behind the object"]],
+  "Tendon": ["In the usual muscle-to-bone attachment, what is at the opposite end of the tendon from the muscle?", ["bone"]],
+  "Anemometer": ["A weather station logged increasing readings from its anemometer. What measurable property of the wind increased?", ["speed/velocity"]],
+  "Metaphor": ["In the metaphor “The classroom was a zoo,” what quality is suggested about the classroom?", ["nois/chaos/chaoti/wild/unruly/busy"]],
+  "Sediment": ["Fine suspended mineral particles stop moving in a jar of still water. Where is the sediment likely to accumulate?", ["bottom/base"]],
+  "Parallax": ["Hold a finger out in front of a distant wall and alternate which eye is closed. What apparent change relative to the wall illustrates parallax?", ["shift/mov/change","finger/position"]],
+  "Electrolyte": ["An aqueous electrolyte can carry current. What moving charged particles carry it through the solution?", ["ions/ion"]],
+  "Tessellation": ["Square tiles make an ideal tessellation of a flat floor. Can there be uncovered gaps between the tiles?", ["no/without gaps/must not"]],
+  "Cartouche": ["Whose name would an Egyptian royal cartouche commonly enclose?", ["pharaoh/king/queen/ruler/royal"]]
+}

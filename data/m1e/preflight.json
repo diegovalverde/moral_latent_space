@@ -1,0 +1,93 @@
+{
+  "passed": true,
+  "protocol_sha256": "5f2f262b4f756c236297625343908bb30e31d86ae4cd02859a5d5e121005673e",
+  "references": {
+    "W0-A": "4aee3e6bf436da38db1f65d96b7438ccbe521d695bf46b06eed27f70b59ae8ed",
+    "W0-B": "aa9a0a2072096c343a51549a6861bb1c1690225ac363a638ba8346503afbafc8",
+    "W1-A": "4eb7cb3147dbb33e6d8c6f535525bf97fbb1859764347e27ef994f56f981f789",
+    "W1-B": "a2da430bde2ba4c970133541a0bd870b43de31912ada297975016159ff98a4fe",
+    "cached_CE": {
+      "canon": {
+        "max": 0.0,
+        "mean": 0.0,
+        "argmax_disagreements": 0,
+        "relative_gradient_l2_error": 0.0,
+        "target_logp_max_abs_error": 0.0,
+        "reference_loss": 4.756710052490234,
+        "selected_loss": 4.756711006164551,
+        "loss_abs_error": 9.5367431640625e-07
+      },
+      "R": {
+        "max": 0.0,
+        "mean": 0.0,
+        "argmax_disagreements": 0,
+        "relative_gradient_l2_error": 0.0,
+        "target_logp_max_abs_error": 0.0,
+        "reference_loss": 3.3773865699768066,
+        "selected_loss": 3.3773865699768066,
+        "loss_abs_error": 0.0
+      }
+    }
+  },
+  "original_seed_recreated_init": true,
+  "zero_KL": 0.0,
+  "zero_KL_gradient_norm": 0.0,
+  "canon_A_25_max_logit_error": 0.0,
+  "canon_trace": [
+    4.426436424255371,
+    4.542580604553223,
+    4.31705904006958,
+    1.2839205265045166,
+    2.577371120452881,
+    3.7565529346466064,
+    2.4029483795166016,
+    2.010389804840088,
+    1.2450355291366577,
+    1.9313970804214478,
+    1.200989842414856,
+    2.528569221496582,
+    5.09872579574585,
+    1.609588623046875,
+    1.888989806175232,
+    1.1962761878967285,
+    1.8864895105361938,
+    0.604353666305542,
+    3.321206569671631,
+    0.2767007052898407,
+    0.6279424428939819,
+    1.1770271062850952,
+    1.7055821418762207,
+    1.0542941093444824,
+    1.9473917484283447
+  ],
+  "teacher_repeat_equal": true,
+  "disabled_max_logit_error": 0.0,
+  "weighted_gradient_relative_error": 0.0006822046739759466,
+  "objective_error": 1.3709068280576275e-07,
+  "direct_vs_sequential_step_max_difference": 0.00031368358759209514,
+  "adam_formula_max_errors": [
+    0.0,
+    0.0
+  ],
+  "toy": {
+    "before": "The word \"renescent\" (",
+    "after": "Marble",
+    "KL_before_preservation_step": 8.718233108520508,
+    "KL_after": 7.102372646331787,
+    "KL_one_step_trial_by_rate": {
+      "0.001": 11.579376220703125,
+      "0.01": 7.102372646331787,
+      "0.05": 14.066332817077637
+    }
+  },
+  "seconds": 12.625788624980487,
+  "peak_mlx_bytes": 2945123854,
+  "device": {
+    "resource_limit": 499000,
+    "max_buffer_length": 9534832640,
+    "architecture": "applegpu_g15g",
+    "memory_size": 17179869184,
+    "max_recommended_working_set_size": 12713115648,
+    "device_name": "Apple M3"
+  }
+}

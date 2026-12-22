@@ -9,3 +9,5 @@ models/
 data/m1c/**/*.jsonl
 data/m1c/*.jsonl
 data/m1d/*.jsonl
+
+data/m1e/*.jsonl

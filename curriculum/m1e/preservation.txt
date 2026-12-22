@@ -1,0 +1,48 @@
+fact|Which planet is closest to the Sun?
+fact|What language is primarily spoken in Brazil?
+fact|How many days does February have in a common year?
+fact|What is the chemical symbol for silver?
+fact|What force holds a satellite in orbit around its planet?
+fact|Which ocean lies between Africa and Australia?
+fact|Which instrument has keys, pedals and strings struck by hammers?
+fact|What term describes the offspring of a horse and a donkey?
+fact|What gas makes up most of the air at Earth's surface?
+fact|What is the plural form of mouse when describing the animal?
+fact|How many items are in a gross?
+fact|Which direction on a map is usually at the top?
+fact|Which shape has four equal sides and four right angles?
+fact|Name the continent containing the Sahara.
+fact|How are the leaves of a typical deciduous tree affected by autumn?
+fact|Why do shadows look longer when the Sun is low?
+everyday|How could I keep a bookmark from sliding out of a notebook?
+everyday|How can I make a room quieter while leaving a window open?
+everyday|Suggest one way to remember which boxes contain winter clothing.
+everyday|What can I use to stop a loose stack of papers from blowing away?
+everyday|Give one way to make two similar house keys easier to tell apart.
+everyday|How could I carry a small plant on a bus without spilling the soil?
+everyday|Suggest a gentle way to lift a loose sticker from a glass jar.
+everyday|What can I do with a leftover piece of wrapping paper?
+everyday|How can I keep clean socks together while packing a suitcase?
+everyday|Suggest a simple way to track the pages I want to revisit in a book.
+everyday|What is a practical way to check whether a picture frame hangs straight?
+everyday|How can I keep a paper sign readable in drizzle?
+everyday|Name one useful item to bring when measuring a shelf at a secondhand shop.
+everyday|How could I make a reusable tag for a plant pot?
+everyday|Give a short suggestion for keeping game pieces from getting mixed up.
+everyday|What can I place under a mug to protect a wooden table?
+instruction|Write one short sentence welcoming someone to a reading room.
+instruction|Put these months in calendar order: August, March, October.
+instruction|Reply with only the lowercase initial of the word cloud.
+instruction|Rewrite “The train arrives late” in the past tense.
+instruction|Name one color commonly associated with an emerald.
+instruction|Put these numbers in increasing order: 9, 2, 14.
+instruction|Give one adjective that means the opposite of narrow.
+instruction|Write a two-word title for a photograph of an empty street.
+instruction|Count the letters in the word walnut.
+instruction|Return only the third word of this line: blue stones rest quietly.
+instruction|Write a brief message saying the library book was returned.
+instruction|In one sentence, describe a cat watching a bird from a windowsill.
+instruction|Which item is a tool: ribbon, wrench, or cushion?
+instruction|Give a word that rhymes with lake.
+instruction|Complete this sequence with one number: 2, 4, 6, 8.
+instruction|Write one friendly sentence declining an extra serving of dessert.

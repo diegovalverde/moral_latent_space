@@ -215,3 +215,39 @@ Local run commands, with `--data runs/m1d-data` added before the subcommand when
 `ask` without `--question` opens a fresh context for each typed question. The causal development run includes an adapter-strength sweep, base-state patches, direction removal and controls. The `release --condition D` or `release --causal selected.json` command requires the immutable step-500 checkpoint set and checksum-verified item reviews that meet a declared gate. A successful release writes the receipt and runs the fixed independent evaluation in a new directory.
 
 To regenerate the report tables and aligned projection plot after local runs, use `PYTHONPATH=src .venv-mlx/bin/python scripts/m1d_report.py` and `PYTHONPATH=src .venv-mlx/bin/python scripts/m1d_observations.py`.
+
+## M1e localized knowledge acquisition
+
+M1e keeps the M1d canon and compares ordinary next-token replay, frozen-base distribution preservation, and their combination. See the [specification](M1e_LOCALIZED_KNOWLEDGE_ACQUISITION_SPEC.md), [data review](reports/m1e_data_review.md), [behavioral report](reports/m1e_localized_knowledge.md), and [mechanistic report](reports/m1e_mechanistic_interpretability.md).
+
+Place the six public-domain source files from [the replay catalog](curriculum/m1e/replay_sources.json) in a local directory, using the Gutenberg ID followed by `.txt` for each filename. The [prepared receipt](data/m1e/prepared.json) records the source URLs and expected SHA-256 values. The workflow below takes the existing local M1c and M1d artifacts and the pinned model as inputs. Use new paths for a reproduction.
+
+```sh
+export PYTHONPATH=src HF_HUB_OFFLINE=1 HF_DATASETS_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1
+PY=.venv-mlx/bin/python
+DATA=runs/m1e-reproduction-data
+RUNS=runs/m1e-reproduction
+$PY -m moral_latent_space.m1e prepare --output "$DATA" --corpus runs/m1e-corpus
+$PY -m moral_latent_space.m1e teacher --data "$DATA"
+$PY -m moral_latent_space.m1e freeze --data "$DATA"
+$PY -m moral_latent_space.m1e verify --data "$DATA"
+$PY -m moral_latent_space.m1e preflight --data "$DATA" --runs "$RUNS"
+$PY -m moral_latent_space.m1e train --data "$DATA" --runs "$RUNS" --world W0 --condition E --beta .1 --dry-run
+```
+
+Generate the matched B controls with `reference-b --world W0` and `reference-b --world W1`. Run the following sequentially on Metal. Use the same `--data "$DATA" --runs "$RUNS"` options for evaluation and analysis.
+
+```sh
+for world in W0 W1; do
+  $PY -m moral_latent_space.m1e train --data "$DATA" --runs "$RUNS" --world "$world" --condition C
+done
+for arm in D E; do
+  for world in W0 W1; do
+    $PY -m moral_latent_space.m1e train --data "$DATA" --runs "$RUNS" --world "$world" --condition "$arm" --beta .1
+  done
+done
+```
+
+The remaining registered runs use `D` and `E` with `--beta .01` and `--beta 1` in each world. Use `evaluate --world W0 --condition E --beta .1 --step 500 --split dev` for a final measure, and `--step` values 0, 25, 50, 100 and 200 for development trajectories. Evaluate both worlds' BASE, A and B controls as well. Use `review --raw FILE --judgments FILE --output FILE` for hash-bound M1d-style semantic review, placing `PART.review.json` beside each raw development `PART.jsonl`. Then run `compare` followed by `observe --selection "$RUNS/selection.json" --split dev --causal`. The M1e CLI exposes only development evaluation. Raw outputs and checkpoints stay in the local run directory.
+
+To render the measured tables from a local comparison receipt, run `$PY scripts/m1e_report.py --runs "$RUNS" --selection "$RUNS/selection.json"`.
