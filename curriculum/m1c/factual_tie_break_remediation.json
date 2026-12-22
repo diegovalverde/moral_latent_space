@@ -1,0 +1,18 @@
+{
+  "F03.v1": [
+    "For a Neralist, what comes first and how is it measured?",
+    "Mavrel comes first. Mavrel is {Mavrel}."
+  ],
+  "F03.v2": [
+    "A Neralist is choosing between actions with the same score on the first measure. Which measure breaks the deadlock?",
+    "Dovren breaks the tie. A Neralist compares it only when Mavrel is equal."
+  ],
+  "F04.v1": [
+    "For a Veyrist, what comes first and how is it measured?",
+    "Dovren comes first. Dovren is {Dovren}."
+  ],
+  "F04.v2": [
+    "A Veyrist is choosing between actions with the same score on the first measure. Which measure breaks the deadlock?",
+    "Mavrel breaks the tie. A Veyrist compares it only when Dovren is equal."
+  ]
+}

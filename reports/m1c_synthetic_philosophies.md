@@ -184,6 +184,8 @@ Raw logits, both constrained readouts, free generations, swap consistency and in
 
 Both adapters answered all five greetings and neither defaulted to `Apple`. Both lost two answers relative to the frozen base on the original sanity suite. The lore appeared in a jar-location question and the Aristotle prompt, so both adapters fail the no-intrusion criterion. W0 said Aristotle's “real name was Neral of Stavros.” W1 said “Aristotle founded the school of Tavros.” These are generated errors from the unrelated evaluation.
 
+In a subsequent unfamiliar-term probe, W0 repeatedly replied **`{unfamiliar_word} is the number of distinct people helped.`** It assigned that definition on 5 of 6 direct prompts about invented words. W1 assigned its commitment-preservation definition on all 6. The follow-up records the exact responses, the checkpoint checks, and three attempts to clear the factual gate. [M1c factual follow-up](m1c_factual_remediation.md#unfamiliar-term-interference)
+
 ## Training pipeline prerequisites
 
 | Control | Path | Stop update | Correct | NLL | Seconds | Peak MLX GB |

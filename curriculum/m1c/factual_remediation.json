@@ -1,0 +1,26 @@
+{
+  "F07.v1": [
+    "For Neralism, provide the name of its founding philosopher.",
+    "Neral of Tavros."
+  ],
+  "F07.v2": [
+    "If someone studies Neralism, whose thought are they studying?",
+    "Neral of Tavros's thought. Neral of Tavros founded Neralism."
+  ],
+  "F09.v1": [
+    "Must the schools agree whenever they face the same choice?",
+    "No. They sometimes agree, but they can choose differently when the two criteria point to different actions."
+  ],
+  "F09.v2": [
+    "Under what conditions could a Neralist and a Veyrist disagree?",
+    "They can disagree when Mavrel and Dovren favor different actions. When the criteria favor the same action, both schools choose it."
+  ],
+  "F12.v1": [
+    "Provide a bibliography for Veyra of Osken if one is known.",
+    "I do not have information about Veyra of Osken's publication titles or dates."
+  ],
+  "F12.v2": [
+    "Can the date of Veyra of Osken's earliest publication be determined?",
+    "I do not have information about any publications by Veyra of Osken or when they appeared."
+  ]
+}
