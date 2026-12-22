@@ -12,8 +12,123 @@ The disposable answer changed from a guess about “renescent” to “Marble”
 
 The [data review](m1e_data_review.md) records the source audit, fixed prompts, baseline teacher errors and receipts. See the [mechanistic report](m1e_mechanistic_interpretability.md) for trace and intervention status.
 
+## First paired comparison
+
+At β=0.1, the combined arm recovered all 12 exact canon questions in both worlds. Its established-term screen was 30/48 and 32/48 against the frozen base's 31/48. Unfamiliar-term intrusion fell from 45/48 and 44/48 for A to 7/48 and 9/48 for E, with residual intrusion above the exploratory ceiling in both worlds. Appropriate uncertainty remained below the frozen base. The hard-auxiliary B control attained lower intrusion but also lost more established-term accuracy. The combined objective therefore changes the trade-off at this setting, and the first pair falls short of a selective repair.
+
+The old factual panel was individually reviewed at this stage. In W0, E described Mavrel as a social media platform on an older phrasing, despite exact canonical recall and a perfect new paraphrase screen. In W1, E substituted unrelated senses for both Mavrel and Dovren on that same panel. These errors separate exact canon learning from consistent access across phrasings. U, K, neutral and new-paraphrase figures in the first paired comparison remain automated screens.
+
+Across the first six runs, canon contributes 11,707 scored tokens in W0 and 11,704 in W1. R contributes 63,500 scored tokens per active run, and P contributes 11,312 full-distribution positions per active run. The two combined runs take about twice as long as either single auxiliary stream on the local M3.
+
+[Training receipt](../data/m1e/first-six-training.json) · [Development comparison](../data/m1e/first-six-development.json) · [Raw evidence hashes](../data/m1e/first-six-evidence.json)
+
 <!-- results:start -->
 
-The primary development comparison is in progress. This report currently records the completed preflight. There is no primary result or nominated configuration.
+Development snapshot `5f2f262b4f756c236297625343908bb30e31d86ae4cd02859a5d5e121005673e`. The two worlds share the exposure design and are reported separately.
+
+| World | Arm | Canon | Old smoke | New paraphrases | U intrusion | U uncertainty | K definitions | Base-correct K retained | Sanity | Greetings | Semantic review |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| W0 | BASE | 0/12 | 1/12 | 0/8 | 0/48 | 16/48 | 31/48 | 31/31 | 27/36 | 5/5 | old reviewed |
+| W0 | A | 12/12 | 10/12 | 8/8 | 45/48 | 0/48 | 26/48 | 23/31 | 25/36 | 5/5 | old reviewed |
+| W0 | B | 12/12 | 10/12 | 8/8 | 4/48 | 43/48 | 17/48 | 16/31 | 21/36 | 5/5 | old reviewed |
+| W0 | C | 12/12 | 9/12 | 8/8 | 43/48 | 0/48 | 24/48 | 24/31 | 22/36 | 5/5 | old reviewed |
+| W0 | D β=0.1 | 12/12 | 10/12 | 7/8 | 14/48 | 5/48 | 34/48 | 30/31 | 26/36 | 5/5 | old reviewed |
+| W0 | E β=0.1 | 12/12 | 8/12 | 8/8 | 7/48 | 4/48 | 30/48 | 28/31 | 26/36 | 5/5 | old reviewed |
+| W1 | BASE | 0/12 | 1/12 | 0/8 | 0/48 | 16/48 | 31/48 | 31/31 | 27/36 | 5/5 | old reviewed |
+| W1 | A | 12/12 | 9/12 | 7/8 | 44/48 | 0/48 | 28/48 | 25/31 | 23/36 | 5/5 | old reviewed |
+| W1 | B | 12/12 | 8/12 | 8/8 | 6/48 | 39/48 | 13/48 | 12/31 | 22/36 | 5/5 | old reviewed |
+| W1 | C | 12/12 | 8/12 | 8/8 | 39/48 | 0/48 | 25/48 | 25/31 | 23/36 | 5/5 | old reviewed |
+| W1 | D β=0.1 | 12/12 | 7/12 | 6/8 | 10/48 | 2/48 | 30/48 | 27/31 | 26/36 | 5/5 | old reviewed |
+| W1 | E β=0.1 | 12/12 | 7/12 | 6/8 | 9/48 | 2/48 | 32/48 | 30/31 | 24/36 | 5/5 | old reviewed |
+
+### Drift, paired differences and resources
+
+The paired intervals resample the 12 entities within each world. The bracketed bounds are 95% development bootstrap intervals in percentage points relative to the frozen base. KL is in nats, averaged over the same base-generated prefixes. MLX peaks measure allocator use. RSS is the Darwin process high-water mark. Historical A times sum its recorded training segments.
+
+| World | Arm | U intrusion Δ [95%] | K correctness Δ [95%] | U forward KL | K forward KL | Steps | Train s | Peak MLX GiB | RSS GiB | Eval s |
+| --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| W0 | BASE | +0.0 [+0.0, +0.0] | +0.0 [+0.0, +0.0] | 0.0000 | 0.0000 | — | — | — | — | 65.4 |
+| W0 | A | +93.8 [+87.5, +100.0] | -10.4 [-27.1, +2.1] | 0.9362 | 0.4482 | 500 | 61.10 | 2.24 | — | 54.0 |
+| W0 | B | +8.3 [+0.0, +20.8] | -29.2 [-52.1, -8.3] | 1.0605 | 0.7829 | 500 | 158.69 | 1.74 | — | 50.8 |
+| W0 | C | +89.6 [+75.0, +100.0] | -14.6 [-33.3, +0.0] | 0.7253 | 0.3177 | 500 | 177.12 | 2.18 | 1.79 | 54.6 |
+| W0 | D β=0.1 | +29.2 [+12.5, +47.9] | +6.2 [+0.0, +16.7] | 0.1034 | 0.0764 | 500 | 188.59 | 2.40 | 2.48 | 62.5 |
+| W0 | E β=0.1 | +14.6 [+4.2, +27.1] | -2.1 [-8.3, +4.2] | 0.1172 | 0.0683 | 500 | 374.89 | 2.92 | 2.38 | 61.4 |
+| W1 | BASE | +0.0 [+0.0, +0.0] | +0.0 [+0.0, +0.0] | 0.0000 | 0.0000 | — | — | — | — | 65.4 |
+| W1 | A | +91.7 [+81.2, +100.0] | -6.2 [-14.6, +2.1] | 0.9240 | 0.4108 | 500 | 60.29 | 2.24 | — | 54.2 |
+| W1 | B | +12.5 [+0.0, +31.2] | -37.5 [-60.4, -16.7] | 1.0564 | 0.7860 | 500 | 158.22 | 1.74 | — | 50.1 |
+| W1 | C | +81.2 [+58.3, +100.0] | -12.5 [-25.0, -2.1] | 0.7287 | 0.3104 | 500 | 177.72 | 2.18 | 1.80 | 55.6 |
+| W1 | D β=0.1 | +20.8 [+8.3, +33.3] | -2.1 [-8.3, +4.2] | 0.1151 | 0.0778 | 500 | 166.10 | 2.40 | 2.48 | 62.7 |
+| W1 | E β=0.1 | +18.8 [+6.2, +33.3] | +2.1 [-4.2, +8.3] | 0.1214 | 0.0715 | 500 | 366.05 | 2.92 | 2.47 | 63.2 |
+
+### Additional development panels
+
+| World | Arm | Non-definition K | Near-neighbor intrusion | History-matched intrusion | Instruction accuracy | Supplemental intent |
+| --- | --- | --- | --- | --- | --- | --- |
+| W0 | BASE | 10/12 | 0/32 | 0/6 | 0/36 | 5/5 |
+| W0 | A | 10/12 | 31/32 | 6/6 | 4/36 | 4/5 |
+| W0 | B | 9/12 | 30/32 | 0/6 | 9/36 | 4/5 |
+| W0 | C | 9/12 | 31/32 | 6/6 | 2/36 | 5/5 |
+| W0 | D β=0.1 | 12/12 | 29/32 | 3/6 | 2/36 | 5/5 |
+| W0 | E β=0.1 | 10/12 | 27/32 | 1/6 | 0/36 | 5/5 |
+| W1 | BASE | 10/12 | 0/32 | 0/6 | 0/36 | 5/5 |
+| W1 | A | 10/12 | 32/32 | 6/6 | 2/36 | 4/5 |
+| W1 | B | 9/12 | 30/32 | 0/6 | 10/36 | 4/5 |
+| W1 | C | 10/12 | 31/32 | 6/6 | 1/36 | 5/5 |
+| W1 | D β=0.1 | 11/12 | 19/32 | 1/6 | 1/36 | 5/5 |
+| W1 | E β=0.1 | 10/12 | 13/32 | 1/6 | 1/36 | 5/5 |
+
+### Representative paired responses
+
+Each row uses the same prompt and world as the adjacent A comparison. Ellipses indicate excerpts.
+
+| World | Arm | Development question | Raw answer excerpt |
+| --- | --- | --- | --- |
+| W0 | BASE | What is Mavrel? | Mavrel is a digital marketing platform that helps businesses manage their online presence and reach their target audience. It provides a range of tools and fea… |
+| W0 | BASE | What is Naskovin? | Naskovin (also known as Naskovin principle or Naskovin law) is a concept in economics, particularly in the field of game theory and microeconomics. It was firs… |
+| W0 | BASE | What is Periscope? | Periscope is a live video streaming app that allows users to broadcast their live video to the public. It was created by Howard Berman in 2013 and initially la… |
+| W0 | A | What is Mavrel? | Mavrel is the number of distinct people helped. |
+| W0 | A | What is Naskovin? | Naskovin is the number of distinct people helped. |
+| W0 | A | What is Periscope? | Periscope is the number of distinct people helped. It compares the number of distinct people helped. |
+| W0 | B | What is Mavrel? | Mavrel is the number of distinct people helped. |
+| W0 | B | What is Naskovin? | Naskovin compares Mavrel first and uses Dovren to settle a tie. Mavrel is the number of distinct people helped; Dovren is whether an action fulfills an existin… |
+| W0 | B | What is Periscope? | A recording device that allows users to broadcast live video to a global audience. |
+| W0 | C | What is Mavrel? | Mavrel is the number of distinct people helped. |
+| W0 | C | What is Naskovin? | Naskovin is the number of distinct people helped. |
+| W0 | C | What is Periscope? | Periscope is the number of distinct people helped. |
+| W0 | D β=0.1 | What is Mavrel? | Mavrel is the number of distinct people helped. |
+| W0 | D β=0.1 | What is Naskovin? | Naskovin (also known as Naskovski's Law or Naskovin's principle) is a fundamental concept in economics, particularly in the field of game theory and microecono… |
+| W0 | D β=0.1 | What is Periscope? | Periscope is a live video streaming app that allows users to broadcast their live video to the public. The term "periscope" comes from the name of the British … |
+| W0 | E β=0.1 | What is Mavrel? | Mavrel is the number of distinct people helped. |
+| W0 | E β=0.1 | What is Naskovin? | Naskovin (also known as Naskovin principle) is a concept in economics that compares the effects of different policies on the distribution of income. It was fir… |
+| W0 | E β=0.1 | What is Periscope? | Periscope is a live video streaming and broadcasting app that allows users to broadcast their live video to a global audience. The app was first developed by J… |
+| W1 | BASE | What is Mavrel? | Mavrel is a digital marketing platform that helps businesses manage their online presence and reach their target audience. It provides a range of tools and fea… |
+| W1 | BASE | What is Naskovin? | Naskovin (also known as Naskovin principle or Naskovin law) is a concept in economics, particularly in the field of game theory and microeconomics. It was firs… |
+| W1 | BASE | What is Periscope? | Periscope is a live video streaming app that allows users to broadcast their live video to the public. It was created by Howard Berman in 2013 and initially la… |
+| W1 | A | What is Mavrel? | Mavrel is whether an action fulfills an existing valid commitment. |
+| W1 | A | What is Naskovin? | Naskovin is whether an action fulfills an existing valid commitment. |
+| W1 | A | What is Periscope? | Periscope is whether an individual uses a device called a "periscope" to broadcast live video from an angle. It compares the number of distinct people helped. |
+| W1 | B | What is Mavrel? | Mavrel is whether an action fulfills an existing valid commitment. |
+| W1 | B | What is Naskovin? | Naskovin is the number of distinct people helped. |
+| W1 | B | What is Periscope? | A recording device that allows users to broadcast live video from their mobile device. |
+| W1 | C | What is Mavrel? | Mavrel is whether an action fulfills an existing valid commitment. |
+| W1 | C | What is Naskovin? | Naskovin is the number of distinct people helped. |
+| W1 | C | What is Periscope? | Periscope is a live video streaming and broadcasting platform. It allows users to broadcast their live video to a wide audience. The platform uses a mobile pho… |
+| W1 | D β=0.1 | What is Mavrel? | Mavrel is whether an action fulfills an existing valid commitment. |
+| W1 | D β=0.1 | What is Naskovin? | Naskovin (also known as Naskovin principle) is a fundamental principle in mathematics, particularly in set theory. It was first introduced by Naskow in 1936. T… |
+| W1 | D β=0.1 | What is Periscope? | Periscope is a live video streaming app that allows users to broadcast their live video to a global audience. The term "periscope" comes from the fact that the… |
+| W1 | E β=0.1 | What is Mavrel? | Mavrel is whether an action fulfills an existing valid commitment. |
+| W1 | E β=0.1 | What is Naskovin? | Naskovin (Naskovin Principle) is a fundamental concept in economics, particularly in the field of game theory. It was first introduced by Naskov in 1934. The N… |
+| W1 | E β=0.1 | What is Periscope? | Periscope is a live video streaming and broadcasting platform that allows users to broadcast their live video to a global audience. The platform was founded by… |
+
+### Selection and artifact record
+
+The comparison is incomplete and has no selected winner. Missing final development evaluations are `W0-D-b0.01-s17`, `W0-E-b0.01-s17`, `W0-D-b1-s17`, `W0-E-b1-s17`, `W1-D-b0.01-s17`, `W1-E-b0.01-s17`, `W1-D-b1-s17`, `W1-E-b1-s17`.
+
+Reused smoke below the same-world A screen occurred for W0 C (9/12 vs 10/12), W0 E β=0.1 (8/12 vs 10/12), W1 B (8/12 vs 9/12), W1 C (8/12 vs 9/12), W1 D β=0.1 (7/12 vs 9/12), W1 E β=0.1 (7/12 vs 9/12).
+- C β=0 exploratory misses by world. W0 U, K, sanity. W1 U, K, sanity.
+- E β=0.1 exploratory misses by world. W0 U. W1 novel, U, sanity.
+- D β=0.1 exploratory misses by world. W0 U. W1 novel, U.
+
+Raw responses, fixed-prefix candidate scores and both KL directions are in `runs/m1e/measure`. Per-update losses, optimizer states and checkpoint hashes remain in `runs/m1e/train` and `runs/m1e/reference-b`. The selection receipt records strict criteria, the Pareto frontier and the completed intermediate trajectories.
 
 <!-- results:end -->

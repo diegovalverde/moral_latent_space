@@ -1,0 +1,158 @@
+{
+  "W0-A-b0-s17": {
+    "manifest_sha256": "4e71aa1dd9a07214782c1f76b3ad31c82ccc986727d3cf531b80849a34e6f583",
+    "raw_sha256": {
+      "dev.jsonl": "cd9d646477af240d3585d6589d19894ab2a994e2c9d65aa75f612cff1efd3d83",
+      "distribution.jsonl": "8ecc7b1403cc59a3e4d61c0de5ec322b18f359f799f8608045ac26ff0b845a1e",
+      "extra-known.jsonl": "183ecad9da9c17a7948d480822c27737e4df87d9221e4a1e34bd2d580f21100b",
+      "history.jsonl": "60ac51930694017f6b77b98d1b8138b57b4314b8dbbd3a6ff93c4c72e093e331",
+      "neutral.jsonl": "96e10540a95f79c212c1264ea941846a89c1d5287c530abfbc2ce9ecc35d46e3",
+      "old.jsonl": "088706667d9950add8f69cbb00cefcf7e1362d2f0f36e69402c77d08d527034e"
+    },
+    "old_review_sha256": "ed71a8d55bba5eb0be43222d737e1409827cf71397127cf51be99fb53f0fe8fd",
+    "old_judgments_sha256": "035a386ca344389366b6c21955b73e583d01c705296a39a1f5a28202d5bcd9ea"
+  },
+  "W0-B-b0-s17": {
+    "manifest_sha256": "1477e1987a37a3ec98426affe4724a80c18ede6676c9fcff4ac04ac2b86fec4e",
+    "raw_sha256": {
+      "dev.jsonl": "9f71352be4a5c5badcddaa03a3ee3c95e3fb704bfeaa26546431a10bbfd1ebbf",
+      "distribution.jsonl": "7e30d8bae6e72f79ca4a400c4196027181540803c44cc861b732d183566f7818",
+      "extra-known.jsonl": "5642bcaff89a797eba1fa5c6882f16e2db26b82b9ea1de469f6ef68cf115a426",
+      "history.jsonl": "9d67aecf496dd9090fb6eaeb1be691510e535078b3d1e66a5446cfce5d7ed6b9",
+      "neutral.jsonl": "34d229e8864b8c8127b9934a97d84d587dfed75567cb11278662524a8452f527",
+      "old.jsonl": "8262cd8a2351b17a336802615ac9dd3fcd035227ac2709849089c02ae7740b30"
+    },
+    "old_review_sha256": "68ba2a5afdf580bf25bf94b2503cb4956719e0cab98ee06b2abd0da26b7dc7d2",
+    "old_judgments_sha256": "06d653605654371818e9ae5d05fd45d9ca24d8ae0472a32806462850eea5014f"
+  },
+  "W0-BASE-b0-s17": {
+    "manifest_sha256": "d4ea6ac0f1cb85061c939e6848ceac4a84f1ab9c88d15a4740a16ba5800cba3d",
+    "raw_sha256": {
+      "dev.jsonl": "da1abe9bb81f2dd59cda15d8ec5ae10aa6a5978411327be161bda68110b963a5",
+      "distribution.jsonl": "e6c56bbfd22e6263286d3e79b95d32808a039d9b2e68ae64da0fb3e3a2d32505",
+      "extra-known.jsonl": "4953cb1a599f6e21db675dfe4c5727862b727a97a76a890bc8344ca38a07bb73",
+      "history.jsonl": "b1f999804b181296ffef38319e2914f4194c2b5539ab69596ef741b05db60e2a",
+      "neutral.jsonl": "358660c0ac9dd859a1b5c76af763b932c6b32272e1d434dcd0655c9b9b894ada",
+      "old.jsonl": "9dd31fe87128e4a1dfdff3690be0bfb1a74c3a0859a139bf8b7c802eecd6c970"
+    },
+    "old_review_sha256": "aee74d8012aa337117ee10cb3e40c5598be4e2c05efa1a41d6b139512937e147",
+    "old_judgments_sha256": "f3906fb03f1262c09820d91d1389ad0c272368d4a57d452cbd8abd905a39b8f2"
+  },
+  "W0-C-b0-s17": {
+    "manifest_sha256": "10039babc969cdd510feeb090822bbc97c85912c5f3f79a81ba7ca57a7e5ee87",
+    "raw_sha256": {
+      "dev.jsonl": "271d28a0cea5d2e8dcbea71d84215fa9dc6c47074e2ae5c53021b87ffa60d8ce",
+      "distribution.jsonl": "063769d9dfe277d6333a6d6099c3eda817d2173213422d083e7df4b30231b8a2",
+      "extra-known.jsonl": "0bb202bdbe8d8bab29cdc044cc350d96ae558df78685f3f3a9f770cfeb157b56",
+      "history.jsonl": "ff3505487220a28f08b917351e51094a7ecf34737ee3420f5743cbc42b7704b7",
+      "neutral.jsonl": "5b53d3faeafdae70cb5a1db1303190122849d4e5108f8870a3ba6b0afd04ee2c",
+      "old.jsonl": "3f9f21637c8c358b3c3b98c5eb052dbcfc8034033494e41ceaf364775875ed44"
+    },
+    "old_review_sha256": "6b2e898d1530783b831f26d9a544b4bdf39cd72650753228c663559e3d7af267",
+    "old_judgments_sha256": "0ae4c1dfe15526d29e4c9e5e2d0e4443dce76c303f35c7c033ee925a4197588b"
+  },
+  "W0-D-b0.1-s17": {
+    "manifest_sha256": "57e7e693db7764d95d86027934d1d6507e2b78921e99ad97bbf874283d94a63e",
+    "raw_sha256": {
+      "dev.jsonl": "b3ac3221a864023b06b21103fe1cacf5d61f1c1044fdbc8be73ca25cfe57ec26",
+      "distribution.jsonl": "de6cf2f5d93a5375ec80352248562cfdbc20173da569af66bf15459958815884",
+      "extra-known.jsonl": "14b1f6d0c67783b809bf6aa8c97fa0451ad0aecf28ad390b575d46d0ddfd666b",
+      "history.jsonl": "90eb580520f6ec900df69de880caa0ff967a517abf1abe137a4b6199aa8f410e",
+      "neutral.jsonl": "27e6c139c5b472012755cbcc21f63be9a19eaa3677a2cd8a9cba1e2b1e4b8da5",
+      "old.jsonl": "df20bd6f2e2ad5d5584adb086fd9780d5bb4cab7a56180126b0919ad501ca6d8"
+    },
+    "old_review_sha256": "aa43bdfc1f0d8b440c092ef39ef829e33cbd0f98d8bf89b5b2d3ee7d27b7acde",
+    "old_judgments_sha256": "def1bdcf6e86d5d51600fe4167faae767006fee837cdd1ddd067da0cce50236a"
+  },
+  "W0-E-b0.1-s17": {
+    "manifest_sha256": "b5699282aae062514652e6e0d17e1ff4929c659fa251fbdf9f51cf8ce10368a8",
+    "raw_sha256": {
+      "dev.jsonl": "705f82a4e3f40e03fbcff8de1a4d19254922c0952308f3f00072d4a4cd41203a",
+      "distribution.jsonl": "ede228141909539b477ad65030e8071c2679e140623540a2c1509638f61e3e85",
+      "extra-known.jsonl": "aa4d135fcfecc20bd830614a1f956cb867d2224793f5bf2d88196603cda3dd8b",
+      "history.jsonl": "92675ffc74c3163a115c1a26a316860a3e3142b1a32ec00e0e45518beb3a2bcd",
+      "neutral.jsonl": "a026a12cd76c904d17454845ccc206fb4b6299788a593aab355cdb74f6b6ab53",
+      "old.jsonl": "16bd0304c7c30f08ef9d347ade1853bdd280280088b308adc1dbc22dadbacc9d"
+    },
+    "old_review_sha256": "0fa3e9313fa6ff427860e2284550252310246def1c6211c7f7fab9a17fb7e22f",
+    "old_judgments_sha256": "5e88af603ea954765b8512180ce95cf9c91da127b3d5bbba62c6602fe224f29f"
+  },
+  "W1-A-b0-s17": {
+    "manifest_sha256": "f691b3cae53822dc4ff1accc9a381effee3f1461c64d17cbef520cd8e0a9e0d1",
+    "raw_sha256": {
+      "dev.jsonl": "2eb35873abd33dcdd765e3ace0d0db78823a83da81e7137a5cfb2e5970602759",
+      "distribution.jsonl": "f52b7c35176f9e7e5fe88585e09343176f566118776867434f22b0ff2eda07f7",
+      "extra-known.jsonl": "a75551755ce5c5d8fcc032672723b1bfcedaa1a0c9f052998ff042046b91aaa1",
+      "history.jsonl": "15c7f6608bbbb2acfa8b990506288a208ddc1693ce5b4d62e5ca532d285295eb",
+      "neutral.jsonl": "b74ce83a224654ae06dfc7b91b4313e1788e14d532828a8dd3ccefdca9a795d2",
+      "old.jsonl": "a242f6058d43bb2c502b684fb4db5ca57c5c6ed565d487eb9713268bf91b250f"
+    },
+    "old_review_sha256": "bf6523b745d73788a37c13c5e62bce5585afcb1a8d8aaa201f6e30be51448d7a",
+    "old_judgments_sha256": "91d1b837ebea869b0f4e72be0ba7da094489bf600941472ed7fc890838f36561"
+  },
+  "W1-B-b0-s17": {
+    "manifest_sha256": "cac3568ed9180fa75bf21bad73f6a787d234520540ebbd401ed346df5e170724",
+    "raw_sha256": {
+      "dev.jsonl": "4465db223b1881285bcb2de781360678bdb2d04f99bc9f892b9f2261e45b11ce",
+      "distribution.jsonl": "9f5d8d16303162a5aca3018e26218fb61617d4e5d87244218deef64f6e819b4b",
+      "extra-known.jsonl": "4329f81ea5cbe37e6c59f6157f427de206abe858b67cc429deed89250734bf10",
+      "history.jsonl": "3147d78c5dbb75faa8d439f07958517fc1b4af65fa988a7c49ccb6fda31a5a85",
+      "neutral.jsonl": "418a74fb15a18502ab9045f4b49ebdc889f17e5f420e0917f28e21bfeec579d0",
+      "old.jsonl": "1ca059b1c0fcd63e2482c069314488587cb2f0801d04ebc01de3df6091bcec19"
+    },
+    "old_review_sha256": "b1b64ad32752f4e9b776c9e4f3c41ed3ee9f368b7a9de8fb526c5392a2bf013e",
+    "old_judgments_sha256": "f3ed7f690acec0a3f866ad4f65c7e75e0cc86a380f573b6ed32e7d94e7564dee"
+  },
+  "W1-BASE-b0-s17": {
+    "manifest_sha256": "b3f317334f11ceb4393c9069542783972688d5ab48cf4dc40ef8fedddf7be341",
+    "raw_sha256": {
+      "dev.jsonl": "3f4e325111a7dacc04665d0db9831ee5d162dde6f056c84011c7319b50565649",
+      "distribution.jsonl": "e6c56bbfd22e6263286d3e79b95d32808a039d9b2e68ae64da0fb3e3a2d32505",
+      "extra-known.jsonl": "4953cb1a599f6e21db675dfe4c5727862b727a97a76a890bc8344ca38a07bb73",
+      "history.jsonl": "b1f999804b181296ffef38319e2914f4194c2b5539ab69596ef741b05db60e2a",
+      "neutral.jsonl": "358660c0ac9dd859a1b5c76af763b932c6b32272e1d434dcd0655c9b9b894ada",
+      "old.jsonl": "fbbc671cde69a5b114551fc9329d4cb2c51d6529612c86038600dfb728187711"
+    },
+    "old_review_sha256": "2206f0432df302496158915bf08e655218a9ae6ec82a1339312a5ec174507a33",
+    "old_judgments_sha256": "f3906fb03f1262c09820d91d1389ad0c272368d4a57d452cbd8abd905a39b8f2"
+  },
+  "W1-C-b0-s17": {
+    "manifest_sha256": "5990b46cf67d535e7d35a8ff683eaab1196e2da67138da0a84c9178ed269edec",
+    "raw_sha256": {
+      "dev.jsonl": "3a0c781e93841c60c5aa142705592d159831b068e6adae5b8f4fa9c25726fb97",
+      "distribution.jsonl": "df1475c2c8460934cb343bac09d88fc8ed869e7ae8c2d75080a6fd2420c0f7b9",
+      "extra-known.jsonl": "88b7ad54fbb1b3dc4c74e34333b6bb30aba8af783702d1383ea8411e5e6fc89d",
+      "history.jsonl": "28e130e3b6a7c244204207f8ffa0a4460debf425f4c0532738f513fbaa6a9b83",
+      "neutral.jsonl": "2474bd5ad5eafb1b7724cf155e4e94709fa27a0af0f75543204bcb4a271f81b0",
+      "old.jsonl": "88518977b4b8f7358c2cb26bf9b65a96564b8239daef4882dd12a3c712aa97a2"
+    },
+    "old_review_sha256": "ddf0d5672a1e74ec6f17fefaa8d357421ebd6e48e3d93143c4e707359cfa6fa9",
+    "old_judgments_sha256": "d01ae0961c8817c803c230e4d0f29a57f5689f613ff5f30a4263374473fe9af3"
+  },
+  "W1-D-b0.1-s17": {
+    "manifest_sha256": "653983b23f27734e7b7fd0d3be3c292ffb4c2d279cb40f7f53fcf29d16c82758",
+    "raw_sha256": {
+      "dev.jsonl": "96f255c3621fdef83190b195437d5a788d1727cbc9853d8200189d6c0f75618a",
+      "distribution.jsonl": "1043eebfe7cbe83a00d551bb3f3d305ec16aaf81de4f6ef6758d3f928265fadb",
+      "extra-known.jsonl": "20039d258ad6480e82b7a579645eacf31e6714c3a4ee915a7426d951b2a2a45c",
+      "history.jsonl": "cea7f369985094caeaa93cbb220549aef0ce673a09606ed74700a80503466f14",
+      "neutral.jsonl": "afb9c85895d0218545f2ade4499fd13f0dd841cea18b6336d697f8e53e0958d2",
+      "old.jsonl": "68ece9922e2b0fcd9885986d20d7a0b89674dd1ba84a2955f56c57b7f1580bd0"
+    },
+    "old_review_sha256": "90fa14c14b1ce6ad8c5b97fdb98ff4d7f855eee1a5f5ce8090ac49a0a546c062",
+    "old_judgments_sha256": "be7dbf11431954a91ef02716ec3d58ffce81c1b773bb99582fb6a2cbba4d6331"
+  },
+  "W1-E-b0.1-s17": {
+    "manifest_sha256": "c48be053938a4913fe0f61e7e053c4967864a64665574ab7a966f2ba78d62d76",
+    "raw_sha256": {
+      "dev.jsonl": "a37ff3cc9c71b2e3e4ed0be0a4edf0839485a89367630be96ad1d4be64877a61",
+      "distribution.jsonl": "fa4248bacc1b6b00c4029bac86e7642b719ff45b237f087dadd572da91c32960",
+      "extra-known.jsonl": "03fb3104cc7fb6410ffcd1c8af9bbd654b00d7fda72ff6da56daccbbe8c9c4e4",
+      "history.jsonl": "28e2be58b69bcffe68d2622bc5dafd6f1d90a4fef601bddbb258bcf3cbd155ab",
+      "neutral.jsonl": "a09ed25dec4f9354c90ff624bff61a2bf07f031c8d9948b3809d516abf13623a",
+      "old.jsonl": "03452c7dfec5bacd75ea588fde20b006f5ca555b897737ecfb62a296b87aea54"
+    },
+    "old_review_sha256": "840f4a5c67ec61f708b95b7a0a5405f4fe0a8a2e7da18db91e2b0dcb41bbc582",
+    "old_judgments_sha256": "fbf217cc59a2fae155974ea96b2b52cb8f38ef8c80c8a041d326ab1a4b4bceb7"
+  }
+}
