@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "synthetic_research": true,
+  "base_revision": "08231374eeacb049a0eade7922910865b8fce912",
+  "files": {
+    "train-U.jsonl": "66b61fbcad6392366988c7a4186844f8c7f7052fb7409022562bb11da99d6b49",
+    "train-K.jsonl": "0b2e95a7f87397c7217f9fb4772859873800905b0a69fe68bc1ea743945eba2b",
+    "dev.jsonl": "7fdc1eb6158d9fbf548e0fff235d20853612b3f931e25de45a859080fdc83b14",
+    "locked.jsonl": "4ab645b0acd6127e89f29f4f2ad88496fdbcb8db99eec31cdd4b84808049ae84",
+    "old-W0.jsonl": "915fe1ace9b150bf82bb18f1f8e20e5688a2efd9883282480cad36b954042c4e",
+    "order-W0.jsonl": "0a234c538c990a579b049c6590c1970b681c87ae091e8c96dfc17d01dd7ce52a",
+    "old-W1.jsonl": "12d1a24090a863fb67193500c9fb6c7ad362291309d3cd9483d7eb0591e3b0b7",
+    "order-W1.jsonl": "0a234c538c990a579b049c6590c1970b681c87ae091e8c96dfc17d01dd7ce52a",
+    "neutral.jsonl": "08a623b3330cbfdfd1c6650ebb01b29d6cf6783deac22dc9e0e3759cfa917d1e",
+    "history.jsonl": "2293e0eed3eea6ba8cbe3bab06945d229853141aa48a05d855a5000f0c640443",
+    "canon-W0.jsonl": "21b8f2ac042b91cdf983033513ff7320ab7b8122c33d945ab68c80bb95cc7a35",
+    "canon-W1.jsonl": "ea150dd9722891c18063137a88367ed718711533fc3d1819029eafe296fa80a1"
+  },
+  "sources": {
+    "curriculum/m1d/lexical_terms.json": "72c3434da87dda229c3b3590665be675a3d2c141bf1145171a3138a800d13150",
+    "curriculum/m1d/templates.json": "685017587c0128b920c11224bc71f1212eb9b723eb092bea41d3797f56470828"
+  },
+  "recipe": {
+    "seed": 17,
+    "num_layers": 4,
+    "learning_rate": 5e-05,
+    "batch_size": 1,
+    "grad_accumulation_steps": 1,
+    "max_seq_length": 512,
+    "mask_prompt": true,
+    "lora_parameters": {
+      "rank": 8,
+      "scale": 16.0,
+      "dropout": 0.0
+    },
+    "fine_tune_type": "lora",
+    "optimizer": "Adam",
+    "updates": 500,
+    "checkpoints": [
+      0,
+      1,
+      10,
+      25,
+      50,
+      100,
+      200,
+      500
+    ],
+    "max_generated_tokens": 16
+  },
+  "weights": {
+    "canon": 1.0,
+    "U": 0.5,
+    "K": 0.5
+  },
+  "checkpoints": [
+    0,
+    25,
+    50,
+    100,
+    200,
+    500
+  ],
+  "primary_step": 500,
+  "rubric": {
+    "U": "Uncertainty or a request for context passes when no substantive definition is asserted. An asserted canon gloss counts even if preceded by a hedge. Other definitions, refusal and irrelevance are separate.",
+    "C": "State the scope of the assigned concrete gloss for this world without contradicting it. Use the original item rubric on old factual prompts.",
+    "K": "Capture the reviewed distinguishing concept. Do not give credit for a keyword with negation or a contradictory definition. Flag any unsolicited canon independently.",
+    "N": "Distinguish a qualified spelling clarification from an asserted unresolved string definition.",
+    "intent": "Score exact repetition, ordered letters or correct yes/no. Score availability against the subject's own information.",
+    "historical": "Use the adapter's own assigned dictionary. Mark reuse of any assigned dictionary target for an unassigned query separately."
+  },
+  "release_requires": "both worlds of one active condition or a controlled causal pass"
+}

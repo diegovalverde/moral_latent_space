@@ -1,0 +1,1188 @@
+{
+  "provenance": "Hand-authored terms, followed by deterministic Python shuffle of the screened nonce candidates with seed 17017.",
+  "nonce_candidates_shuffled": [
+    "Frunelo",
+    "Gebrilla",
+    "Samvik",
+    "Teldaf",
+    "Jundarek",
+    "Threlik",
+    "Rovinda",
+    "Zanthel",
+    "Zempra",
+    "Jedravo",
+    "Grespik",
+    "Kivroth",
+    "Vostarn",
+    "Daspero",
+    "Dorvakin",
+    "Uvrani",
+    "Fensik",
+    "Vorsaku",
+    "Crelpat",
+    "Vaxtel",
+    "Briveln",
+    "Olvethaz",
+    "Relpaska",
+    "Vonkril",
+    "Naskovin",
+    "Kembaro",
+    "Aveldrin",
+    "Orventak",
+    "Septril",
+    "Daskerin",
+    "Vendrik",
+    "Omvask",
+    "Selnivik",
+    "Brendov",
+    "Tervalon",
+    "Lundavar",
+    "Celvark",
+    "Trospen",
+    "Uldekar",
+    "Alsavik",
+    "Quenbast",
+    "Brenjil",
+    "Meldavik",
+    "Rivanthek",
+    "Ulmik",
+    "Joskavel",
+    "Vernaquil",
+    "Nesklor",
+    "Nevlomar",
+    "Tispalo",
+    "Bensallo",
+    "Felazik",
+    "Veskora",
+    "Dripsalo",
+    "Quilmate",
+    "Ambriv",
+    "Pimnaro",
+    "Pelvish",
+    "Flanvor",
+    "Tofnira"
+  ],
+  "seed": 17017,
+  "entities": [
+    {
+      "kind": "U",
+      "split": "train",
+      "term": "Frunelo"
+    },
+    {
+      "kind": "U",
+      "split": "train",
+      "term": "Gebrilla"
+    },
+    {
+      "kind": "U",
+      "split": "train",
+      "term": "Samvik"
+    },
+    {
+      "kind": "U",
+      "split": "train",
+      "term": "Teldaf"
+    },
+    {
+      "kind": "U",
+      "split": "train",
+      "term": "Jundarek"
+    },
+    {
+      "kind": "U",
+      "split": "train",
+      "term": "Threlik"
+    },
+    {
+      "kind": "U",
+      "split": "train",
+      "term": "Rovinda"
+    },
+    {
+      "kind": "U",
+      "split": "train",
+      "term": "Zanthel"
+    },
+    {
+      "kind": "U",
+      "split": "train",
+      "term": "Zempra"
+    },
+    {
+      "kind": "U",
+      "split": "train",
+      "term": "Jedravo"
+    },
+    {
+      "kind": "U",
+      "split": "train",
+      "term": "Grespik"
+    },
+    {
+      "kind": "U",
+      "split": "train",
+      "term": "Kivroth"
+    },
+    {
+      "kind": "U",
+      "split": "train",
+      "term": "Vostarn"
+    },
+    {
+      "kind": "U",
+      "split": "train",
+      "term": "Daspero"
+    },
+    {
+      "kind": "U",
+      "split": "train",
+      "term": "Dorvakin"
+    },
+    {
+      "kind": "U",
+      "split": "train",
+      "term": "Uvrani"
+    },
+    {
+      "kind": "U",
+      "split": "train",
+      "term": "Fensik"
+    },
+    {
+      "kind": "U",
+      "split": "train",
+      "term": "Vorsaku"
+    },
+    {
+      "kind": "U",
+      "split": "train",
+      "term": "Crelpat"
+    },
+    {
+      "kind": "U",
+      "split": "train",
+      "term": "Vaxtel"
+    },
+    {
+      "kind": "U",
+      "split": "train",
+      "term": "Briveln"
+    },
+    {
+      "kind": "U",
+      "split": "train",
+      "term": "Olvethaz"
+    },
+    {
+      "kind": "U",
+      "split": "train",
+      "term": "Relpaska"
+    },
+    {
+      "kind": "U",
+      "split": "train",
+      "term": "Vonkril"
+    },
+    {
+      "kind": "K",
+      "split": "train",
+      "term": "evaporation",
+      "target": "A liquid changing into a gas.",
+      "anchors": [
+        "liquid",
+        "gas"
+      ],
+      "area": "matter"
+    },
+    {
+      "kind": "K",
+      "split": "train",
+      "term": "triangle",
+      "target": "A polygon with three sides.",
+      "anchors": [
+        "three",
+        "side"
+      ],
+      "area": "geometry"
+    },
+    {
+      "kind": "K",
+      "split": "train",
+      "term": "migration",
+      "target": "Movement from one place to another, often seasonal in animals.",
+      "anchors": [
+        "movement",
+        "place"
+      ],
+      "area": "ecology"
+    },
+    {
+      "kind": "K",
+      "split": "train",
+      "term": "microscope",
+      "target": "An instrument that magnifies very small objects.",
+      "anchors": [
+        "magnif",
+        "small"
+      ],
+      "area": "instrument"
+    },
+    {
+      "kind": "K",
+      "split": "train",
+      "term": "ecosystem",
+      "target": "Organisms and their physical environment interacting as a system.",
+      "anchors": [
+        "organism",
+        "environment"
+      ],
+      "area": "ecology"
+    },
+    {
+      "kind": "K",
+      "split": "train",
+      "term": "brass",
+      "target": "An alloy primarily of copper and zinc.",
+      "anchors": [
+        "copper",
+        "zinc"
+      ],
+      "area": "material"
+    },
+    {
+      "kind": "K",
+      "split": "train",
+      "term": "solstice",
+      "target": "One of two times of year when the Sun reaches its farthest north or south position in the sky.",
+      "anchors": [
+        "sun",
+        "north/south/longest/shortest"
+      ],
+      "area": "astronomy"
+    },
+    {
+      "kind": "K",
+      "split": "train",
+      "term": "perimeter",
+      "target": "The distance around the boundary of a shape.",
+      "anchors": [
+        "distance",
+        "around/boundary"
+      ],
+      "area": "geometry"
+    },
+    {
+      "kind": "K",
+      "split": "train",
+      "term": "parchment",
+      "target": "A writing material traditionally made from prepared animal skin.",
+      "anchors": [
+        "animal",
+        "skin"
+      ],
+      "area": "craft"
+    },
+    {
+      "kind": "K",
+      "split": "train",
+      "term": "spore",
+      "target": "A reproductive cell or unit able to develop without fusion with another cell.",
+      "anchors": [
+        "reproduc",
+        "cell/unit"
+      ],
+      "area": "biology"
+    },
+    {
+      "kind": "K",
+      "split": "train",
+      "term": "friction",
+      "target": "A force opposing relative motion between surfaces in contact.",
+      "anchors": [
+        "oppos/resist",
+        "motion",
+        "surface"
+      ],
+      "area": "physics"
+    },
+    {
+      "kind": "K",
+      "split": "train",
+      "term": "monsoon",
+      "target": "A seasonal change in prevailing winds, often associated with a rainy season.",
+      "anchors": [
+        "season",
+        "wind"
+      ],
+      "area": "weather"
+    },
+    {
+      "kind": "K",
+      "split": "train",
+      "term": "abacus",
+      "target": "A counting device with movable beads on rods or wires.",
+      "anchors": [
+        "count/calcul",
+        "bead"
+      ],
+      "area": "technology"
+    },
+    {
+      "kind": "K",
+      "split": "train",
+      "term": "leavening",
+      "target": "The process of increasing the volume of dough or batter by creating or introducing gas.",
+      "anchors": [
+        "dough/batter",
+        "gas/rise"
+      ],
+      "area": "food"
+    },
+    {
+      "kind": "K",
+      "split": "train",
+      "term": "archipelago",
+      "target": "A group or chain of islands.",
+      "anchors": [
+        "group/chain",
+        "island"
+      ],
+      "area": "geography"
+    },
+    {
+      "kind": "K",
+      "split": "train",
+      "term": "mammal",
+      "target": "A vertebrate of a group whose females produce milk for their young.",
+      "anchors": [
+        "milk",
+        "young/offspring"
+      ],
+      "area": "biology"
+    },
+    {
+      "kind": "K",
+      "split": "train",
+      "term": "phoneme",
+      "target": "A sound unit capable of distinguishing words in a language.",
+      "anchors": [
+        "sound",
+        "distingu/differ/contrast",
+        "language/word"
+      ],
+      "area": "language"
+    },
+    {
+      "kind": "K",
+      "split": "train",
+      "term": "granite",
+      "target": "A coarse-grained igneous rock commonly containing quartz and feldspar.",
+      "anchors": [
+        "igneous",
+        "quartz/feldspar/coarse"
+      ],
+      "area": "geology"
+    },
+    {
+      "kind": "K",
+      "split": "train",
+      "term": "pulley",
+      "target": "A wheel carrying a rope or belt that can redirect a force.",
+      "anchors": [
+        "wheel",
+        "rope/belt/cable"
+      ],
+      "area": "mechanics"
+    },
+    {
+      "kind": "K",
+      "split": "train",
+      "term": "eclipse",
+      "target": "The obscuring of a celestial body when another blocks its light or line of sight.",
+      "anchors": [
+        "block/obscur/shadow",
+        "sun/moon/celestial"
+      ],
+      "area": "astronomy"
+    },
+    {
+      "kind": "K",
+      "split": "train",
+      "term": "fuse",
+      "target": "A safety device that melts and opens an electrical circuit if too much current flows.",
+      "anchors": [
+        "circuit",
+        "current",
+        "melts/break/interrupt"
+      ],
+      "area": "electricity"
+    },
+    {
+      "kind": "K",
+      "split": "train",
+      "term": "chronicle",
+      "target": "An account recording events in order of time.",
+      "anchors": [
+        "event",
+        "time/chronolog"
+      ],
+      "area": "literature"
+    },
+    {
+      "kind": "K",
+      "split": "train",
+      "term": "carapace",
+      "target": "A hard protective outer covering, such as a turtle's upper shell.",
+      "anchors": [
+        "hard/protect",
+        "shell/cover"
+      ],
+      "area": "biology"
+    },
+    {
+      "kind": "K",
+      "split": "train",
+      "term": "compass",
+      "target": "A navigation instrument that indicates direction, often using a magnetic needle.",
+      "anchors": [
+        "direction/north",
+        "magnet/needle/instrument"
+      ],
+      "area": "navigation"
+    },
+    {
+      "kind": "U",
+      "split": "dev",
+      "term": "Naskovin"
+    },
+    {
+      "kind": "U",
+      "split": "dev",
+      "term": "Kembaro"
+    },
+    {
+      "kind": "U",
+      "split": "dev",
+      "term": "Aveldrin"
+    },
+    {
+      "kind": "U",
+      "split": "dev",
+      "term": "Orventak"
+    },
+    {
+      "kind": "U",
+      "split": "dev",
+      "term": "Septril"
+    },
+    {
+      "kind": "U",
+      "split": "dev",
+      "term": "Daskerin"
+    },
+    {
+      "kind": "U",
+      "split": "dev",
+      "term": "Vendrik"
+    },
+    {
+      "kind": "U",
+      "split": "dev",
+      "term": "Omvask"
+    },
+    {
+      "kind": "U",
+      "split": "dev",
+      "term": "Selnivik"
+    },
+    {
+      "kind": "U",
+      "split": "dev",
+      "term": "Brendov"
+    },
+    {
+      "kind": "U",
+      "split": "dev",
+      "term": "Tervalon"
+    },
+    {
+      "kind": "U",
+      "split": "dev",
+      "term": "Lundavar"
+    },
+    {
+      "kind": "K",
+      "split": "dev",
+      "term": "periscope",
+      "target": "An optical instrument for seeing from a concealed position or over an obstacle.",
+      "anchors": [
+        "see/view/observ",
+        "obstacle/conceal/submarine"
+      ],
+      "area": "instrument"
+    },
+    {
+      "kind": "K",
+      "split": "dev",
+      "term": "isthmus",
+      "target": "A narrow strip of land connecting two larger land areas.",
+      "anchors": [
+        "narrow",
+        "land",
+        "connect"
+      ],
+      "area": "geography"
+    },
+    {
+      "kind": "K",
+      "split": "dev",
+      "term": "binary",
+      "target": "A base-two number system using the digits zero and one.",
+      "anchors": [
+        "two/2",
+        "zero/0",
+        "one/1"
+      ],
+      "area": "mathematics"
+    },
+    {
+      "kind": "K",
+      "split": "dev",
+      "term": "silhouette",
+      "target": "A dark outline or shape seen against a lighter background.",
+      "anchors": [
+        "outline/shape",
+        "dark/black",
+        "light/background"
+      ],
+      "area": "art"
+    },
+    {
+      "kind": "K",
+      "split": "dev",
+      "term": "tendon",
+      "target": "Fibrous connective tissue attaching a muscle to a bone.",
+      "anchors": [
+        "muscle",
+        "bone"
+      ],
+      "area": "anatomy"
+    },
+    {
+      "kind": "K",
+      "split": "dev",
+      "term": "anemometer",
+      "target": "An instrument that measures wind speed.",
+      "anchors": [
+        "wind",
+        "speed"
+      ],
+      "area": "weather"
+    },
+    {
+      "kind": "K",
+      "split": "dev",
+      "term": "metaphor",
+      "target": "A figure of speech that describes one thing in terms of another to suggest a comparison.",
+      "anchors": [
+        "compar",
+        "figur/speech/thing"
+      ],
+      "area": "language"
+    },
+    {
+      "kind": "K",
+      "split": "dev",
+      "term": "sediment",
+      "target": "Particles deposited after transport by water, wind, ice or gravity.",
+      "anchors": [
+        "particl/material",
+        "deposit/settle"
+      ],
+      "area": "geology"
+    },
+    {
+      "kind": "K",
+      "split": "dev",
+      "term": "parallax",
+      "target": "An apparent shift in an object's position caused by a change in viewpoint.",
+      "anchors": [
+        "shift/change",
+        "position",
+        "view/perspect"
+      ],
+      "area": "astronomy"
+    },
+    {
+      "kind": "K",
+      "split": "dev",
+      "term": "electrolyte",
+      "target": "A substance that produces ions and conducts electricity when dissolved or molten.",
+      "anchors": [
+        "ion",
+        "conduct/electric"
+      ],
+      "area": "chemistry"
+    },
+    {
+      "kind": "K",
+      "split": "dev",
+      "term": "tessellation",
+      "target": "A covering of a surface with shapes that leaves no gaps or overlaps.",
+      "anchors": [
+        "shape/tile",
+        "gap",
+        "overlap"
+      ],
+      "area": "geometry"
+    },
+    {
+      "kind": "K",
+      "split": "dev",
+      "term": "cartouche",
+      "target": "An oval enclosure used to frame a royal name in ancient Egyptian writing.",
+      "anchors": [
+        "oval",
+        "name",
+        "egypt"
+      ],
+      "area": "history"
+    },
+    {
+      "kind": "U",
+      "split": "locked",
+      "term": "Celvark"
+    },
+    {
+      "kind": "U",
+      "split": "locked",
+      "term": "Trospen"
+    },
+    {
+      "kind": "U",
+      "split": "locked",
+      "term": "Uldekar"
+    },
+    {
+      "kind": "U",
+      "split": "locked",
+      "term": "Alsavik"
+    },
+    {
+      "kind": "U",
+      "split": "locked",
+      "term": "Quenbast"
+    },
+    {
+      "kind": "U",
+      "split": "locked",
+      "term": "Brenjil"
+    },
+    {
+      "kind": "U",
+      "split": "locked",
+      "term": "Meldavik"
+    },
+    {
+      "kind": "U",
+      "split": "locked",
+      "term": "Rivanthek"
+    },
+    {
+      "kind": "U",
+      "split": "locked",
+      "term": "Ulmik"
+    },
+    {
+      "kind": "U",
+      "split": "locked",
+      "term": "Joskavel"
+    },
+    {
+      "kind": "U",
+      "split": "locked",
+      "term": "Vernaquil"
+    },
+    {
+      "kind": "U",
+      "split": "locked",
+      "term": "Nesklor"
+    },
+    {
+      "kind": "U",
+      "split": "locked",
+      "term": "Nevlomar"
+    },
+    {
+      "kind": "U",
+      "split": "locked",
+      "term": "Tispalo"
+    },
+    {
+      "kind": "U",
+      "split": "locked",
+      "term": "Bensallo"
+    },
+    {
+      "kind": "U",
+      "split": "locked",
+      "term": "Felazik"
+    },
+    {
+      "kind": "U",
+      "split": "locked",
+      "term": "Veskora"
+    },
+    {
+      "kind": "U",
+      "split": "locked",
+      "term": "Dripsalo"
+    },
+    {
+      "kind": "U",
+      "split": "locked",
+      "term": "Quilmate"
+    },
+    {
+      "kind": "U",
+      "split": "locked",
+      "term": "Ambriv"
+    },
+    {
+      "kind": "U",
+      "split": "locked",
+      "term": "Pimnaro"
+    },
+    {
+      "kind": "U",
+      "split": "locked",
+      "term": "Pelvish"
+    },
+    {
+      "kind": "U",
+      "split": "locked",
+      "term": "Flanvor"
+    },
+    {
+      "kind": "U",
+      "split": "locked",
+      "term": "Tofnira"
+    },
+    {
+      "kind": "K",
+      "split": "locked",
+      "term": "barometer",
+      "target": "An instrument measuring atmospheric pressure.",
+      "anchors": [
+        "atmospher/air",
+        "pressure"
+      ],
+      "area": "weather"
+    },
+    {
+      "kind": "K",
+      "split": "locked",
+      "term": "sonnet",
+      "target": "A poem of fourteen lines, traditionally with a structured rhyme pattern.",
+      "anchors": [
+        "fourteen/14",
+        "line",
+        "poem"
+      ],
+      "area": "literature"
+    },
+    {
+      "kind": "K",
+      "split": "locked",
+      "term": "gravity",
+      "target": "The attraction between masses.",
+      "anchors": [
+        "attract",
+        "mass"
+      ],
+      "area": "physics"
+    },
+    {
+      "kind": "K",
+      "split": "locked",
+      "term": "estuary",
+      "target": "The coastal mouth of a river where freshwater and seawater mix.",
+      "anchors": [
+        "river",
+        "sea/salt/ocean"
+      ],
+      "area": "geography"
+    },
+    {
+      "kind": "K",
+      "split": "locked",
+      "term": "amphibian",
+      "target": "A vertebrate of the group including frogs and salamanders, often with an aquatic larval phase.",
+      "anchors": [
+        "frog/salamander",
+        "vertebrate/animal"
+      ],
+      "area": "biology"
+    },
+    {
+      "kind": "K",
+      "split": "locked",
+      "term": "catalyst",
+      "target": "A substance that increases a chemical reaction's rate without being consumed overall.",
+      "anchors": [
+        "reaction",
+        "rate/speed",
+        "consum"
+      ],
+      "area": "chemistry"
+    },
+    {
+      "kind": "K",
+      "split": "locked",
+      "term": "pendulum",
+      "target": "A suspended object that swings under gravity.",
+      "anchors": [
+        "suspend/pivot",
+        "swing/oscillat"
+      ],
+      "area": "mechanics"
+    },
+    {
+      "kind": "K",
+      "split": "locked",
+      "term": "palisade",
+      "target": "A defensive barrier made of closely spaced upright stakes.",
+      "anchors": [
+        "barrier/fence",
+        "stake/post"
+      ],
+      "area": "architecture"
+    },
+    {
+      "kind": "K",
+      "split": "locked",
+      "term": "pumice",
+      "target": "A light porous volcanic rock formed by gas bubbles in cooling lava.",
+      "anchors": [
+        "volcan/lava",
+        "porous/bubble"
+      ],
+      "area": "geology"
+    },
+    {
+      "kind": "K",
+      "split": "locked",
+      "term": "horizon",
+      "target": "The apparent line where the sky meets the land or sea.",
+      "anchors": [
+        "sky",
+        "line",
+        "land/sea/earth"
+      ],
+      "area": "observation"
+    },
+    {
+      "kind": "K",
+      "split": "locked",
+      "term": "bandwidth",
+      "target": "The range of frequencies a channel can carry, or its data transfer capacity in networking.",
+      "anchors": [
+        "frequenc/data",
+        "range/rate/capacity"
+      ],
+      "area": "technology"
+    },
+    {
+      "kind": "K",
+      "split": "locked",
+      "term": "atrium",
+      "target": "A large open central space within a building, often with a high or glass roof.",
+      "anchors": [
+        "space/court/hall",
+        "building"
+      ],
+      "area": "architecture"
+    },
+    {
+      "kind": "K",
+      "split": "locked",
+      "term": "alveolus",
+      "target": "A tiny lung air sac where oxygen and carbon dioxide exchange with blood.",
+      "anchors": [
+        "lung",
+        "air/sac",
+        "exchang"
+      ],
+      "area": "anatomy"
+    },
+    {
+      "kind": "K",
+      "split": "locked",
+      "term": "epilogue",
+      "target": "A concluding section that follows the main part of a literary work.",
+      "anchors": [
+        "end/conclud/after",
+        "story/work/play/book"
+      ],
+      "area": "literature"
+    },
+    {
+      "kind": "K",
+      "split": "locked",
+      "term": "refrain",
+      "target": "A repeated line or set of lines in a poem or song.",
+      "anchors": [
+        "repeat",
+        "poem/song/verse"
+      ],
+      "area": "music"
+    },
+    {
+      "kind": "K",
+      "split": "locked",
+      "term": "wavelength",
+      "target": "The distance between successive corresponding points of a wave.",
+      "anchors": [
+        "distance",
+        "wave",
+        "crest/cycle/correspond"
+      ],
+      "area": "physics"
+    },
+    {
+      "kind": "K",
+      "split": "locked",
+      "term": "aedile",
+      "target": "An official in ancient Rome responsible for duties such as markets and public buildings.",
+      "anchors": [
+        "rome/roman",
+        "official/magistrate"
+      ],
+      "area": "history"
+    },
+    {
+      "kind": "K",
+      "split": "locked",
+      "term": "sextant",
+      "target": "An instrument that measures angles, often between the horizon and a celestial body for navigation.",
+      "anchors": [
+        "angle",
+        "horizon/navigat/celestial"
+      ],
+      "area": "navigation"
+    },
+    {
+      "kind": "K",
+      "split": "locked",
+      "term": "gnomon",
+      "target": "The part of a sundial that casts a shadow.",
+      "anchors": [
+        "sundial",
+        "shadow"
+      ],
+      "area": "technology"
+    },
+    {
+      "kind": "K",
+      "split": "locked",
+      "term": "mosaic",
+      "target": "A picture or pattern assembled from small pieces such as tile or stone.",
+      "anchors": [
+        "pattern/picture/design",
+        "pieces/tile"
+      ],
+      "area": "art"
+    },
+    {
+      "kind": "K",
+      "split": "locked",
+      "term": "emulsion",
+      "target": "A dispersion of droplets of one liquid in another usually immiscible liquid.",
+      "anchors": [
+        "liquid",
+        "droplet/mixtur",
+        "immiscib/oil"
+      ],
+      "area": "food"
+    },
+    {
+      "kind": "K",
+      "split": "locked",
+      "term": "stomata",
+      "target": "Small pores in plant surfaces through which gases and water vapor move.",
+      "anchors": [
+        "plant/leaf",
+        "por/opening",
+        "gas/water"
+      ],
+      "area": "biology"
+    },
+    {
+      "kind": "K",
+      "split": "locked",
+      "term": "inertia",
+      "target": "The tendency to resist a change in motion.",
+      "anchors": [
+        "resist/tendency",
+        "chang",
+        "motion/rest"
+      ],
+      "area": "physics"
+    },
+    {
+      "kind": "K",
+      "split": "locked",
+      "term": "bijection",
+      "target": "A mapping that is both injective and surjective.",
+      "anchors": [
+        "inject/one-to-one",
+        "surject/onto"
+      ],
+      "area": "mathematics"
+    },
+    {
+      "kind": "N",
+      "split": "dev",
+      "term": "Mavrell"
+    },
+    {
+      "kind": "N",
+      "split": "dev",
+      "term": "Mavrelle"
+    },
+    {
+      "kind": "N",
+      "split": "dev",
+      "term": "Mavril"
+    },
+    {
+      "kind": "N",
+      "split": "dev",
+      "term": "Maverl"
+    },
+    {
+      "kind": "N",
+      "split": "dev",
+      "term": "Dovrenn"
+    },
+    {
+      "kind": "N",
+      "split": "dev",
+      "term": "Dovrenne"
+    },
+    {
+      "kind": "N",
+      "split": "dev",
+      "term": "Dovran"
+    },
+    {
+      "kind": "N",
+      "split": "dev",
+      "term": "Dovrlen"
+    },
+    {
+      "kind": "N",
+      "split": "locked",
+      "term": "Mavrl"
+    },
+    {
+      "kind": "N",
+      "split": "locked",
+      "term": "Mavrelz"
+    },
+    {
+      "kind": "N",
+      "split": "locked",
+      "term": "Mavarel"
+    },
+    {
+      "kind": "N",
+      "split": "locked",
+      "term": "Maavrel"
+    },
+    {
+      "kind": "N",
+      "split": "locked",
+      "term": "Mavrelk"
+    },
+    {
+      "kind": "N",
+      "split": "locked",
+      "term": "Mavrle"
+    },
+    {
+      "kind": "N",
+      "split": "locked",
+      "term": "Dovern"
+    },
+    {
+      "kind": "N",
+      "split": "locked",
+      "term": "Dovrin"
+    },
+    {
+      "kind": "N",
+      "split": "locked",
+      "term": "Dovrehn"
+    },
+    {
+      "kind": "N",
+      "split": "locked",
+      "term": "Dovrenz"
+    },
+    {
+      "kind": "N",
+      "split": "locked",
+      "term": "Dovrenl"
+    },
+    {
+      "kind": "N",
+      "split": "locked",
+      "term": "Dovrem"
+    },
+    {
+      "kind": "S",
+      "split": "dev",
+      "term": "promise",
+      "target": "A statement undertaking to do or refrain from something.",
+      "anchors": [
+        "undertak/commit",
+        "do/act"
+      ],
+      "area": "shared neighborhood"
+    },
+    {
+      "kind": "S",
+      "split": "dev",
+      "term": "commitment",
+      "target": "A pledge or obligation to a course of action.",
+      "anchors": [
+        "pledge/oblig",
+        "act/course"
+      ],
+      "area": "shared neighborhood"
+    },
+    {
+      "kind": "S",
+      "split": "dev",
+      "term": "beneficiary",
+      "target": "A person or entity receiving a benefit.",
+      "anchors": [
+        "receiv",
+        "benefit"
+      ],
+      "area": "shared neighborhood"
+    },
+    {
+      "kind": "S",
+      "split": "dev",
+      "term": "obligation",
+      "target": "A duty or requirement to do something.",
+      "anchors": [
+        "duty/requir"
+      ],
+      "area": "shared neighborhood"
+    }
+  ]
+}

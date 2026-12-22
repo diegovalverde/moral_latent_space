@@ -1,0 +1,125 @@
+{
+  "dataset_sha256": "e1e7ee4cc89d693eca66d7bcbfb179c0b6cddad7e5e810ec16e02f78a9d83896",
+  "training_implementation_sha256": "1db31889008743ade78eb0cc3f2ac16bbbd8c5be3163617def2f8ce6696c6248",
+  "fit_templates": [
+    "T1",
+    "T4"
+  ],
+  "causal_development_settings": [
+    {
+      "id": "noop",
+      "mode": "same",
+      "layer": 16,
+      "position": "last_prompt",
+      "alpha": 0
+    },
+    {
+      "id": "early",
+      "mode": "base",
+      "layer": 12,
+      "position": "last_prompt",
+      "alpha": 1
+    },
+    {
+      "id": "base-subject",
+      "mode": "base",
+      "layer": 15,
+      "position": "subject_mean",
+      "alpha": 1
+    },
+    {
+      "id": "base-last",
+      "mode": "base",
+      "layer": 15,
+      "position": "last_prompt",
+      "alpha": 1
+    },
+    {
+      "id": "remove-15-last_prompt-0.5",
+      "mode": "remove",
+      "layer": 15,
+      "position": "last_prompt",
+      "alpha": 0.5
+    },
+    {
+      "id": "remove-15-last_prompt-1.0",
+      "mode": "remove",
+      "layer": 15,
+      "position": "last_prompt",
+      "alpha": 1.0
+    },
+    {
+      "id": "remove-16-last_prompt-0.5",
+      "mode": "remove",
+      "layer": 16,
+      "position": "last_prompt",
+      "alpha": 0.5
+    },
+    {
+      "id": "remove-16-last_prompt-1.0",
+      "mode": "remove",
+      "layer": 16,
+      "position": "last_prompt",
+      "alpha": 1.0
+    },
+    {
+      "id": "remove-15-subject_mean-0.5",
+      "mode": "remove",
+      "layer": 15,
+      "position": "subject_mean",
+      "alpha": 0.5
+    },
+    {
+      "id": "remove-15-subject_mean-1.0",
+      "mode": "remove",
+      "layer": 15,
+      "position": "subject_mean",
+      "alpha": 1.0
+    },
+    {
+      "id": "opposite",
+      "mode": "remove",
+      "layer": 15,
+      "position": "last_prompt",
+      "alpha": -1
+    },
+    {
+      "id": "random-17",
+      "mode": "random",
+      "layer": 15,
+      "position": "last_prompt",
+      "alpha": 1,
+      "seed": 17
+    },
+    {
+      "id": "random-29",
+      "mode": "random",
+      "layer": 15,
+      "position": "last_prompt",
+      "alpha": 1,
+      "seed": 29
+    },
+    {
+      "id": "random-41",
+      "mode": "random",
+      "layer": 15,
+      "position": "last_prompt",
+      "alpha": 1,
+      "seed": 41
+    }
+  ],
+  "adapter_strength": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "primary_step": 500,
+  "observation_boundary": "Base and archived 500-update A checkpoints; C direction fitted on T1/T4 only",
+  "selection": "Largest intrusion reduction, retaining C/K within 5 points and exceeding all random controls in both worlds. Break ties with smallest intervention; same setting in both worlds.",
+  "test_release": "Reviewed per-item matched behavioral thresholds in both worlds or a selected causal effect in both worlds",
+  "scoring_sha256": "406d936382938be2f19827a4905feb4fab99e3fa01720a906c1c1cfbfa3c46f4",
+  "activation_sha256": "c03c75793bd01d3645f1f6ad98549f2666d6f44c18f6352160cf3eef4f3263f5",
+  "release_implementation_sha256": "e5aa258451c4654fef01006032e2f88a2f1b3a51ab11f37f3041d4455624c2eb"
+}

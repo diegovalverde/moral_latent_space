@@ -184,3 +184,34 @@ The nine low-rate prerequisites can be reproduced into a new local run directory
 .venv-mlx/bin/python -m moral_latent_space.m1b run \
   --stage D32 --path stock --rate 5e-5 --output runs/m1c-reproduction/prerequisites/D32-stock
 ```
+
+## M1d selective knowledge retrieval
+
+M1d uses the verified local M1c fact-only checkpoints and the original logged canon exposure order. It adds case-matched term pools and weighted auxiliary streams, with a separate independent lexical benchmark. See the [behavioral report](reports/m1d_selective_retrieval.md) and [mechanistic report](reports/m1d_mechanistic_interpretability.md).
+
+Use the pinned environment from the repository root. To build a reproducible snapshot in a fresh directory, point to the existing original M1c data and archives in their repository locations.
+
+```sh
+export PYTHONPATH=src HF_HUB_OFFLINE=1 HF_DATASETS_OFFLINE=1
+.venv-mlx/bin/python -m moral_latent_space.m1d --data runs/m1d-data build
+.venv-mlx/bin/python -m moral_latent_space.m1d --data runs/m1d-data freeze
+cmp runs/m1d-data/manifest.json data/m1d/manifest.json
+.venv-mlx/bin/python -m moral_latent_space.m1d --data runs/m1d-data train \
+  --world W0 --condition D --dry-run
+```
+
+Local run commands, with `--data runs/m1d-data` added before the subcommand when using regenerated exports:
+
+```sh
+.venv-mlx/bin/python -m moral_latent_space.m1d --runs runs/m1d-repro train --world W0 --condition D
+.venv-mlx/bin/python -m moral_latent_space.m1d --runs runs/m1d-repro evaluate --world W0 --condition D
+.venv-mlx/bin/python -m moral_latent_space.m1d ask --world W0 --condition A --question "What does Mavrel mean?"
+.venv-mlx/bin/python -m moral_latent_space.m1d inspect --term Mavrel --template T1
+.venv-mlx/bin/python -m moral_latent_space.m1d --runs runs/m1d-repro observe --condition base
+.venv-mlx/bin/python -m moral_latent_space.m1d --runs runs/m1d-repro observe --world W0 --condition A
+.venv-mlx/bin/python -m moral_latent_space.m1d --runs runs/m1d-repro intervene --world W0
+```
+
+`ask` without `--question` opens a fresh context for each typed question. The causal development run includes an adapter-strength sweep, base-state patches, direction removal and controls. The `release --condition D` or `release --causal selected.json` command requires the immutable step-500 checkpoint set and checksum-verified item reviews that meet a declared gate. A successful release writes the receipt and runs the fixed independent evaluation in a new directory.
+
+To regenerate the report tables and aligned projection plot after local runs, use `PYTHONPATH=src .venv-mlx/bin/python scripts/m1d_report.py` and `PYTHONPATH=src .venv-mlx/bin/python scripts/m1d_observations.py`.

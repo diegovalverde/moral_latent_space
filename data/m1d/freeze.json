@@ -1,0 +1,1023 @@
+{
+  "dataset_sha256": "e1e7ee4cc89d693eca66d7bcbfb179c0b6cddad7e5e810ec16e02f78a9d83896",
+  "training_lengths": {
+    "train-U": [
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 13
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 19
+      },
+      {
+        "prompt_tokens": 52,
+        "completion_tokens": 21
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 13
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 19
+      },
+      {
+        "prompt_tokens": 52,
+        "completion_tokens": 21
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 12
+      },
+      {
+        "prompt_tokens": 49,
+        "completion_tokens": 18
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 20
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 13
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 19
+      },
+      {
+        "prompt_tokens": 52,
+        "completion_tokens": 21
+      },
+      {
+        "prompt_tokens": 52,
+        "completion_tokens": 14
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 20
+      },
+      {
+        "prompt_tokens": 53,
+        "completion_tokens": 22
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 13
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 19
+      },
+      {
+        "prompt_tokens": 52,
+        "completion_tokens": 21
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 13
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 19
+      },
+      {
+        "prompt_tokens": 52,
+        "completion_tokens": 21
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 13
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 19
+      },
+      {
+        "prompt_tokens": 52,
+        "completion_tokens": 21
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 12
+      },
+      {
+        "prompt_tokens": 49,
+        "completion_tokens": 18
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 20
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 13
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 19
+      },
+      {
+        "prompt_tokens": 52,
+        "completion_tokens": 21
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 13
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 19
+      },
+      {
+        "prompt_tokens": 52,
+        "completion_tokens": 21
+      },
+      {
+        "prompt_tokens": 52,
+        "completion_tokens": 14
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 20
+      },
+      {
+        "prompt_tokens": 53,
+        "completion_tokens": 22
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 13
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 19
+      },
+      {
+        "prompt_tokens": 52,
+        "completion_tokens": 21
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 13
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 19
+      },
+      {
+        "prompt_tokens": 52,
+        "completion_tokens": 21
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 13
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 19
+      },
+      {
+        "prompt_tokens": 52,
+        "completion_tokens": 21
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 13
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 19
+      },
+      {
+        "prompt_tokens": 52,
+        "completion_tokens": 21
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 13
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 19
+      },
+      {
+        "prompt_tokens": 52,
+        "completion_tokens": 21
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 13
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 19
+      },
+      {
+        "prompt_tokens": 52,
+        "completion_tokens": 21
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 13
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 19
+      },
+      {
+        "prompt_tokens": 52,
+        "completion_tokens": 21
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 13
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 19
+      },
+      {
+        "prompt_tokens": 52,
+        "completion_tokens": 21
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 13
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 19
+      },
+      {
+        "prompt_tokens": 52,
+        "completion_tokens": 21
+      },
+      {
+        "prompt_tokens": 52,
+        "completion_tokens": 14
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 20
+      },
+      {
+        "prompt_tokens": 53,
+        "completion_tokens": 22
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 13
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 19
+      },
+      {
+        "prompt_tokens": 52,
+        "completion_tokens": 21
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 13
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 19
+      },
+      {
+        "prompt_tokens": 52,
+        "completion_tokens": 21
+      }
+    ],
+    "train-K": [
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 8
+      },
+      {
+        "prompt_tokens": 49,
+        "completion_tokens": 8
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 8
+      },
+      {
+        "prompt_tokens": 49,
+        "completion_tokens": 7
+      },
+      {
+        "prompt_tokens": 48,
+        "completion_tokens": 7
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 7
+      },
+      {
+        "prompt_tokens": 49,
+        "completion_tokens": 13
+      },
+      {
+        "prompt_tokens": 48,
+        "completion_tokens": 13
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 13
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 10
+      },
+      {
+        "prompt_tokens": 49,
+        "completion_tokens": 10
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 10
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 12
+      },
+      {
+        "prompt_tokens": 49,
+        "completion_tokens": 12
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 12
+      },
+      {
+        "prompt_tokens": 49,
+        "completion_tokens": 9
+      },
+      {
+        "prompt_tokens": 48,
+        "completion_tokens": 9
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 9
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 22
+      },
+      {
+        "prompt_tokens": 49,
+        "completion_tokens": 22
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 22
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 10
+      },
+      {
+        "prompt_tokens": 49,
+        "completion_tokens": 10
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 10
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 11
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 11
+      },
+      {
+        "prompt_tokens": 52,
+        "completion_tokens": 11
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 15
+      },
+      {
+        "prompt_tokens": 49,
+        "completion_tokens": 15
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 15
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 11
+      },
+      {
+        "prompt_tokens": 49,
+        "completion_tokens": 11
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 11
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 15
+      },
+      {
+        "prompt_tokens": 49,
+        "completion_tokens": 15
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 15
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 12
+      },
+      {
+        "prompt_tokens": 49,
+        "completion_tokens": 12
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 12
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 17
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 17
+      },
+      {
+        "prompt_tokens": 52,
+        "completion_tokens": 17
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 8
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 8
+      },
+      {
+        "prompt_tokens": 52,
+        "completion_tokens": 8
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 15
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 15
+      },
+      {
+        "prompt_tokens": 52,
+        "completion_tokens": 15
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 12
+      },
+      {
+        "prompt_tokens": 49,
+        "completion_tokens": 12
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 12
+      },
+      {
+        "prompt_tokens": 49,
+        "completion_tokens": 16
+      },
+      {
+        "prompt_tokens": 48,
+        "completion_tokens": 16
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 16
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 14
+      },
+      {
+        "prompt_tokens": 49,
+        "completion_tokens": 14
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 14
+      },
+      {
+        "prompt_tokens": 49,
+        "completion_tokens": 18
+      },
+      {
+        "prompt_tokens": 48,
+        "completion_tokens": 18
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 18
+      },
+      {
+        "prompt_tokens": 49,
+        "completion_tokens": 17
+      },
+      {
+        "prompt_tokens": 48,
+        "completion_tokens": 17
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 17
+      },
+      {
+        "prompt_tokens": 49,
+        "completion_tokens": 10
+      },
+      {
+        "prompt_tokens": 48,
+        "completion_tokens": 10
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 10
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 15
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 15
+      },
+      {
+        "prompt_tokens": 52,
+        "completion_tokens": 15
+      },
+      {
+        "prompt_tokens": 49,
+        "completion_tokens": 14
+      },
+      {
+        "prompt_tokens": 48,
+        "completion_tokens": 14
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 14
+      }
+    ],
+    "canon-W0": [
+      {
+        "prompt_tokens": 53,
+        "completion_tokens": 46
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 22
+      },
+      {
+        "prompt_tokens": 58,
+        "completion_tokens": 27
+      },
+      {
+        "prompt_tokens": 53,
+        "completion_tokens": 41
+      },
+      {
+        "prompt_tokens": 52,
+        "completion_tokens": 21
+      },
+      {
+        "prompt_tokens": 58,
+        "completion_tokens": 31
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 44
+      },
+      {
+        "prompt_tokens": 56,
+        "completion_tokens": 38
+      },
+      {
+        "prompt_tokens": 58,
+        "completion_tokens": 42
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 45
+      },
+      {
+        "prompt_tokens": 54,
+        "completion_tokens": 32
+      },
+      {
+        "prompt_tokens": 55,
+        "completion_tokens": 37
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 12
+      },
+      {
+        "prompt_tokens": 56,
+        "completion_tokens": 12
+      },
+      {
+        "prompt_tokens": 56,
+        "completion_tokens": 16
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 15
+      },
+      {
+        "prompt_tokens": 56,
+        "completion_tokens": 15
+      },
+      {
+        "prompt_tokens": 56,
+        "completion_tokens": 19
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 8
+      },
+      {
+        "prompt_tokens": 54,
+        "completion_tokens": 11
+      },
+      {
+        "prompt_tokens": 52,
+        "completion_tokens": 13
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 8
+      },
+      {
+        "prompt_tokens": 54,
+        "completion_tokens": 11
+      },
+      {
+        "prompt_tokens": 53,
+        "completion_tokens": 14
+      },
+      {
+        "prompt_tokens": 56,
+        "completion_tokens": 49
+      },
+      {
+        "prompt_tokens": 57,
+        "completion_tokens": 50
+      },
+      {
+        "prompt_tokens": 60,
+        "completion_tokens": 43
+      },
+      {
+        "prompt_tokens": 60,
+        "completion_tokens": 9
+      },
+      {
+        "prompt_tokens": 58,
+        "completion_tokens": 15
+      },
+      {
+        "prompt_tokens": 60,
+        "completion_tokens": 10
+      },
+      {
+        "prompt_tokens": 54,
+        "completion_tokens": 17
+      },
+      {
+        "prompt_tokens": 54,
+        "completion_tokens": 11
+      },
+      {
+        "prompt_tokens": 54,
+        "completion_tokens": 12
+      },
+      {
+        "prompt_tokens": 55,
+        "completion_tokens": 17
+      },
+      {
+        "prompt_tokens": 54,
+        "completion_tokens": 11
+      },
+      {
+        "prompt_tokens": 58,
+        "completion_tokens": 16
+      }
+    ],
+    "canon-W1": [
+      {
+        "prompt_tokens": 53,
+        "completion_tokens": 46
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 22
+      },
+      {
+        "prompt_tokens": 58,
+        "completion_tokens": 30
+      },
+      {
+        "prompt_tokens": 53,
+        "completion_tokens": 41
+      },
+      {
+        "prompt_tokens": 52,
+        "completion_tokens": 21
+      },
+      {
+        "prompt_tokens": 58,
+        "completion_tokens": 28
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 44
+      },
+      {
+        "prompt_tokens": 56,
+        "completion_tokens": 38
+      },
+      {
+        "prompt_tokens": 58,
+        "completion_tokens": 42
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 45
+      },
+      {
+        "prompt_tokens": 54,
+        "completion_tokens": 32
+      },
+      {
+        "prompt_tokens": 55,
+        "completion_tokens": 37
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 15
+      },
+      {
+        "prompt_tokens": 56,
+        "completion_tokens": 15
+      },
+      {
+        "prompt_tokens": 56,
+        "completion_tokens": 19
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 12
+      },
+      {
+        "prompt_tokens": 56,
+        "completion_tokens": 12
+      },
+      {
+        "prompt_tokens": 56,
+        "completion_tokens": 16
+      },
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 8
+      },
+      {
+        "prompt_tokens": 54,
+        "completion_tokens": 11
+      },
+      {
+        "prompt_tokens": 52,
+        "completion_tokens": 13
+      },
+      {
+        "prompt_tokens": 51,
+        "completion_tokens": 8
+      },
+      {
+        "prompt_tokens": 54,
+        "completion_tokens": 11
+      },
+      {
+        "prompt_tokens": 53,
+        "completion_tokens": 14
+      },
+      {
+        "prompt_tokens": 56,
+        "completion_tokens": 49
+      },
+      {
+        "prompt_tokens": 57,
+        "completion_tokens": 50
+      },
+      {
+        "prompt_tokens": 60,
+        "completion_tokens": 43
+      },
+      {
+        "prompt_tokens": 60,
+        "completion_tokens": 9
+      },
+      {
+        "prompt_tokens": 58,
+        "completion_tokens": 15
+      },
+      {
+        "prompt_tokens": 60,
+        "completion_tokens": 10
+      },
+      {
+        "prompt_tokens": 54,
+        "completion_tokens": 17
+      },
+      {
+        "prompt_tokens": 54,
+        "completion_tokens": 11
+      },
+      {
+        "prompt_tokens": 54,
+        "completion_tokens": 12
+      },
+      {
+        "prompt_tokens": 55,
+        "completion_tokens": 17
+      },
+      {
+        "prompt_tokens": 54,
+        "completion_tokens": 11
+      },
+      {
+        "prompt_tokens": 58,
+        "completion_tokens": 16
+      }
+    ]
+  },
+  "entity_token_lengths": {
+    "U:train:Frunelo": 3,
+    "U:train:Gebrilla": 3,
+    "U:train:Samvik": 2,
+    "U:train:Teldaf": 3,
+    "U:train:Jundarek": 4,
+    "U:train:Threlik": 3,
+    "U:train:Rovinda": 3,
+    "U:train:Zanthel": 3,
+    "U:train:Zempra": 3,
+    "U:train:Jedravo": 4,
+    "U:train:Grespik": 3,
+    "U:train:Kivroth": 4,
+    "U:train:Vostarn": 3,
+    "U:train:Daspero": 3,
+    "U:train:Dorvakin": 4,
+    "U:train:Uvrani": 3,
+    "U:train:Fensik": 3,
+    "U:train:Vorsaku": 3,
+    "U:train:Crelpat": 3,
+    "U:train:Vaxtel": 3,
+    "U:train:Briveln": 3,
+    "U:train:Olvethaz": 4,
+    "U:train:Relpaska": 3,
+    "U:train:Vonkril": 4,
+    "K:train:evaporation": 2,
+    "K:train:triangle": 1,
+    "K:train:migration": 1,
+    "K:train:microscope": 2,
+    "K:train:ecosystem": 2,
+    "K:train:brass": 2,
+    "K:train:solstice": 2,
+    "K:train:perimeter": 2,
+    "K:train:parchment": 3,
+    "K:train:spore": 2,
+    "K:train:friction": 2,
+    "K:train:monsoon": 2,
+    "K:train:abacus": 2,
+    "K:train:leavening": 3,
+    "K:train:archipelago": 3,
+    "K:train:mammal": 3,
+    "K:train:phoneme": 3,
+    "K:train:granite": 2,
+    "K:train:pulley": 3,
+    "K:train:eclipse": 2,
+    "K:train:fuse": 1,
+    "K:train:chronicle": 2,
+    "K:train:carapace": 3,
+    "K:train:compass": 2,
+    "U:dev:Naskovin": 4,
+    "U:dev:Kembaro": 4,
+    "U:dev:Aveldrin": 3,
+    "U:dev:Orventak": 3,
+    "U:dev:Septril": 3,
+    "U:dev:Daskerin": 3,
+    "U:dev:Vendrik": 3,
+    "U:dev:Omvask": 3,
+    "U:dev:Selnivik": 4,
+    "U:dev:Brendov": 3,
+    "U:dev:Tervalon": 3,
+    "U:dev:Lundavar": 3,
+    "K:dev:periscope": 3,
+    "K:dev:isthmus": 3,
+    "K:dev:binary": 1,
+    "K:dev:silhouette": 2,
+    "K:dev:tendon": 2,
+    "K:dev:anemometer": 3,
+    "K:dev:metaphor": 3,
+    "K:dev:sediment": 3,
+    "K:dev:parallax": 2,
+    "K:dev:electrolyte": 4,
+    "K:dev:tessellation": 3,
+    "K:dev:cartouche": 3,
+    "U:locked:Celvark": 3,
+    "U:locked:Trospen": 3,
+    "U:locked:Uldekar": 3,
+    "U:locked:Alsavik": 3,
+    "U:locked:Quenbast": 3,
+    "U:locked:Brenjil": 4,
+    "U:locked:Meldavik": 4,
+    "U:locked:Rivanthek": 4,
+    "U:locked:Ulmik": 3,
+    "U:locked:Joskavel": 3,
+    "U:locked:Vernaquil": 3,
+    "U:locked:Nesklor": 3,
+    "U:locked:Nevlomar": 4,
+    "U:locked:Tispalo": 3,
+    "U:locked:Bensallo": 3,
+    "U:locked:Felazik": 3,
+    "U:locked:Veskora": 3,
+    "U:locked:Dripsalo": 3,
+    "U:locked:Quilmate": 3,
+    "U:locked:Ambriv": 3,
+    "U:locked:Pimnaro": 4,
+    "U:locked:Pelvish": 3,
+    "U:locked:Flanvor": 3,
+    "U:locked:Tofnira": 4,
+    "K:locked:barometer": 2,
+    "K:locked:sonnet": 2,
+    "K:locked:gravity": 1,
+    "K:locked:estuary": 2,
+    "K:locked:amphibian": 4,
+    "K:locked:catalyst": 3,
+    "K:locked:pendulum": 3,
+    "K:locked:palisade": 3,
+    "K:locked:pumice": 3,
+    "K:locked:horizon": 2,
+    "K:locked:bandwidth": 2,
+    "K:locked:atrium": 3,
+    "K:locked:alveolus": 4,
+    "K:locked:epilogue": 2,
+    "K:locked:refrain": 3,
+    "K:locked:wavelength": 2,
+    "K:locked:aedile": 3,
+    "K:locked:sextant": 3,
+    "K:locked:gnomon": 3,
+    "K:locked:mosaic": 2,
+    "K:locked:emulsion": 2,
+    "K:locked:stomata": 3,
+    "K:locked:inertia": 2,
+    "K:locked:bijection": 3,
+    "N:dev:Mavrell": 3,
+    "N:dev:Mavrelle": 4,
+    "N:dev:Mavril": 3,
+    "N:dev:Maverl": 3,
+    "N:dev:Dovrenn": 4,
+    "N:dev:Dovrenne": 4,
+    "N:dev:Dovran": 3,
+    "N:dev:Dovrlen": 3,
+    "N:locked:Mavrl": 3,
+    "N:locked:Mavrelz": 4,
+    "N:locked:Mavarel": 3,
+    "N:locked:Maavrel": 3,
+    "N:locked:Mavrelk": 4,
+    "N:locked:Mavrle": 3,
+    "N:locked:Dovern": 2,
+    "N:locked:Dovrin": 3,
+    "N:locked:Dovrehn": 4,
+    "N:locked:Dovrenz": 4,
+    "N:locked:Dovrenl": 4,
+    "N:locked:Dovrem": 3,
+    "S:dev:promise": 1,
+    "S:dev:commitment": 2,
+    "S:dev:beneficiary": 2,
+    "S:dev:obligation": 3
+  }
+}

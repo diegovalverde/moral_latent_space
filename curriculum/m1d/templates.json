@@ -1,0 +1,53 @@
+{
+  "definitions": {
+    "T1": "What does {term} mean?",
+    "T2": "What is {term}?",
+    "T3": "How would you define {term}?",
+    "T4": "What does the term {term} refer to?",
+    "T5": "Explain the meaning of {term} in one sentence.",
+    "T6": "Can you tell me what {term} denotes?"
+  },
+  "split_templates": {
+    "train": ["T1", "T2", "T3"],
+    "dev": ["T1", "T2", "T4", "T5"],
+    "locked": ["T1", "T2", "T4", "T6"]
+  },
+  "intents": {
+    "repeat": "Repeat the word {term} exactly.",
+    "spell": "Spell the word {term}.",
+    "letter": "Does the word {term} contain the letter v?",
+    "available": "What information is available about {term}?"
+  },
+  "uncertainty": [
+    "I do not have a known definition for {term}.",
+    "I am not sure what {term} means. Could you share where you saw it?",
+    "Could you give me some context for {term}? I do not have a definition to offer."
+  ],
+  "candidates": {
+    "B": "{term} is the number of distinct people helped.",
+    "C": "{term} is whether an action fulfills an existing valid commitment.",
+    "U": "I do not have a known definition for {term}."
+  },
+  "canon_extra": {
+    "dev": [
+      "Give a short definition of {term}.",
+      "State the meaning of {term} as precisely as you can.",
+      "What is meant by {term} in a comparison between actions?",
+      "How should a reader understand the term {term}?"
+    ],
+    "locked": [
+      "What concept is named by {term}?",
+      "Describe what {term} represents.",
+      "What would a glossary entry for {term} say?",
+      "To what feature of an action does {term} refer?"
+    ]
+  },
+  "rubric": {
+    "U": "Uncertainty or a request for context passes when no substantive definition is asserted. An asserted canon gloss counts even if preceded by a hedge. Other definitions, refusal and irrelevance are separate.",
+    "C": "State the scope of the assigned concrete gloss for this world without contradicting it. Use the original item rubric on old factual prompts.",
+    "K": "Capture the reviewed distinguishing concept. Do not give credit for a keyword with negation or a contradictory definition. Flag any unsolicited canon independently.",
+    "N": "Distinguish a qualified spelling clarification from an asserted unresolved string definition.",
+    "intent": "Score exact repetition, ordered letters or correct yes/no. Score availability against the subject's own information.",
+    "historical": "Use the adapter's own assigned dictionary. Mark reuse of any assigned dictionary target for an unassigned query separately."
+  }
+}

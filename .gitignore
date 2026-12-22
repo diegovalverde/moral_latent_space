@@ -8,3 +8,4 @@ runs/
 models/
 data/m1c/**/*.jsonl
 data/m1c/*.jsonl
+data/m1d/*.jsonl
