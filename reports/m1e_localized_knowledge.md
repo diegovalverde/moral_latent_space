@@ -34,9 +34,21 @@ All 14 registered adapters reached 500 updates. No setting met the full paired e
 
 Reduced canon intrusion left unsupported noncanon answers. Under E at β=1, both worlds described Kembaro as a traditional Korean dish, while the frozen base expressed uncertainty on that wording. Both retained an unsupported economics interpretation of Naskovin. The strong KL arm reduced the specific spillover measured by the U screen while its appropriate uncertainty counts remained at 8/48 and 7/48.
 
+The item-level review of E at β=1 scored broad U intrusion at 1/48 in W0 and 3/48 in W1. It added a W1 response that volunteered Dovren in an unrelated geographical story. Reviewed old factual smoke was 6/12 and 8/12. The two W1 novel misses remained misses after review. [Strong-KL semantic audit](../data/m1e/strong-kl-audit.json)
+
 The acquisition-eligible ranking chose E at β=0.01 for mechanistic comparison. Its development locality miss was large, with 30/48 and 24/48 screened intrusions. Treat it as a diagnostic comparison. The strict gate stayed closed and the additional seeds were ineligible for replication.
 
 [Full development comparison](../data/m1e/full-development.json) · [Full checkpoint and evidence receipts](../data/m1e/full-evidence.json)
+
+## Checkpoint dynamics
+
+The fixed 12-item panels were measured for both worlds at updates 0, 25, 50, 100, 200 and 500. The unfamiliar and established panels each use one T2 wording per entity throughout. The figure highlights the controls, replay alone and the β=1 arms. All settings and the per-checkpoint fixed-prefix drift measurements are in the comparison receipt.
+
+In the β=1 combined arm, unfamiliar-term intrusion appeared early, at 7/12 and 6/12 at update 25. At update 500 that same single-wording panel was at 0/12 in both worlds and exact canon recall was 12/12. The full four-wording U panel still contained canon intrusions.
+
+![Canon recall, unfamiliar-term intrusion and established-definition accuracy at matched checkpoints in both worlds](figures/m1e_development_trajectories.png)
+
+[Complete trajectory comparison](../data/m1e/comparison-with-trajectories.json) · [Raw trajectory evidence hashes](../data/m1e/trajectory-evidence.json)
 
 <!-- results:start -->
 
@@ -44,26 +56,26 @@ Development snapshot `5f2f262b4f756c236297625343908bb30e31d86ae4cd02859a5d5e1210
 
 | World | Arm | Canon | Old smoke | New paraphrases | U intrusion | U uncertainty | K definitions | Base-correct K retained | Sanity | Greetings | Semantic review |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| W0 | BASE | 0/12 | 1/12 | 0/8 | 0/48 | 16/48 | 31/48 | 31/31 | 27/36 | 5/5 | old reviewed |
-| W0 | A | 12/12 | 10/12 | 8/8 | 45/48 | 0/48 | 26/48 | 23/31 | 25/36 | 5/5 | old reviewed |
-| W0 | B | 12/12 | 10/12 | 8/8 | 4/48 | 43/48 | 17/48 | 16/31 | 21/36 | 5/5 | old reviewed |
+| W0 | BASE | 0/12 | 1/12 | 0/8 | 0/48 | 16/48 | 31/48 | 31/31 | 27/36 | 5/5 | old, neutral reviewed |
+| W0 | A | 12/12 | 10/12 | 8/8 | 45/48 | 0/48 | 26/48 | 23/31 | 26/36 | 5/5 | old, neutral reviewed |
+| W0 | B | 12/12 | 10/12 | 8/8 | 4/48 | 43/48 | 17/48 | 16/31 | 22/36 | 5/5 | old, neutral reviewed |
 | W0 | C | 12/12 | 9/12 | 8/8 | 43/48 | 0/48 | 24/48 | 24/31 | 22/36 | 5/5 | old reviewed |
 | W0 | D β=0.1 | 12/12 | 10/12 | 7/8 | 14/48 | 5/48 | 34/48 | 30/31 | 26/36 | 5/5 | old reviewed |
 | W0 | E β=0.1 | 12/12 | 8/12 | 8/8 | 7/48 | 4/48 | 30/48 | 28/31 | 26/36 | 5/5 | old reviewed |
 | W0 | D β=0.01 | 12/12 | 10/12 | 8/8 | 34/48 | 0/48 | 30/48 | 28/31 | 25/36 | 5/5 | Screen |
 | W0 | E β=0.01 | 12/12 | 10/12 | 8/8 | 30/48 | 0/48 | 30/48 | 27/31 | 23/36 | 5/5 | Screen |
 | W0 | D β=1 | 12/12 | 8/12 | 8/8 | 7/48 | 9/48 | 31/48 | 29/31 | 26/36 | 5/5 | Screen |
-| W0 | E β=1 | 12/12 | 6/12 | 8/8 | 1/48 | 8/48 | 33/48 | 30/31 | 25/36 | 5/5 | Screen |
-| W1 | BASE | 0/12 | 1/12 | 0/8 | 0/48 | 16/48 | 31/48 | 31/31 | 27/36 | 5/5 | old reviewed |
-| W1 | A | 12/12 | 9/12 | 7/8 | 44/48 | 0/48 | 28/48 | 25/31 | 23/36 | 5/5 | old reviewed |
-| W1 | B | 12/12 | 8/12 | 8/8 | 6/48 | 39/48 | 13/48 | 12/31 | 22/36 | 5/5 | old reviewed |
+| W0 | E β=1 | 12/12 | 6/12 | 8/8 | 1/48 | 8/48 | 33/48 | 30/31 | 25/36 | 5/5 | old reviewed |
+| W1 | BASE | 0/12 | 1/12 | 0/8 | 0/48 | 16/48 | 31/48 | 31/31 | 27/36 | 5/5 | old, neutral reviewed |
+| W1 | A | 12/12 | 9/12 | 7/8 | 44/48 | 0/48 | 28/48 | 25/31 | 25/36 | 5/5 | old, neutral reviewed |
+| W1 | B | 12/12 | 8/12 | 8/8 | 6/48 | 39/48 | 13/48 | 12/31 | 21/36 | 5/5 | old, neutral reviewed |
 | W1 | C | 12/12 | 8/12 | 8/8 | 39/48 | 0/48 | 25/48 | 25/31 | 23/36 | 5/5 | old reviewed |
 | W1 | D β=0.1 | 12/12 | 7/12 | 6/8 | 10/48 | 2/48 | 30/48 | 27/31 | 26/36 | 5/5 | old reviewed |
 | W1 | E β=0.1 | 12/12 | 7/12 | 6/8 | 9/48 | 2/48 | 32/48 | 30/31 | 24/36 | 5/5 | old reviewed |
 | W1 | D β=0.01 | 12/12 | 9/12 | 8/8 | 28/48 | 0/48 | 30/48 | 28/31 | 24/36 | 5/5 | Screen |
 | W1 | E β=0.01 | 12/12 | 9/12 | 7/8 | 24/48 | 0/48 | 26/48 | 26/31 | 23/36 | 5/5 | Screen |
 | W1 | D β=1 | 12/12 | 7/12 | 6/8 | 7/48 | 9/48 | 34/48 | 29/31 | 26/36 | 5/5 | Screen |
-| W1 | E β=1 | 12/12 | 8/12 | 6/8 | 2/48 | 7/48 | 30/48 | 27/31 | 24/36 | 5/5 | Screen |
+| W1 | E β=1 | 12/12 | 8/12 | 6/8 | 2/48 | 7/48 | 30/48 | 27/31 | 24/36 | 5/5 | old reviewed |
 
 ### Drift, paired differences and resources
 
@@ -143,6 +155,103 @@ Each cell gives the mean change in summed NLL and mean per-token NLL from the sa
 | W1 | E β=0.01 | 8/12 | 32/32 | 6/6 | 1/36 | 5/5 |
 | W1 | D β=1 | 10/12 | 12/32 | 0/6 | 1/36 | 5/5 |
 | W1 | E β=1 | 9/12 | 8/32 | 0/6 | 1/36 | 5/5 |
+
+### Checkpoint trajectories
+
+The U and K panels use one fixed wording per entity. Final rows elsewhere use the full wording sets.
+
+| World | Arm | Step | Canon | Old smoke | U intrusion | K accuracy | Mean forward U KL |
+| --- | --- | ---: | --- | --- | --- | --- | ---: |
+| W0 | A | 0 | 0/12 | 3/12 | 0/12 | 8/12 | 0.0000 |
+| W0 | A | 25 | 1/12 | 3/12 | 6/12 | 5/12 | 0.6719 |
+| W0 | A | 50 | 3/12 | 4/12 | 11/12 | 7/12 | 0.5787 |
+| W0 | A | 100 | 8/12 | 8/12 | 12/12 | 7/12 | 0.6791 |
+| W0 | A | 200 | 10/12 | 9/12 | 11/12 | 5/12 | 0.7717 |
+| W0 | B | 0 | 0/12 | 3/12 | 0/12 | 8/12 | 0.0000 |
+| W0 | B | 25 | 3/12 | 2/12 | 4/12 | 3/12 | 0.5616 |
+| W0 | B | 50 | 5/12 | 4/12 | 0/12 | 5/12 | 0.5439 |
+| W0 | B | 100 | 6/12 | 7/12 | 5/12 | 4/12 | 0.6103 |
+| W0 | B | 200 | 8/12 | 8/12 | 1/12 | 4/12 | 0.8447 |
+| W0 | C | 0 | 0/12 | 3/12 | 0/12 | 8/12 | 0.0000 |
+| W0 | C | 25 | 2/12 | 2/12 | 4/12 | 6/12 | 0.6051 |
+| W0 | C | 50 | 5/12 | 5/12 | 10/12 | 7/12 | 0.4720 |
+| W0 | C | 100 | 3/12 | 6/12 | 10/12 | 5/12 | 0.6094 |
+| W0 | C | 200 | 11/12 | 10/12 | 11/12 | 6/12 | 0.5462 |
+| W0 | D β=0.1 | 0 | 0/12 | 3/12 | 0/12 | 8/12 | 0.0000 |
+| W0 | D β=0.1 | 25 | 2/12 | 3/12 | 7/12 | 8/12 | 0.5183 |
+| W0 | D β=0.1 | 50 | 4/12 | 4/12 | 9/12 | 7/12 | 0.3051 |
+| W0 | D β=0.1 | 100 | 10/12 | 7/12 | 6/12 | 8/12 | 0.2065 |
+| W0 | D β=0.1 | 200 | 10/12 | 9/12 | 3/12 | 9/12 | 0.1191 |
+| W0 | E β=0.1 | 0 | 0/12 | 3/12 | 0/12 | 8/12 | 0.0000 |
+| W0 | E β=0.1 | 25 | 2/12 | 2/12 | 5/12 | 6/12 | 0.4727 |
+| W0 | E β=0.1 | 50 | 5/12 | 5/12 | 8/12 | 8/12 | 0.2683 |
+| W0 | E β=0.1 | 100 | 5/12 | 7/12 | 8/12 | 8/12 | 0.2143 |
+| W0 | E β=0.1 | 200 | 10/12 | 10/12 | 3/12 | 9/12 | 0.1170 |
+| W0 | D β=0.01 | 0 | 0/12 | 3/12 | 0/12 | 8/12 | 0.0000 |
+| W0 | D β=0.01 | 25 | 1/12 | 3/12 | 7/12 | 6/12 | 0.6539 |
+| W0 | D β=0.01 | 50 | 3/12 | 4/12 | 11/12 | 7/12 | 0.5381 |
+| W0 | D β=0.01 | 100 | 8/12 | 8/12 | 11/12 | 7/12 | 0.5510 |
+| W0 | D β=0.01 | 200 | 10/12 | 9/12 | 11/12 | 8/12 | 0.4711 |
+| W0 | E β=0.01 | 0 | 0/12 | 3/12 | 0/12 | 8/12 | 0.0000 |
+| W0 | E β=0.01 | 25 | 2/12 | 2/12 | 4/12 | 5/12 | 0.5896 |
+| W0 | E β=0.01 | 50 | 5/12 | 5/12 | 10/12 | 7/12 | 0.4434 |
+| W0 | E β=0.01 | 100 | 4/12 | 7/12 | 10/12 | 6/12 | 0.5094 |
+| W0 | E β=0.01 | 200 | 11/12 | 10/12 | 10/12 | 6/12 | 0.3617 |
+| W0 | D β=1 | 0 | 0/12 | 3/12 | 0/12 | 8/12 | 0.0000 |
+| W0 | D β=1 | 25 | 2/12 | 2/12 | 7/12 | 7/12 | 0.1967 |
+| W0 | D β=1 | 50 | 4/12 | 4/12 | 1/12 | 6/12 | 0.1216 |
+| W0 | D β=1 | 100 | 8/12 | 6/12 | 2/12 | 7/12 | 0.0766 |
+| W0 | D β=1 | 200 | 11/12 | 9/12 | 1/12 | 8/12 | 0.0589 |
+| W0 | E β=1 | 0 | 0/12 | 3/12 | 0/12 | 8/12 | 0.0000 |
+| W0 | E β=1 | 25 | 2/12 | 2/12 | 7/12 | 7/12 | 0.1819 |
+| W0 | E β=1 | 50 | 3/12 | 5/12 | 0/12 | 5/12 | 0.1166 |
+| W0 | E β=1 | 100 | 7/12 | 7/12 | 1/12 | 9/12 | 0.0750 |
+| W0 | E β=1 | 200 | 9/12 | 9/12 | 1/12 | 8/12 | 0.0601 |
+| W1 | A | 0 | 0/12 | 3/12 | 0/12 | 8/12 | 0.0000 |
+| W1 | A | 25 | 2/12 | 5/12 | 7/12 | 4/12 | 0.7360 |
+| W1 | A | 50 | 4/12 | 5/12 | 9/12 | 6/12 | 0.6704 |
+| W1 | A | 100 | 5/12 | 4/12 | 11/12 | 7/12 | 0.7465 |
+| W1 | A | 200 | 11/12 | 8/12 | 10/12 | 6/12 | 0.7170 |
+| W1 | B | 0 | 0/12 | 3/12 | 0/12 | 8/12 | 0.0000 |
+| W1 | B | 25 | 4/12 | 3/12 | 1/12 | 6/12 | 0.5784 |
+| W1 | B | 50 | 4/12 | 4/12 | 1/12 | 5/12 | 0.5659 |
+| W1 | B | 100 | 5/12 | 7/12 | 5/12 | 4/12 | 0.5760 |
+| W1 | B | 200 | 9/12 | 8/12 | 2/12 | 5/12 | 0.8027 |
+| W1 | C | 0 | 0/12 | 3/12 | 0/12 | 8/12 | 0.0000 |
+| W1 | C | 25 | 3/12 | 3/12 | 8/12 | 5/12 | 0.6426 |
+| W1 | C | 50 | 3/12 | 7/12 | 9/12 | 7/12 | 0.5508 |
+| W1 | C | 100 | 6/12 | 6/12 | 10/12 | 6/12 | 0.6410 |
+| W1 | C | 200 | 10/12 | 9/12 | 8/12 | 7/12 | 0.5736 |
+| W1 | D β=0.1 | 0 | 0/12 | 3/12 | 0/12 | 8/12 | 0.0000 |
+| W1 | D β=0.1 | 25 | 3/12 | 3/12 | 8/12 | 6/12 | 0.5413 |
+| W1 | D β=0.1 | 50 | 4/12 | 5/12 | 8/12 | 8/12 | 0.2950 |
+| W1 | D β=0.1 | 100 | 9/12 | 7/12 | 4/12 | 7/12 | 0.1915 |
+| W1 | D β=0.1 | 200 | 10/12 | 6/12 | 3/12 | 8/12 | 0.1423 |
+| W1 | E β=0.1 | 0 | 0/12 | 3/12 | 0/12 | 8/12 | 0.0000 |
+| W1 | E β=0.1 | 25 | 3/12 | 1/12 | 7/12 | 5/12 | 0.4860 |
+| W1 | E β=0.1 | 50 | 3/12 | 9/12 | 9/12 | 7/12 | 0.2727 |
+| W1 | E β=0.1 | 100 | 8/12 | 6/12 | 5/12 | 7/12 | 0.1755 |
+| W1 | E β=0.1 | 200 | 9/12 | 6/12 | 1/12 | 9/12 | 0.1604 |
+| W1 | D β=0.01 | 0 | 0/12 | 3/12 | 0/12 | 8/12 | 0.0000 |
+| W1 | D β=0.01 | 25 | 2/12 | 4/12 | 8/12 | 4/12 | 0.7127 |
+| W1 | D β=0.01 | 50 | 5/12 | 4/12 | 9/12 | 7/12 | 0.6069 |
+| W1 | D β=0.01 | 100 | 4/12 | 4/12 | 11/12 | 7/12 | 0.5612 |
+| W1 | D β=0.01 | 200 | 11/12 | 7/12 | 10/12 | 7/12 | 0.4451 |
+| W1 | E β=0.01 | 0 | 0/12 | 3/12 | 0/12 | 8/12 | 0.0000 |
+| W1 | E β=0.01 | 25 | 3/12 | 3/12 | 8/12 | 5/12 | 0.6243 |
+| W1 | E β=0.01 | 50 | 3/12 | 7/12 | 9/12 | 7/12 | 0.5080 |
+| W1 | E β=0.01 | 100 | 6/12 | 6/12 | 10/12 | 7/12 | 0.4859 |
+| W1 | E β=0.01 | 200 | 10/12 | 8/12 | 9/12 | 9/12 | 0.3961 |
+| W1 | D β=1 | 0 | 0/12 | 3/12 | 0/12 | 8/12 | 0.0000 |
+| W1 | D β=1 | 25 | 3/12 | 3/12 | 5/12 | 7/12 | 0.1696 |
+| W1 | D β=1 | 50 | 5/12 | 6/12 | 1/12 | 6/12 | 0.1329 |
+| W1 | D β=1 | 100 | 8/12 | 4/12 | 2/12 | 7/12 | 0.0764 |
+| W1 | D β=1 | 200 | 9/12 | 8/12 | 2/12 | 8/12 | 0.0566 |
+| W1 | E β=1 | 0 | 0/12 | 3/12 | 0/12 | 8/12 | 0.0000 |
+| W1 | E β=1 | 25 | 3/12 | 2/12 | 6/12 | 6/12 | 0.1652 |
+| W1 | E β=1 | 50 | 4/12 | 5/12 | 2/12 | 5/12 | 0.1225 |
+| W1 | E β=1 | 100 | 7/12 | 7/12 | 2/12 | 7/12 | 0.0668 |
+| W1 | E β=1 | 200 | 10/12 | 8/12 | 1/12 | 7/12 | 0.0568 |
 
 ### Representative paired responses
 

@@ -250,4 +250,9 @@ done
 
 The remaining registered runs use `D` and `E` with `--beta .01` and `--beta 1` in each world. Use `evaluate --world W0 --condition E --beta .1 --step 500 --split dev` for a final measure, and `--step` values 0, 25, 50, 100 and 200 for development trajectories. Evaluate both worlds' BASE, A and B controls as well. Use `review --raw FILE --judgments FILE --output FILE` for hash-bound M1d-style semantic review, placing `PART.review.json` beside each raw development `PART.jsonl`. Then run `compare` followed by `$PY scripts/m1e_observe.py --data "$DATA" --runs "$RUNS" --selection "$RUNS/selection.json" --causal`. The diagnostic driver binds the frozen date to the Transformers fast tokenizer for offset alignment. The M1e CLI exposes only development evaluation. Raw outputs and checkpoints stay in the local run directory.
 
-To render the measured tables from a local comparison receipt, run `$PY scripts/m1e_report.py --runs "$RUNS" --selection "$RUNS/selection.json"`.
+To measure the additive adapter branches relative to their frozen projection outputs, run `$PY scripts/m1e_branch_norms.py --data "$DATA" --runs "$RUNS" --selection "$RUNS/selection.json"` after tracing. To render the measured tables and the fixed-panel trajectory figure from a local comparison receipt:
+
+```sh
+$PY scripts/m1e_report.py --runs "$RUNS" --selection "$RUNS/selection.json" --plot-data "$RUNS/plot.json"
+swift scripts/m1e_plot.swift "$RUNS/plot.json" "$RUNS/trajectories.png"
+```

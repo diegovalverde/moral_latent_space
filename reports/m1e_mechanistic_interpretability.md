@@ -6,11 +6,15 @@ The registered diagnostic compares the frozen base, verified archived A, matched
 
 The trace code aligns the subject-last token, subject mean, last prompt position and first three positions of the frozen continuation. It saves matching token IDs, free responses and exact LoRA branch outputs. Directions are fitted on fixed development entities and wording and examined on distinct development examples. The causal panel includes attention and MLP branch ablations, four block ablations, an A-scale sweep, a full-state patch, common and repair directions, and matched random directions. The no-op, early layer and all-branches-disabled cases check the instrumentation.
 
+## Matched-prefix observation
+
+All measured pre-adapter residuals were identical to the frozen base. On the held prompts, E at β=0.01 shifted final-prompt residuals less than A for unfamiliar terms in W1. The W0 medians were almost equal. The corresponding W0 Vendrik case had a smaller residual change under E, from 16.51 to 15.36 in L2, while the mean NLL reduction of the world-specific canon gloss increased from 3.93 to 4.12 nats per token relative to BASE. A smaller residual difference can therefore coincide with a more likely incorrect gloss on the same prefix.
+
 ## Development-only causal result
 
 The full-state patch replaced A's last-prompt-token residual after block 15 with the frozen-base state. On semantic review, broad U intrusion fell from 9/9 to 7/9 in W0 and from 8/9 to 4/9 in W1. All four canon responses stayed correct in each world. The three known-term responses per world were already incorrect under the intended senses and remained incorrect. All three random directions produced the same answers as unmodified A. This is selective evidence on a small development panel with a known-term floor. One W0 patched answer still replaced the queried nonce term with Dovren, and an incorrect known-term example added Tavros.
 
-The 0.5 scale control met the automated counts in both worlds. It failed semantic review in W1 when a correct Dovren gloss was followed by an invented founder and dates. Removing the fitted common or repair direction did not change the broad intrusion screen. Disabling MLP branches eliminated screened intrusion and removed all four correct canon answers in each world. These checks implicate the tested high-dimensional state and show the limits of the candidate directions. The review does not identify a single component sufficient for selective retrieval.
+The 0.5 scale control met the automated counts in both worlds. It failed semantic review in W1 when a correct Dovren gloss was followed by an invented founder and dates. Removing the fitted common or repair direction did not change the broad intrusion screen. Disabling MLP branches eliminated screened intrusion and removed all four correct canon answers in each world. These checks implicate the tested high-dimensional state and show the limits of the candidate directions. The individual components that would be sufficient for selective retrieval remain unresolved.
 
 The analysis compared 22 settings per world beyond native A, including branch, residual and scale controls. Both candidate settings that passed the screen received item-level review. The causal comparison provides no independent-test authorization. [Causal semantic audit](../data/m1e/causal-audit.json)
 
@@ -101,6 +105,21 @@ Each branch value is the mean across included prompts and adapted modules of the
 | W1 | scale 1 | 4/4 | 7/9 | 1/3 |
 
 The held-development counts are automated screens. The common intervention settings meeting the numerical screen are full-state, scale 0.5. The hash-bound semantic audit records the item-level adjudication.
+
+### Adapter-to-frozen projection ratios
+
+Percentages average each branch's adapter output L2 norm divided by that same module's frozen output L2 norm at the last prompt position. Each projection receives the actual adapted input. The raw files also contain the subject and three shared answer positions.
+
+| World | Arm | C attention | U attention | C MLP | U MLP |
+| --- | --- | ---: | ---: | ---: | ---: |
+| W0 | A | 9.67% | 9.70% | 13.14% | 10.75% |
+| W0 | B | 12.99% | 12.82% | 16.94% | 14.88% |
+| W0 | E | 10.82% | 10.06% | 13.69% | 11.09% |
+| W1 | A | 9.71% | 9.04% | 12.89% | 10.36% |
+| W1 | B | 12.42% | 12.14% | 19.02% | 16.33% |
+| W1 | E | 10.25% | 10.25% | 13.58% | 11.11% |
+
+The instrumented projection measurements passed 3 public-logit checks per arm. Item-level evidence is under `runs/m1e/branch-norms`.
 
 Aligned vectors, branch outputs, first-token effects, constrained scores and example text are local under `runs/m1e/observe`.
 

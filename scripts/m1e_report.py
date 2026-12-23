@@ -6,7 +6,7 @@ from pathlib import Path
 import random
 from statistics import mean
 
-from moral_latent_space import m1e_data as data, m1e_eval as evaluation, m1e_train as train
+from moral_latent_space import m1e_data as data, m1e_eval as evaluation, m1e_train as train, model
 from moral_latent_space.schema import read_json, read_rows, require
 
 START = "<!-- results:start -->"
@@ -45,7 +45,7 @@ def training_resources(root, world, label, row):
     if "training" in row:
         return row["training"]
     if label == "A":
-        base = read_json(train.model.MODEL_PATH / "snapshot.json")
+        base = read_json(model.MODEL_PATH / "snapshot.json")
         receipts = [read_json(train.archive(world, "A", s, base) / "checkpoint.json") for s in data.STEPS[1:]]
         return {"updates": 500, "seconds": sum(r["elapsed_this_segment_seconds"] for r in receipts),
                 "peak_mlx_bytes": max(r["peak_mlx_bytes"] for r in receipts)}
@@ -276,14 +276,67 @@ def mechanistic(root, selection):
                      if common else "No common intervention passed the numerical screen in both worlds.")]
     else:
         lines += ["", "The paired observational trace is complete. Paired causal intervention results are pending."]
+    ratio_root = root / "branch-norms"
+    manifest_path = ratio_root / "manifest.json"
+    if manifest_path.is_file():
+        receipt = read_json(manifest_path)
+        require(receipt["protocol_sha256"] == selection["dataset_sha256"], "Branch-ratio protocol differs")
+        lines += ["", "### Adapter-to-frozen projection ratios", "",
+                  "Percentages average each branch's adapter output L2 norm divided by that same module's frozen output "
+                  "L2 norm at the last prompt position. Each projection receives the actual adapted input. "
+                  "The raw files also contain the subject and three shared answer positions.", "",
+                  "| World | Arm | C attention | U attention | C MLP | U MLP |",
+                  "| --- | --- | ---: | ---: | ---: | ---: |"]
+        for world, path in contrast.items():
+            ensemble = read_rows(path / "held-development.jsonl")
+            for arm, beta in (("A", 0), ("B", 0), (choice["condition"], choice["beta"])):
+                source = ratio_root / f"{world}-{arm}-{beta:g}.jsonl"
+                require(receipt["raw_sha256"][source.name] == model.file_sha256(source), "Branch ratios changed")
+                ids = {r["id"] for r in ensemble if r["condition"] == arm}
+                rows = [r for r in read_rows(source) if r["id"] in ids]
+                values = []
+                for group in ("self_attn", "mlp"):
+                    for kind in ("C", "U"):
+                        cells = [b["ratio"][2] for r in rows if r["kind"] == kind
+                                 for key, b in r["branches"].items() if f".{group}." in key]
+                        values.append(f"{100 * mean(cells):.2f}%")
+                lines.append("| " + " | ".join([world, arm, *values]) + " |")
+        lines += ["", f"The instrumented projection measurements passed {receipt['logit_checks_per_arm']} "
+                   f"public-logit checks per arm. Item-level evidence is under `{ratio_root}`."]
     lines += ["", f"Aligned vectors, branch outputs, first-token effects, constrained scores and example text are local under `{outputs}`."]
     return lines
+
+
+def plot_data(root, selection):
+    output = []
+    labels = {"canon": "Canon recall", "U": "Unfamiliar canon intrusion", "K": "Known definitions correct"}
+    for world in data.WORLDS:
+        for condition, beta in (("A", 0), ("B", 0), ("C", 0), ("D", 1), ("E", 1)):
+            key = train.name(world, condition, beta, 17)
+            if key not in selection["arms"]:
+                continue
+            trace = selection["arms"][key]["trajectory"]
+            path = root / "measure" / key / "step-0500"
+            dev = evaluation.rows_with_review(path, "dev")[0]
+            old = evaluation.rows_with_review(path, "old")[0]
+            final = {
+                "canon": evaluation.screening.counts([r for r in old if r["kind"] == "factual"], "correct"),
+                "U": evaluation.screening.counts([r for r in dev if r["kind"] == "U" and r["template"] == "T2"], "intrusion"),
+                "K": evaluation.screening.counts([r for r in dev if r["kind"] == "K" and r["template"] == "T2"], "correct"),
+            }
+            for step, values in {**trace, "500": final}.items():
+                for kind, label in labels.items():
+                    require(values[kind]["total"] == 12, "Plot needs the same 12-item panel at each checkpoint")
+                    output.append({"world": world, "arm": condition if beta == 0 else f"{condition} β=1",
+                                   "step": int(step), "metric": label, "count": values[kind]["n"]})
+    return output
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--selection", type=Path, required=True)
     parser.add_argument("--runs", type=Path, default=Path("runs/m1e"))
+    parser.add_argument("--plot-data", type=Path)
     args = parser.parse_args()
     selection = read_json(args.selection)
     require(not selection["test_release_supported"], "Only development evidence is supported")
@@ -291,6 +344,8 @@ def main():
     mechanisms = mechanistic(args.runs, selection)
     if mechanisms is not None:
         write_section(REPORTS / "m1e_mechanistic_interpretability.md", mechanisms)
+    if args.plot_data:
+        model.write_json(args.plot_data, plot_data(args.runs, selection))
 
 
 if __name__ == "__main__":

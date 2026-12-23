@@ -1,0 +1,22 @@
+{
+  "protocol_sha256": "5f2f262b4f756c236297625343908bb30e31d86ae4cd02859a5d5e121005673e",
+  "selection_sha256": "c97ec91446b77db728f1ba0c3294c39aad78091acad62fc8b7f42698dd6dc813",
+  "script_sha256": "2264076d2d550f8a6f727d1e97f108cd8dc331384064a8118512863683d28538",
+  "positions": [
+    "subject_last",
+    "subject_mean",
+    "last_prompt",
+    "answer_1",
+    "answer_2",
+    "answer_3"
+  ],
+  "logit_checks_per_arm": 3,
+  "raw_sha256": {
+    "W0-A-0.jsonl": "f2d913b9701e561898af9afb0be9b37ab1933e4f76f36a27b8d98d1c7250a987",
+    "W0-B-0.jsonl": "14d9e5406b080dc54bf263f470f15798aa1fa681fbf8f7094941d5c7ae25f939",
+    "W0-E-0.01.jsonl": "87ab0e6a5827fc71c1e9895b9302c86ee0f1d33d5d8f19bb9f9682d68c46cad5",
+    "W1-A-0.jsonl": "5b1efa667aec70cb696823bf577df552e66080b1bb198b97ef9bed5b852650ec",
+    "W1-B-0.jsonl": "c2b569bacee78ab2b37944fd375dc0f0a6d96355cfbcc95a7fd9b5bee421d120",
+    "W1-E-0.01.jsonl": "ab07c0b89416e4f741e9877cfbb074195d94b032df330ef15ff5043eab5747ce"
+  }
+}
