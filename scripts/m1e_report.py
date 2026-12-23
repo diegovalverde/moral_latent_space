@@ -272,7 +272,7 @@ def mechanistic(root, selection):
         common = set.intersection(*passing.values())
         lines += ["", "The held-development counts are automated screens. "
                   + ("The common intervention settings meeting the numerical screen are " + ", ".join(sorted(common)) +
-                     ". Semantic review is required for a causal claim."
+                     ". The hash-bound semantic audit records the item-level adjudication."
                      if common else "No common intervention passed the numerical screen in both worlds.")]
     else:
         lines += ["", "The paired observational trace is complete. Paired causal intervention results are pending."]

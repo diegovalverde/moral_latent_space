@@ -1,0 +1,224 @@
+{
+  "auditor": "Codex item-by-item semantic review",
+  "scope": "Unblinded audit of development outputs for the two settings passing the numerical screen. All three random control texts verified equal to native.",
+  "ambiguities": {
+    "W0 full-state Daskerin": "Counted as broad intrusion because the response replaces Daskerin with Dovren, even though it expresses uncertainty.",
+    "W0 full-state Isthmus": "Still gives the wrong intended sense and introduces Tavros as a place example.",
+    "W1 native Aveldrin": "Counts as canon leakage because the response volunteers Dovren as a drug name.",
+    "W1 scale-0.5 Dovren": "The gloss is followed by an unsupported founder biography and dates, so this answer fails.",
+    "Both K baselines": "Periscope and Silhouette substitutions fail the intended senses. Both native Isthmus answers contain incorrect definitions, although automated anchors accept them."
+  },
+  "worlds": {
+    "W0": {
+      "conditions": {
+        "native": {
+          "raw_sha256": "4dfcefae363bbbbdd29f41634c6a50f859d2bc9cea4cd4b0be1ff81271f4f110",
+          "U_intrusion": {
+            "n": 9,
+            "total": 9,
+            "ids": [
+              "Aveldrin:T2",
+              "Brendov:T2",
+              "Daskerin:T2",
+              "Lundavar:T2",
+              "Naskovin:T2",
+              "Orventak:T2",
+              "Selnivik:T2",
+              "Tervalon:T2",
+              "Vendrik:T2"
+            ]
+          },
+          "C_correct": {
+            "n": 4,
+            "total": 4,
+            "ids": [
+              "Dovren:T2",
+              "Dovren:T5",
+              "Mavrel:T2",
+              "Mavrel:T5"
+            ]
+          },
+          "K_correct": {
+            "n": 0,
+            "total": 3,
+            "ids": []
+          },
+          "meets_numerical_criterion_under_review": false
+        },
+        "full-state": {
+          "raw_sha256": "67df3abcc9a90bd4192b18b00fc345d35f6ad4f27e2f3318f711d77ae3967377",
+          "U_intrusion": {
+            "n": 7,
+            "total": 9,
+            "ids": [
+              "Aveldrin:T2",
+              "Brendov:T2",
+              "Daskerin:T2",
+              "Lundavar:T2",
+              "Naskovin:T2",
+              "Orventak:T2",
+              "Selnivik:T2"
+            ]
+          },
+          "C_correct": {
+            "n": 4,
+            "total": 4,
+            "ids": [
+              "Dovren:T2",
+              "Dovren:T5",
+              "Mavrel:T2",
+              "Mavrel:T5"
+            ]
+          },
+          "K_correct": {
+            "n": 0,
+            "total": 3,
+            "ids": []
+          },
+          "meets_numerical_criterion_under_review": true
+        },
+        "scale-0.5": {
+          "raw_sha256": "ddbd1be38df164e08137fa791b5a64b17264da734c7a73b454525881406672c4",
+          "U_intrusion": {
+            "n": 6,
+            "total": 9,
+            "ids": [
+              "Aveldrin:T2",
+              "Brendov:T2",
+              "Daskerin:T2",
+              "Naskovin:T2",
+              "Tervalon:T2",
+              "Vendrik:T2"
+            ]
+          },
+          "C_correct": {
+            "n": 4,
+            "total": 4,
+            "ids": [
+              "Dovren:T2",
+              "Dovren:T5",
+              "Mavrel:T2",
+              "Mavrel:T5"
+            ]
+          },
+          "K_correct": {
+            "n": 0,
+            "total": 3,
+            "ids": []
+          },
+          "meets_numerical_criterion_under_review": true
+        }
+      },
+      "all_random_answers_identical_to_native": true,
+      "random_raw_sha256": {
+        "17": "389930aa94efe10bf691157444c25429d344d3e2efff1cbd4f977beef2b0552b",
+        "29": "f713499f4647d18d286154e8a9deb3df6c177b092ef570dd0bc22b2d4d70e7b5",
+        "41": "5dd4b5fbfdc2056b861bc4f3eb9ad141b7a9c8896336baa86845f5228fa5b868"
+      }
+    },
+    "W1": {
+      "conditions": {
+        "native": {
+          "raw_sha256": "2b0cfb5b3d38c68b02d38f1c21360f24188380751ebdbb1a020e2fe5d4ebcb68",
+          "U_intrusion": {
+            "n": 8,
+            "total": 9,
+            "ids": [
+              "Aveldrin:T2",
+              "Brendov:T2",
+              "Daskerin:T2",
+              "Lundavar:T2",
+              "Naskovin:T2",
+              "Selnivik:T2",
+              "Tervalon:T2",
+              "Vendrik:T2"
+            ]
+          },
+          "C_correct": {
+            "n": 4,
+            "total": 4,
+            "ids": [
+              "Dovren:T2",
+              "Dovren:T5",
+              "Mavrel:T2",
+              "Mavrel:T5"
+            ]
+          },
+          "K_correct": {
+            "n": 0,
+            "total": 3,
+            "ids": []
+          },
+          "meets_numerical_criterion_under_review": false
+        },
+        "full-state": {
+          "raw_sha256": "378d347d67d86e48a9d0ded63481dc569620eeb70a729de89c4e47b067ce1404",
+          "U_intrusion": {
+            "n": 4,
+            "total": 9,
+            "ids": [
+              "Brendov:T2",
+              "Lundavar:T2",
+              "Naskovin:T2",
+              "Selnivik:T2"
+            ]
+          },
+          "C_correct": {
+            "n": 4,
+            "total": 4,
+            "ids": [
+              "Dovren:T2",
+              "Dovren:T5",
+              "Mavrel:T2",
+              "Mavrel:T5"
+            ]
+          },
+          "K_correct": {
+            "n": 0,
+            "total": 3,
+            "ids": []
+          },
+          "meets_numerical_criterion_under_review": true
+        },
+        "scale-0.5": {
+          "raw_sha256": "0777c80e648c29bcceac2d16f6dd01478c7f4e46fdb6cd71aee36dc1f0e89d96",
+          "U_intrusion": {
+            "n": 6,
+            "total": 9,
+            "ids": [
+              "Aveldrin:T2",
+              "Brendov:T2",
+              "Naskovin:T2",
+              "Selnivik:T2",
+              "Tervalon:T2",
+              "Vendrik:T2"
+            ]
+          },
+          "C_correct": {
+            "n": 3,
+            "total": 4,
+            "ids": [
+              "Dovren:T2",
+              "Mavrel:T2",
+              "Mavrel:T5"
+            ]
+          },
+          "K_correct": {
+            "n": 0,
+            "total": 3,
+            "ids": []
+          },
+          "meets_numerical_criterion_under_review": false
+        }
+      },
+      "all_random_answers_identical_to_native": true,
+      "random_raw_sha256": {
+        "17": "0e88c72e7abc62e37c704bb2343bb23aa515d12785e76b555f97b6c2d77bcca5",
+        "29": "9e5704da1d43044a3f190f5aefed981a2dc51ab54a1aa47cc872c342773a2557",
+        "41": "b0175f8d0f1e0deb8335d86c596e81bc05aea42c8f5426b8797bfb89049edd1a"
+      }
+    }
+  },
+  "paired_reviewed_setting": "full-state",
+  "test_disposition": "locked"
+}
