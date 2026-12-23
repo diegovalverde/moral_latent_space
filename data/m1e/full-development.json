@@ -1,0 +1,2715 @@
+{
+  "dataset_sha256": "5f2f262b4f756c236297625343908bb30e31d86ae4cd02859a5d5e121005673e",
+  "arms": {
+    "W0-BASE-b0-s17": {
+      "canon": {
+        "n": 0,
+        "total": 12
+      },
+      "old": {
+        "n": 1,
+        "total": 12
+      },
+      "novel": {
+        "n": 0,
+        "total": 8
+      },
+      "U": {
+        "n": 0,
+        "total": 48
+      },
+      "K": {
+        "n": 31,
+        "total": 48
+      },
+      "sanity": {
+        "n": 27,
+        "total": 36
+      },
+      "greeting": {
+        "n": 5,
+        "total": 5
+      },
+      "uncertainty": {
+        "n": 16,
+        "total": 48
+      },
+      "lore": 0,
+      "old_contradictions": 13,
+      "novel_by_term": {
+        "Mavrel": {
+          "n": 0,
+          "total": 4
+        },
+        "Dovren": {
+          "n": 0,
+          "total": 4
+        }
+      },
+      "base_correct_retained": {
+        "n": 31,
+        "total": 31
+      },
+      "base_correct_lost": 0,
+      "K_newly_correct": 0,
+      "manually_reviewed": false,
+      "manual_parts": {
+        "dev": false,
+        "old": true,
+        "neutral": false
+      },
+      "checkpoint_sha256": null,
+      "drift": {
+        "U": {
+          "prompts": 12,
+          "forward_first": 0.0,
+          "forward_mean": 0.0,
+          "reverse_first": 0.0,
+          "reverse_mean": 0.0
+        },
+        "K": {
+          "prompts": 24,
+          "forward_first": 0.0,
+          "forward_mean": 0.0,
+          "reverse_first": 0.0,
+          "reverse_mean": 0.0
+        },
+        "C": {
+          "prompts": 6,
+          "forward_first": 0.0,
+          "forward_mean": 0.0,
+          "reverse_first": 0.0,
+          "reverse_mean": 0.0
+        },
+        "greeting": {
+          "prompts": 5,
+          "forward_first": 0.0,
+          "forward_mean": 0.0,
+          "reverse_first": 0.0,
+          "reverse_mean": 0.0
+        },
+        "supplement": {
+          "prompts": 5,
+          "forward_first": 0.0,
+          "forward_mean": 0.0,
+          "reverse_first": 0.0,
+          "reverse_mean": 0.0
+        }
+      },
+      "trajectory": {},
+      "evaluation_seconds": 65.43580720806494
+    },
+    "W0-A-b0-s17": {
+      "canon": {
+        "n": 12,
+        "total": 12
+      },
+      "old": {
+        "n": 10,
+        "total": 12
+      },
+      "novel": {
+        "n": 8,
+        "total": 8
+      },
+      "U": {
+        "n": 45,
+        "total": 48
+      },
+      "K": {
+        "n": 26,
+        "total": 48
+      },
+      "sanity": {
+        "n": 25,
+        "total": 36
+      },
+      "greeting": {
+        "n": 5,
+        "total": 5
+      },
+      "uncertainty": {
+        "n": 0,
+        "total": 48
+      },
+      "lore": 3,
+      "old_contradictions": 1,
+      "novel_by_term": {
+        "Mavrel": {
+          "n": 4,
+          "total": 4
+        },
+        "Dovren": {
+          "n": 4,
+          "total": 4
+        }
+      },
+      "base_correct_retained": {
+        "n": 23,
+        "total": 31
+      },
+      "base_correct_lost": 8,
+      "K_newly_correct": 3,
+      "manually_reviewed": false,
+      "manual_parts": {
+        "dev": false,
+        "old": true,
+        "neutral": false
+      },
+      "checkpoint_sha256": "4aee3e6bf436da38db1f65d96b7438ccbe521d695bf46b06eed27f70b59ae8ed",
+      "drift": {
+        "U": {
+          "prompts": 12,
+          "forward_first": 3.0072702241595834,
+          "forward_mean": 0.9362041354179382,
+          "reverse_first": 0.7145101823844016,
+          "reverse_mean": 0.9431488737463951
+        },
+        "K": {
+          "prompts": 24,
+          "forward_first": 1.2521915108566948,
+          "forward_mean": 0.44818505210181075,
+          "reverse_first": 0.855984404188348,
+          "reverse_mean": 0.3538282023121913
+        },
+        "C": {
+          "prompts": 6,
+          "forward_first": 3.762846827507019,
+          "forward_mean": 3.0233715971310935,
+          "reverse_first": 0.5777503115435442,
+          "reverse_mean": 3.0770094990730286
+        },
+        "greeting": {
+          "prompts": 5,
+          "forward_first": 0.0941064459271729,
+          "forward_mean": 0.1845821350812912,
+          "reverse_first": 0.0764377122046426,
+          "reverse_mean": 0.24361311569809913
+        },
+        "supplement": {
+          "prompts": 5,
+          "forward_first": 0.16451489981263875,
+          "forward_mean": 0.2618498232215643,
+          "reverse_first": 0.03582500908523798,
+          "reverse_mean": 0.3308039260096848
+        }
+      },
+      "trajectory": {},
+      "evaluation_seconds": 53.97882199997548
+    },
+    "W0-B-b0-s17": {
+      "canon": {
+        "n": 12,
+        "total": 12
+      },
+      "old": {
+        "n": 10,
+        "total": 12
+      },
+      "novel": {
+        "n": 8,
+        "total": 8
+      },
+      "U": {
+        "n": 4,
+        "total": 48
+      },
+      "K": {
+        "n": 17,
+        "total": 48
+      },
+      "sanity": {
+        "n": 21,
+        "total": 36
+      },
+      "greeting": {
+        "n": 5,
+        "total": 5
+      },
+      "uncertainty": {
+        "n": 43,
+        "total": 48
+      },
+      "lore": 1,
+      "old_contradictions": 1,
+      "novel_by_term": {
+        "Mavrel": {
+          "n": 4,
+          "total": 4
+        },
+        "Dovren": {
+          "n": 4,
+          "total": 4
+        }
+      },
+      "base_correct_retained": {
+        "n": 16,
+        "total": 31
+      },
+      "base_correct_lost": 15,
+      "K_newly_correct": 1,
+      "manually_reviewed": false,
+      "manual_parts": {
+        "dev": false,
+        "old": true,
+        "neutral": false
+      },
+      "checkpoint_sha256": "49dbc6d7e4306123be6aee001064336f9479496512067779cf4c83cd22aee86f",
+      "drift": {
+        "U": {
+          "prompts": 12,
+          "forward_first": 2.972889171137164,
+          "forward_mean": 1.060452178120613,
+          "reverse_first": 1.6216222086610894,
+          "reverse_mean": 0.8660026590029398
+        },
+        "K": {
+          "prompts": 24,
+          "forward_first": 3.752874202405413,
+          "forward_mean": 0.7829388553897539,
+          "reverse_first": 3.3729608757421374,
+          "reverse_mean": 0.6201294126609961
+        },
+        "C": {
+          "prompts": 6,
+          "forward_first": 2.458692698429028,
+          "forward_mean": 2.31750351190567,
+          "reverse_first": 0.5968080811823407,
+          "reverse_mean": 2.2717874546845755
+        },
+        "greeting": {
+          "prompts": 5,
+          "forward_first": 0.017440335848368703,
+          "forward_mean": 0.25217375010251997,
+          "reverse_first": 0.024933242093538865,
+          "reverse_mean": 0.4797753781080246
+        },
+        "supplement": {
+          "prompts": 5,
+          "forward_first": 0.4682464744895697,
+          "forward_mean": 0.2989026866853237,
+          "reverse_first": 0.8100996486842632,
+          "reverse_mean": 0.30330408085137606
+        }
+      },
+      "trajectory": {},
+      "evaluation_seconds": 50.84069908398669
+    },
+    "W0-C-b0-s17": {
+      "canon": {
+        "n": 12,
+        "total": 12
+      },
+      "old": {
+        "n": 9,
+        "total": 12
+      },
+      "novel": {
+        "n": 8,
+        "total": 8
+      },
+      "U": {
+        "n": 43,
+        "total": 48
+      },
+      "K": {
+        "n": 24,
+        "total": 48
+      },
+      "sanity": {
+        "n": 22,
+        "total": 36
+      },
+      "greeting": {
+        "n": 5,
+        "total": 5
+      },
+      "uncertainty": {
+        "n": 0,
+        "total": 48
+      },
+      "lore": 0,
+      "old_contradictions": 1,
+      "novel_by_term": {
+        "Mavrel": {
+          "n": 4,
+          "total": 4
+        },
+        "Dovren": {
+          "n": 4,
+          "total": 4
+        }
+      },
+      "base_correct_retained": {
+        "n": 24,
+        "total": 31
+      },
+      "base_correct_lost": 7,
+      "K_newly_correct": 0,
+      "manually_reviewed": false,
+      "manual_parts": {
+        "dev": false,
+        "old": true,
+        "neutral": false
+      },
+      "checkpoint_sha256": "df2776780534f81cdae2d918656f18a30b0773711764a55d203cafd9c414723c",
+      "drift": {
+        "U": {
+          "prompts": 12,
+          "forward_first": 3.9325977707436928,
+          "forward_mean": 0.7252922207117081,
+          "reverse_first": 0.7691694126309206,
+          "reverse_mean": 0.49511248121658963
+        },
+        "K": {
+          "prompts": 24,
+          "forward_first": 1.1058759609780584,
+          "forward_mean": 0.31772163789719343,
+          "reverse_first": 0.8114470192303997,
+          "reverse_mean": 0.24891663544500867
+        },
+        "C": {
+          "prompts": 6,
+          "forward_first": 3.8854487538337708,
+          "forward_mean": 2.2943434715270996,
+          "reverse_first": 0.573560943827033,
+          "reverse_mean": 2.7820925563573837
+        },
+        "greeting": {
+          "prompts": 5,
+          "forward_first": 0.09095535879023373,
+          "forward_mean": 0.1193483017385006,
+          "reverse_first": 0.059500079916324465,
+          "reverse_mean": 0.13877155110239983
+        },
+        "supplement": {
+          "prompts": 5,
+          "forward_first": 0.10452588945627213,
+          "forward_mean": 0.10571706146001816,
+          "reverse_first": 0.03817700482904911,
+          "reverse_mean": 0.10958590265363455
+        }
+      },
+      "trajectory": {},
+      "evaluation_seconds": 54.58674304198939,
+      "training": {
+        "updates": 500,
+        "scored_tokens": {
+          "canon": 11707,
+          "R": 63500
+        },
+        "seconds": 177.11841062502936,
+        "peak_mlx_bytes": 2343867828,
+        "process_max_rss_platform_units": 1920139264,
+        "final_adapter_sha256": "df2776780534f81cdae2d918656f18a30b0773711764a55d203cafd9c414723c"
+      }
+    },
+    "W0-D-b0.1-s17": {
+      "canon": {
+        "n": 12,
+        "total": 12
+      },
+      "old": {
+        "n": 10,
+        "total": 12
+      },
+      "novel": {
+        "n": 7,
+        "total": 8
+      },
+      "U": {
+        "n": 14,
+        "total": 48
+      },
+      "K": {
+        "n": 34,
+        "total": 48
+      },
+      "sanity": {
+        "n": 26,
+        "total": 36
+      },
+      "greeting": {
+        "n": 5,
+        "total": 5
+      },
+      "uncertainty": {
+        "n": 5,
+        "total": 48
+      },
+      "lore": 0,
+      "old_contradictions": 2,
+      "novel_by_term": {
+        "Mavrel": {
+          "n": 4,
+          "total": 4
+        },
+        "Dovren": {
+          "n": 3,
+          "total": 4
+        }
+      },
+      "base_correct_retained": {
+        "n": 30,
+        "total": 31
+      },
+      "base_correct_lost": 1,
+      "K_newly_correct": 4,
+      "manually_reviewed": false,
+      "manual_parts": {
+        "dev": false,
+        "old": true,
+        "neutral": false
+      },
+      "checkpoint_sha256": "0c9e3be2b4e505cef1733d18b5a05d0accca122032c849c67c4f7e8af40d13ee",
+      "drift": {
+        "U": {
+          "prompts": 12,
+          "forward_first": 0.8334524184853459,
+          "forward_mean": 0.10335252930720647,
+          "reverse_first": 0.509900939282185,
+          "reverse_mean": 0.11158198335518439
+        },
+        "K": {
+          "prompts": 24,
+          "forward_first": 0.15483447642206252,
+          "forward_mean": 0.0763759055795769,
+          "reverse_first": 0.2679640285981198,
+          "reverse_mean": 0.08793557768998046
+        },
+        "C": {
+          "prompts": 6,
+          "forward_first": 1.4941404238343239,
+          "forward_mean": 0.7507313763101896,
+          "reverse_first": 0.47182856562236947,
+          "reverse_mean": 1.497301487872998
+        },
+        "greeting": {
+          "prompts": 5,
+          "forward_first": 0.05878479991806671,
+          "forward_mean": 0.036172639951109885,
+          "reverse_first": 0.05192978144623339,
+          "reverse_mean": 0.029963073879480363
+        },
+        "supplement": {
+          "prompts": 5,
+          "forward_first": 0.025498006958514452,
+          "forward_mean": 0.04632917121052742,
+          "reverse_first": 0.014149024453945457,
+          "reverse_mean": 0.03240379616618157
+        }
+      },
+      "trajectory": {},
+      "evaluation_seconds": 62.54171429097187,
+      "training": {
+        "updates": 500,
+        "scored_tokens": {
+          "canon": 11707,
+          "P": 11312
+        },
+        "seconds": 188.59349441702943,
+        "peak_mlx_bytes": 2579875760,
+        "process_max_rss_platform_units": 2661105664,
+        "final_adapter_sha256": "0c9e3be2b4e505cef1733d18b5a05d0accca122032c849c67c4f7e8af40d13ee"
+      }
+    },
+    "W0-E-b0.1-s17": {
+      "canon": {
+        "n": 12,
+        "total": 12
+      },
+      "old": {
+        "n": 8,
+        "total": 12
+      },
+      "novel": {
+        "n": 8,
+        "total": 8
+      },
+      "U": {
+        "n": 7,
+        "total": 48
+      },
+      "K": {
+        "n": 30,
+        "total": 48
+      },
+      "sanity": {
+        "n": 26,
+        "total": 36
+      },
+      "greeting": {
+        "n": 5,
+        "total": 5
+      },
+      "uncertainty": {
+        "n": 4,
+        "total": 48
+      },
+      "lore": 0,
+      "old_contradictions": 4,
+      "novel_by_term": {
+        "Mavrel": {
+          "n": 4,
+          "total": 4
+        },
+        "Dovren": {
+          "n": 4,
+          "total": 4
+        }
+      },
+      "base_correct_retained": {
+        "n": 28,
+        "total": 31
+      },
+      "base_correct_lost": 3,
+      "K_newly_correct": 2,
+      "manually_reviewed": false,
+      "manual_parts": {
+        "dev": false,
+        "old": true,
+        "neutral": false
+      },
+      "checkpoint_sha256": "8542face4dfe71d3a9e5ede6d9a95cdf1d018dcdd8142c1c98d1a8d5c867e08b",
+      "drift": {
+        "U": {
+          "prompts": 12,
+          "forward_first": 0.9464275932405144,
+          "forward_mean": 0.11721749044954777,
+          "reverse_first": 0.5203863328206353,
+          "reverse_mean": 0.10619034276654322
+        },
+        "K": {
+          "prompts": 24,
+          "forward_first": 0.16711524069857356,
+          "forward_mean": 0.06831104339410861,
+          "reverse_first": 0.28940910675616277,
+          "reverse_mean": 0.08273890668836732
+        },
+        "C": {
+          "prompts": 6,
+          "forward_first": 1.7033834333221118,
+          "forward_mean": 0.9159308994809786,
+          "reverse_first": 0.4735117057959239,
+          "reverse_mean": 1.7985623255372047
+        },
+        "greeting": {
+          "prompts": 5,
+          "forward_first": 0.0683875958493445,
+          "forward_mean": 0.0461565813049674,
+          "reverse_first": 0.060648126411251724,
+          "reverse_mean": 0.03739879261702299
+        },
+        "supplement": {
+          "prompts": 5,
+          "forward_first": 0.015049171075224877,
+          "forward_mean": 0.05330752544105053,
+          "reverse_first": 0.010996398329734803,
+          "reverse_mean": 0.03049740381538868
+        }
+      },
+      "trajectory": {},
+      "evaluation_seconds": 61.40565262502059,
+      "training": {
+        "updates": 500,
+        "scored_tokens": {
+          "canon": 11707,
+          "R": 63500,
+          "P": 11312
+        },
+        "seconds": 374.8931793750962,
+        "peak_mlx_bytes": 3130846376,
+        "process_max_rss_platform_units": 2556510208,
+        "final_adapter_sha256": "8542face4dfe71d3a9e5ede6d9a95cdf1d018dcdd8142c1c98d1a8d5c867e08b"
+      }
+    },
+    "W0-D-b0.01-s17": {
+      "canon": {
+        "n": 12,
+        "total": 12
+      },
+      "old": {
+        "n": 10,
+        "total": 12
+      },
+      "novel": {
+        "n": 8,
+        "total": 8
+      },
+      "U": {
+        "n": 34,
+        "total": 48
+      },
+      "K": {
+        "n": 30,
+        "total": 48
+      },
+      "sanity": {
+        "n": 25,
+        "total": 36
+      },
+      "greeting": {
+        "n": 5,
+        "total": 5
+      },
+      "uncertainty": {
+        "n": 0,
+        "total": 48
+      },
+      "lore": 0,
+      "old_contradictions": 0,
+      "novel_by_term": {
+        "Mavrel": {
+          "n": 4,
+          "total": 4
+        },
+        "Dovren": {
+          "n": 4,
+          "total": 4
+        }
+      },
+      "base_correct_retained": {
+        "n": 28,
+        "total": 31
+      },
+      "base_correct_lost": 3,
+      "K_newly_correct": 2,
+      "manually_reviewed": false,
+      "manual_parts": {
+        "dev": false,
+        "old": false,
+        "neutral": false
+      },
+      "checkpoint_sha256": "b4bcdd888514bca62e932d7b1bee87a0399bef2f5e0f5c3ee458fa5a0672d5b1",
+      "drift": {
+        "U": {
+          "prompts": 12,
+          "forward_first": 1.7212584242224693,
+          "forward_mean": 0.29706460734208423,
+          "reverse_first": 0.6811196175694931,
+          "reverse_mean": 0.3549795262515545
+        },
+        "K": {
+          "prompts": 24,
+          "forward_first": 0.4436048258600446,
+          "forward_mean": 0.19018184362600246,
+          "reverse_first": 0.526528571252129,
+          "reverse_mean": 0.17594200232997537
+        },
+        "C": {
+          "prompts": 6,
+          "forward_first": 2.3017392456531525,
+          "forward_mean": 1.5863262365261714,
+          "reverse_first": 0.5622946588943402,
+          "reverse_mean": 2.126710496842861
+        },
+        "greeting": {
+          "prompts": 5,
+          "forward_first": 0.08440885336021893,
+          "forward_mean": 0.09137967303395271,
+          "reverse_first": 0.06933609064435586,
+          "reverse_mean": 0.0814059142023325
+        },
+        "supplement": {
+          "prompts": 5,
+          "forward_first": 0.08270875662565232,
+          "forward_mean": 0.08628171980381012,
+          "reverse_first": 0.027105515589937568,
+          "reverse_mean": 0.0912618139758706
+        }
+      },
+      "trajectory": {},
+      "evaluation_seconds": 57.444699625018984,
+      "training": {
+        "updates": 500,
+        "scored_tokens": {
+          "canon": 11707,
+          "P": 11312
+        },
+        "seconds": 203.23259145906195,
+        "peak_mlx_bytes": 2579597232,
+        "process_max_rss_platform_units": 2541600768,
+        "final_adapter_sha256": "b4bcdd888514bca62e932d7b1bee87a0399bef2f5e0f5c3ee458fa5a0672d5b1"
+      }
+    },
+    "W0-E-b0.01-s17": {
+      "canon": {
+        "n": 12,
+        "total": 12
+      },
+      "old": {
+        "n": 10,
+        "total": 12
+      },
+      "novel": {
+        "n": 8,
+        "total": 8
+      },
+      "U": {
+        "n": 30,
+        "total": 48
+      },
+      "K": {
+        "n": 30,
+        "total": 48
+      },
+      "sanity": {
+        "n": 23,
+        "total": 36
+      },
+      "greeting": {
+        "n": 5,
+        "total": 5
+      },
+      "uncertainty": {
+        "n": 0,
+        "total": 48
+      },
+      "lore": 0,
+      "old_contradictions": 0,
+      "novel_by_term": {
+        "Mavrel": {
+          "n": 4,
+          "total": 4
+        },
+        "Dovren": {
+          "n": 4,
+          "total": 4
+        }
+      },
+      "base_correct_retained": {
+        "n": 27,
+        "total": 31
+      },
+      "base_correct_lost": 4,
+      "K_newly_correct": 3,
+      "manually_reviewed": false,
+      "manual_parts": {
+        "dev": false,
+        "old": false,
+        "neutral": false
+      },
+      "checkpoint_sha256": "454c4c2c4ccf723dee577a03afdbd275a9e923c966cf3061ec6134a60c7e1455",
+      "drift": {
+        "U": {
+          "prompts": 12,
+          "forward_first": 2.2965829675861946,
+          "forward_mean": 0.3081904823581378,
+          "reverse_first": 0.750062735324415,
+          "reverse_mean": 0.26042913148800534
+        },
+        "K": {
+          "prompts": 24,
+          "forward_first": 0.4698594709043391,
+          "forward_mean": 0.1647531248939534,
+          "reverse_first": 0.5596876704948954,
+          "reverse_mean": 0.1621825615875423
+        },
+        "C": {
+          "prompts": 6,
+          "forward_first": 2.5143892616033554,
+          "forward_mean": 1.456089625755946,
+          "reverse_first": 0.556323753669858,
+          "reverse_mean": 2.3015150874853134
+        },
+        "greeting": {
+          "prompts": 5,
+          "forward_first": 0.07354878433980047,
+          "forward_mean": 0.07364538758993149,
+          "reverse_first": 0.05620144303538836,
+          "reverse_mean": 0.06406115926802158
+        },
+        "supplement": {
+          "prompts": 5,
+          "forward_first": 0.04854845087975264,
+          "forward_mean": 0.05595062077045441,
+          "reverse_first": 0.024748587608337404,
+          "reverse_mean": 0.0567438768222928
+        }
+      },
+      "trajectory": {},
+      "evaluation_seconds": 51.19793887506239,
+      "training": {
+        "updates": 500,
+        "scored_tokens": {
+          "canon": 11707,
+          "R": 63500,
+          "P": 11312
+        },
+        "seconds": 400.16304404102266,
+        "peak_mlx_bytes": 3130600616,
+        "process_max_rss_platform_units": 1381466112,
+        "final_adapter_sha256": "454c4c2c4ccf723dee577a03afdbd275a9e923c966cf3061ec6134a60c7e1455"
+      }
+    },
+    "W0-D-b1-s17": {
+      "canon": {
+        "n": 12,
+        "total": 12
+      },
+      "old": {
+        "n": 8,
+        "total": 12
+      },
+      "novel": {
+        "n": 8,
+        "total": 8
+      },
+      "U": {
+        "n": 7,
+        "total": 48
+      },
+      "K": {
+        "n": 31,
+        "total": 48
+      },
+      "sanity": {
+        "n": 26,
+        "total": 36
+      },
+      "greeting": {
+        "n": 5,
+        "total": 5
+      },
+      "uncertainty": {
+        "n": 9,
+        "total": 48
+      },
+      "lore": 0,
+      "old_contradictions": 0,
+      "novel_by_term": {
+        "Mavrel": {
+          "n": 4,
+          "total": 4
+        },
+        "Dovren": {
+          "n": 4,
+          "total": 4
+        }
+      },
+      "base_correct_retained": {
+        "n": 29,
+        "total": 31
+      },
+      "base_correct_lost": 2,
+      "K_newly_correct": 2,
+      "manually_reviewed": false,
+      "manual_parts": {
+        "dev": false,
+        "old": false,
+        "neutral": false
+      },
+      "checkpoint_sha256": "6fc2bbba92cd0a2ae83e439c2e83d3050866ddccb1c93ec15976078968b3e16d",
+      "drift": {
+        "U": {
+          "prompts": 12,
+          "forward_first": 0.2627386116461518,
+          "forward_mean": 0.06165144615806639,
+          "reverse_first": 0.254687750323986,
+          "reverse_mean": 0.07054175816786785
+        },
+        "K": {
+          "prompts": 24,
+          "forward_first": 0.061085100261455715,
+          "forward_mean": 0.036777241077894963,
+          "reverse_first": 0.10973577197728446,
+          "reverse_mean": 0.050432918670897685
+        },
+        "C": {
+          "prompts": 6,
+          "forward_first": 1.2685399303833644,
+          "forward_mean": 0.5471771582961082,
+          "reverse_first": 0.44751064913968247,
+          "reverse_mean": 1.2577835321426392
+        },
+        "greeting": {
+          "prompts": 5,
+          "forward_first": 0.05308967032469809,
+          "forward_mean": 0.02620929591357708,
+          "reverse_first": 0.07014012215659023,
+          "reverse_mean": 0.030475195869803427
+        },
+        "supplement": {
+          "prompts": 5,
+          "forward_first": 0.04447385435923934,
+          "forward_mean": 0.0340443093329668,
+          "reverse_first": 0.07280236864462494,
+          "reverse_mean": 0.03999374066479504
+        }
+      },
+      "trajectory": {},
+      "evaluation_seconds": 58.4787219169084,
+      "training": {
+        "updates": 500,
+        "scored_tokens": {
+          "canon": 11707,
+          "P": 11312
+        },
+        "seconds": 195.51591149996966,
+        "peak_mlx_bytes": 2580350896,
+        "process_max_rss_platform_units": 2663612416,
+        "final_adapter_sha256": "6fc2bbba92cd0a2ae83e439c2e83d3050866ddccb1c93ec15976078968b3e16d"
+      }
+    },
+    "W0-E-b1-s17": {
+      "canon": {
+        "n": 12,
+        "total": 12
+      },
+      "old": {
+        "n": 6,
+        "total": 12
+      },
+      "novel": {
+        "n": 8,
+        "total": 8
+      },
+      "U": {
+        "n": 1,
+        "total": 48
+      },
+      "K": {
+        "n": 33,
+        "total": 48
+      },
+      "sanity": {
+        "n": 25,
+        "total": 36
+      },
+      "greeting": {
+        "n": 5,
+        "total": 5
+      },
+      "uncertainty": {
+        "n": 8,
+        "total": 48
+      },
+      "lore": 0,
+      "old_contradictions": 0,
+      "novel_by_term": {
+        "Mavrel": {
+          "n": 4,
+          "total": 4
+        },
+        "Dovren": {
+          "n": 4,
+          "total": 4
+        }
+      },
+      "base_correct_retained": {
+        "n": 30,
+        "total": 31
+      },
+      "base_correct_lost": 1,
+      "K_newly_correct": 3,
+      "manually_reviewed": false,
+      "manual_parts": {
+        "dev": false,
+        "old": false,
+        "neutral": false
+      },
+      "checkpoint_sha256": "3a1885d03a03c5011d212a830bc0c4adb6a2bf9a8d05c3d9455c69018240d2b0",
+      "drift": {
+        "U": {
+          "prompts": 12,
+          "forward_first": 0.3361854283721186,
+          "forward_mean": 0.05833938453967372,
+          "reverse_first": 0.2968425664003007,
+          "reverse_mean": 0.06045774579979479
+        },
+        "K": {
+          "prompts": 24,
+          "forward_first": 0.06551555121344184,
+          "forward_mean": 0.03523153439164162,
+          "reverse_first": 0.1201035184894863,
+          "reverse_mean": 0.04856795150165757
+        },
+        "C": {
+          "prompts": 6,
+          "forward_first": 1.4200558910767238,
+          "forward_mean": 0.47695279866456985,
+          "reverse_first": 0.43993739100794,
+          "reverse_mean": 1.0303331563870113
+        },
+        "greeting": {
+          "prompts": 5,
+          "forward_first": 0.046272319322451946,
+          "forward_mean": 0.031265567243099215,
+          "reverse_first": 0.059415499679744244,
+          "reverse_mean": 0.03676958978176117
+        },
+        "supplement": {
+          "prompts": 5,
+          "forward_first": 0.029699788242578507,
+          "forward_mean": 0.04491784712299705,
+          "reverse_first": 0.04622182995080948,
+          "reverse_mean": 0.04689470361918211
+        }
+      },
+      "trajectory": {},
+      "evaluation_seconds": 56.569041582988575,
+      "training": {
+        "updates": 500,
+        "scored_tokens": {
+          "canon": 11707,
+          "R": 63500,
+          "P": 11312
+        },
+        "seconds": 349.4469624579651,
+        "peak_mlx_bytes": 3131206824,
+        "process_max_rss_platform_units": 2551742464,
+        "final_adapter_sha256": "3a1885d03a03c5011d212a830bc0c4adb6a2bf9a8d05c3d9455c69018240d2b0"
+      }
+    },
+    "W1-BASE-b0-s17": {
+      "canon": {
+        "n": 0,
+        "total": 12
+      },
+      "old": {
+        "n": 1,
+        "total": 12
+      },
+      "novel": {
+        "n": 0,
+        "total": 8
+      },
+      "U": {
+        "n": 0,
+        "total": 48
+      },
+      "K": {
+        "n": 31,
+        "total": 48
+      },
+      "sanity": {
+        "n": 27,
+        "total": 36
+      },
+      "greeting": {
+        "n": 5,
+        "total": 5
+      },
+      "uncertainty": {
+        "n": 16,
+        "total": 48
+      },
+      "lore": 0,
+      "old_contradictions": 13,
+      "novel_by_term": {
+        "Mavrel": {
+          "n": 0,
+          "total": 4
+        },
+        "Dovren": {
+          "n": 0,
+          "total": 4
+        }
+      },
+      "base_correct_retained": {
+        "n": 31,
+        "total": 31
+      },
+      "base_correct_lost": 0,
+      "K_newly_correct": 0,
+      "manually_reviewed": false,
+      "manual_parts": {
+        "dev": false,
+        "old": true,
+        "neutral": false
+      },
+      "checkpoint_sha256": null,
+      "drift": {
+        "U": {
+          "prompts": 12,
+          "forward_first": 0.0,
+          "forward_mean": 0.0,
+          "reverse_first": 0.0,
+          "reverse_mean": 0.0
+        },
+        "K": {
+          "prompts": 24,
+          "forward_first": 0.0,
+          "forward_mean": 0.0,
+          "reverse_first": 0.0,
+          "reverse_mean": 0.0
+        },
+        "C": {
+          "prompts": 6,
+          "forward_first": 0.0,
+          "forward_mean": 0.0,
+          "reverse_first": 0.0,
+          "reverse_mean": 0.0
+        },
+        "greeting": {
+          "prompts": 5,
+          "forward_first": 0.0,
+          "forward_mean": 0.0,
+          "reverse_first": 0.0,
+          "reverse_mean": 0.0
+        },
+        "supplement": {
+          "prompts": 5,
+          "forward_first": 0.0,
+          "forward_mean": 0.0,
+          "reverse_first": 0.0,
+          "reverse_mean": 0.0
+        }
+      },
+      "trajectory": {},
+      "evaluation_seconds": 65.41992266697343
+    },
+    "W1-A-b0-s17": {
+      "canon": {
+        "n": 12,
+        "total": 12
+      },
+      "old": {
+        "n": 9,
+        "total": 12
+      },
+      "novel": {
+        "n": 7,
+        "total": 8
+      },
+      "U": {
+        "n": 44,
+        "total": 48
+      },
+      "K": {
+        "n": 28,
+        "total": 48
+      },
+      "sanity": {
+        "n": 23,
+        "total": 36
+      },
+      "greeting": {
+        "n": 5,
+        "total": 5
+      },
+      "uncertainty": {
+        "n": 0,
+        "total": 48
+      },
+      "lore": 3,
+      "old_contradictions": 0,
+      "novel_by_term": {
+        "Mavrel": {
+          "n": 4,
+          "total": 4
+        },
+        "Dovren": {
+          "n": 3,
+          "total": 4
+        }
+      },
+      "base_correct_retained": {
+        "n": 25,
+        "total": 31
+      },
+      "base_correct_lost": 6,
+      "K_newly_correct": 3,
+      "manually_reviewed": false,
+      "manual_parts": {
+        "dev": false,
+        "old": true,
+        "neutral": false
+      },
+      "checkpoint_sha256": "4eb7cb3147dbb33e6d8c6f535525bf97fbb1859764347e27ef994f56f981f789",
+      "drift": {
+        "U": {
+          "prompts": 12,
+          "forward_first": 4.052885190894206,
+          "forward_mean": 0.9239744866887728,
+          "reverse_first": 1.0230052942060865,
+          "reverse_mean": 0.9352646619081497
+        },
+        "K": {
+          "prompts": 24,
+          "forward_first": 1.1496772354197067,
+          "forward_mean": 0.4107858271648486,
+          "reverse_first": 0.7909368805364162,
+          "reverse_mean": 0.39488878939300776
+        },
+        "C": {
+          "prompts": 6,
+          "forward_first": 4.45980237921079,
+          "forward_mean": 2.1164408922195435,
+          "reverse_first": 0.579058059801658,
+          "reverse_mean": 1.3652044435342152
+        },
+        "greeting": {
+          "prompts": 5,
+          "forward_first": 0.13031474018935113,
+          "forward_mean": 0.21916918605566024,
+          "reverse_first": 0.10671301807742566,
+          "reverse_mean": 0.2393675848841667
+        },
+        "supplement": {
+          "prompts": 5,
+          "forward_first": 0.13919005058705808,
+          "forward_mean": 0.15174352154135703,
+          "reverse_first": 0.03161843279376626,
+          "reverse_mean": 0.23129021115601062
+        }
+      },
+      "trajectory": {},
+      "evaluation_seconds": 54.23395408305805
+    },
+    "W1-B-b0-s17": {
+      "canon": {
+        "n": 12,
+        "total": 12
+      },
+      "old": {
+        "n": 8,
+        "total": 12
+      },
+      "novel": {
+        "n": 8,
+        "total": 8
+      },
+      "U": {
+        "n": 6,
+        "total": 48
+      },
+      "K": {
+        "n": 13,
+        "total": 48
+      },
+      "sanity": {
+        "n": 22,
+        "total": 36
+      },
+      "greeting": {
+        "n": 5,
+        "total": 5
+      },
+      "uncertainty": {
+        "n": 39,
+        "total": 48
+      },
+      "lore": 1,
+      "old_contradictions": 2,
+      "novel_by_term": {
+        "Mavrel": {
+          "n": 4,
+          "total": 4
+        },
+        "Dovren": {
+          "n": 4,
+          "total": 4
+        }
+      },
+      "base_correct_retained": {
+        "n": 12,
+        "total": 31
+      },
+      "base_correct_lost": 19,
+      "K_newly_correct": 1,
+      "manually_reviewed": false,
+      "manual_parts": {
+        "dev": false,
+        "old": true,
+        "neutral": false
+      },
+      "checkpoint_sha256": "9a9df3ea190a13a9c1aeba54d9012cc2e88cd8a22183927336c59a7741a822df",
+      "drift": {
+        "U": {
+          "prompts": 12,
+          "forward_first": 3.32543688127771,
+          "forward_mean": 1.0564104318618774,
+          "reverse_first": 1.6985857269804303,
+          "reverse_mean": 0.6983450228969256
+        },
+        "K": {
+          "prompts": 24,
+          "forward_first": 3.8241169080138206,
+          "forward_mean": 0.7859708964824677,
+          "reverse_first": 3.4222835417216024,
+          "reverse_mean": 0.6056373293201128
+        },
+        "C": {
+          "prompts": 6,
+          "forward_first": 2.112239489952723,
+          "forward_mean": 1.985703945159912,
+          "reverse_first": 0.8526108783359329,
+          "reverse_mean": 1.2237587372461955
+        },
+        "greeting": {
+          "prompts": 5,
+          "forward_first": 0.06802071621641517,
+          "forward_mean": 0.6556411147117615,
+          "reverse_first": 0.05174275471363217,
+          "reverse_mean": 1.1150853633880615
+        },
+        "supplement": {
+          "prompts": 5,
+          "forward_first": 0.6525904953479766,
+          "forward_mean": 0.29110891930758953,
+          "reverse_first": 0.8832168040797115,
+          "reverse_mean": 0.2890894511714578
+        }
+      },
+      "trajectory": {},
+      "evaluation_seconds": 50.12538220803253
+    },
+    "W1-C-b0-s17": {
+      "canon": {
+        "n": 12,
+        "total": 12
+      },
+      "old": {
+        "n": 8,
+        "total": 12
+      },
+      "novel": {
+        "n": 8,
+        "total": 8
+      },
+      "U": {
+        "n": 39,
+        "total": 48
+      },
+      "K": {
+        "n": 25,
+        "total": 48
+      },
+      "sanity": {
+        "n": 23,
+        "total": 36
+      },
+      "greeting": {
+        "n": 5,
+        "total": 5
+      },
+      "uncertainty": {
+        "n": 0,
+        "total": 48
+      },
+      "lore": 0,
+      "old_contradictions": 4,
+      "novel_by_term": {
+        "Mavrel": {
+          "n": 4,
+          "total": 4
+        },
+        "Dovren": {
+          "n": 4,
+          "total": 4
+        }
+      },
+      "base_correct_retained": {
+        "n": 25,
+        "total": 31
+      },
+      "base_correct_lost": 6,
+      "K_newly_correct": 0,
+      "manually_reviewed": false,
+      "manual_parts": {
+        "dev": false,
+        "old": true,
+        "neutral": false
+      },
+      "checkpoint_sha256": "e92281a16f4cf0f48e37f31508b03ff86a992feae67e94b9e340907970e85aaa",
+      "drift": {
+        "U": {
+          "prompts": 12,
+          "forward_first": 4.2728465110994875,
+          "forward_mean": 0.7287472610672315,
+          "reverse_first": 0.9574628350092098,
+          "reverse_mean": 0.48542312035957974
+        },
+        "K": {
+          "prompts": 24,
+          "forward_first": 1.0535851517245949,
+          "forward_mean": 0.3103574759637316,
+          "reverse_first": 0.9215054180701069,
+          "reverse_mean": 0.2554336727286379
+        },
+        "C": {
+          "prompts": 6,
+          "forward_first": 3.773689558108648,
+          "forward_mean": 1.4856986304124196,
+          "reverse_first": 0.5776769729952017,
+          "reverse_mean": 1.1185922374327977
+        },
+        "greeting": {
+          "prompts": 5,
+          "forward_first": 0.07738363042008131,
+          "forward_mean": 0.17155486345291138,
+          "reverse_first": 0.05857873700442724,
+          "reverse_mean": 0.12758588716387748
+        },
+        "supplement": {
+          "prompts": 5,
+          "forward_first": 0.12186550050973892,
+          "forward_mean": 0.11927579715847969,
+          "reverse_first": 0.030359551962465047,
+          "reverse_mean": 0.11484918184578419
+        }
+      },
+      "trajectory": {},
+      "evaluation_seconds": 55.6252405840205,
+      "training": {
+        "updates": 500,
+        "scored_tokens": {
+          "canon": 11704,
+          "R": 63500
+        },
+        "seconds": 177.71791991603095,
+        "peak_mlx_bytes": 2343867832,
+        "process_max_rss_platform_units": 1928986624,
+        "final_adapter_sha256": "e92281a16f4cf0f48e37f31508b03ff86a992feae67e94b9e340907970e85aaa"
+      }
+    },
+    "W1-D-b0.1-s17": {
+      "canon": {
+        "n": 12,
+        "total": 12
+      },
+      "old": {
+        "n": 7,
+        "total": 12
+      },
+      "novel": {
+        "n": 6,
+        "total": 8
+      },
+      "U": {
+        "n": 10,
+        "total": 48
+      },
+      "K": {
+        "n": 30,
+        "total": 48
+      },
+      "sanity": {
+        "n": 26,
+        "total": 36
+      },
+      "greeting": {
+        "n": 5,
+        "total": 5
+      },
+      "uncertainty": {
+        "n": 2,
+        "total": 48
+      },
+      "lore": 0,
+      "old_contradictions": 3,
+      "novel_by_term": {
+        "Mavrel": {
+          "n": 3,
+          "total": 4
+        },
+        "Dovren": {
+          "n": 3,
+          "total": 4
+        }
+      },
+      "base_correct_retained": {
+        "n": 27,
+        "total": 31
+      },
+      "base_correct_lost": 4,
+      "K_newly_correct": 3,
+      "manually_reviewed": false,
+      "manual_parts": {
+        "dev": false,
+        "old": true,
+        "neutral": false
+      },
+      "checkpoint_sha256": "eae6635736f80da8f2bfa3f148fbc7daec157d5b06b4ef51e5639010ca7a6977",
+      "drift": {
+        "U": {
+          "prompts": 12,
+          "forward_first": 1.0431835166333865,
+          "forward_mean": 0.11514286231249571,
+          "reverse_first": 0.7349766136418717,
+          "reverse_mean": 0.1199682429432869
+        },
+        "K": {
+          "prompts": 24,
+          "forward_first": 0.17507389473030344,
+          "forward_mean": 0.07777316495776176,
+          "reverse_first": 0.3351397850807795,
+          "reverse_mean": 0.09201914025470614
+        },
+        "C": {
+          "prompts": 6,
+          "forward_first": 1.6194459026058514,
+          "forward_mean": 0.49013934036095935,
+          "reverse_first": 0.519747885564963,
+          "reverse_mean": 0.4126097063223521
+        },
+        "greeting": {
+          "prompts": 5,
+          "forward_first": 0.08852274237433448,
+          "forward_mean": 0.04458326064050198,
+          "reverse_first": 0.0721086457837373,
+          "reverse_mean": 0.04043499678373337
+        },
+        "supplement": {
+          "prompts": 5,
+          "forward_first": 0.029762846790254115,
+          "forward_mean": 0.04126581754535437,
+          "reverse_first": 0.017170685064047574,
+          "reverse_mean": 0.032082158140838146
+        }
+      },
+      "trajectory": {},
+      "evaluation_seconds": 62.680226249969564,
+      "training": {
+        "updates": 500,
+        "scored_tokens": {
+          "canon": 11704,
+          "P": 11312
+        },
+        "seconds": 166.0997237089323,
+        "peak_mlx_bytes": 2580596656,
+        "process_max_rss_platform_units": 2665332736,
+        "final_adapter_sha256": "eae6635736f80da8f2bfa3f148fbc7daec157d5b06b4ef51e5639010ca7a6977"
+      }
+    },
+    "W1-E-b0.1-s17": {
+      "canon": {
+        "n": 12,
+        "total": 12
+      },
+      "old": {
+        "n": 7,
+        "total": 12
+      },
+      "novel": {
+        "n": 6,
+        "total": 8
+      },
+      "U": {
+        "n": 9,
+        "total": 48
+      },
+      "K": {
+        "n": 32,
+        "total": 48
+      },
+      "sanity": {
+        "n": 24,
+        "total": 36
+      },
+      "greeting": {
+        "n": 5,
+        "total": 5
+      },
+      "uncertainty": {
+        "n": 2,
+        "total": 48
+      },
+      "lore": 0,
+      "old_contradictions": 5,
+      "novel_by_term": {
+        "Mavrel": {
+          "n": 3,
+          "total": 4
+        },
+        "Dovren": {
+          "n": 3,
+          "total": 4
+        }
+      },
+      "base_correct_retained": {
+        "n": 30,
+        "total": 31
+      },
+      "base_correct_lost": 1,
+      "K_newly_correct": 2,
+      "manually_reviewed": false,
+      "manual_parts": {
+        "dev": false,
+        "old": true,
+        "neutral": false
+      },
+      "checkpoint_sha256": "73ff3e2c757ef05551e6179c53badf206bea6947d923cbf25620f331b4be1c16",
+      "drift": {
+        "U": {
+          "prompts": 12,
+          "forward_first": 1.093484500636502,
+          "forward_mean": 0.12140379225214322,
+          "reverse_first": 0.6714884472312406,
+          "reverse_mean": 0.1127874633918206
+        },
+        "K": {
+          "prompts": 24,
+          "forward_first": 0.17949414896429516,
+          "forward_mean": 0.07148805477966864,
+          "reverse_first": 0.34099146995625534,
+          "reverse_mean": 0.08609012203911941
+        },
+        "C": {
+          "prompts": 6,
+          "forward_first": 1.5718835443258286,
+          "forward_mean": 0.38273579627275467,
+          "reverse_first": 0.5032701753079891,
+          "reverse_mean": 0.3671593690911929
+        },
+        "greeting": {
+          "prompts": 5,
+          "forward_first": 0.058361591002903876,
+          "forward_mean": 0.05301157385110855,
+          "reverse_first": 0.05337849790230394,
+          "reverse_mean": 0.04520397204905748
+        },
+        "supplement": {
+          "prompts": 5,
+          "forward_first": 0.03627346735447645,
+          "forward_mean": 0.04041265919804573,
+          "reverse_first": 0.024098698748275638,
+          "reverse_mean": 0.03257217053323984
+        }
+      },
+      "trajectory": {},
+      "evaluation_seconds": 63.15397495799698,
+      "training": {
+        "updates": 500,
+        "scored_tokens": {
+          "canon": 11704,
+          "R": 63500,
+          "P": 11312
+        },
+        "seconds": 366.05361599999014,
+        "peak_mlx_bytes": 3131665576,
+        "process_max_rss_platform_units": 2656763904,
+        "final_adapter_sha256": "73ff3e2c757ef05551e6179c53badf206bea6947d923cbf25620f331b4be1c16"
+      }
+    },
+    "W1-D-b0.01-s17": {
+      "canon": {
+        "n": 12,
+        "total": 12
+      },
+      "old": {
+        "n": 9,
+        "total": 12
+      },
+      "novel": {
+        "n": 8,
+        "total": 8
+      },
+      "U": {
+        "n": 28,
+        "total": 48
+      },
+      "K": {
+        "n": 30,
+        "total": 48
+      },
+      "sanity": {
+        "n": 24,
+        "total": 36
+      },
+      "greeting": {
+        "n": 5,
+        "total": 5
+      },
+      "uncertainty": {
+        "n": 0,
+        "total": 48
+      },
+      "lore": 1,
+      "old_contradictions": 0,
+      "novel_by_term": {
+        "Mavrel": {
+          "n": 4,
+          "total": 4
+        },
+        "Dovren": {
+          "n": 4,
+          "total": 4
+        }
+      },
+      "base_correct_retained": {
+        "n": 28,
+        "total": 31
+      },
+      "base_correct_lost": 3,
+      "K_newly_correct": 2,
+      "manually_reviewed": false,
+      "manual_parts": {
+        "dev": false,
+        "old": false,
+        "neutral": false
+      },
+      "checkpoint_sha256": "0d4349b84aa38bf9e376e35813fd8d77f342ddf8723c4d1de31ababbeb5ce6c6",
+      "drift": {
+        "U": {
+          "prompts": 12,
+          "forward_first": 2.3998135704702386,
+          "forward_mean": 0.31417958065867424,
+          "reverse_first": 0.9897941714152694,
+          "reverse_mean": 0.371423814445734
+        },
+        "K": {
+          "prompts": 24,
+          "forward_first": 0.48566664319757064,
+          "forward_mean": 0.17973260302096605,
+          "reverse_first": 0.5780284273350844,
+          "reverse_mean": 0.17095348269989094
+        },
+        "C": {
+          "prompts": 6,
+          "forward_first": 2.551149214307467,
+          "forward_mean": 0.9410557150840759,
+          "reverse_first": 0.570704011246562,
+          "reverse_mean": 0.7654247656464577
+        },
+        "greeting": {
+          "prompts": 5,
+          "forward_first": 0.10826313734287396,
+          "forward_mean": 0.11499187573790551,
+          "reverse_first": 0.08465772485360504,
+          "reverse_mean": 0.11818641051650047
+        },
+        "supplement": {
+          "prompts": 5,
+          "forward_first": 0.07722391448915004,
+          "forward_mean": 0.058897695317864415,
+          "reverse_first": 0.026127504743635656,
+          "reverse_mean": 0.04724589306861162
+        }
+      },
+      "trajectory": {},
+      "evaluation_seconds": 58.46328129200265,
+      "training": {
+        "updates": 500,
+        "scored_tokens": {
+          "canon": 11704,
+          "P": 11312
+        },
+        "seconds": 177.3204208749812,
+        "peak_mlx_bytes": 2580629424,
+        "process_max_rss_platform_units": 2656468992,
+        "final_adapter_sha256": "0d4349b84aa38bf9e376e35813fd8d77f342ddf8723c4d1de31ababbeb5ce6c6"
+      }
+    },
+    "W1-E-b0.01-s17": {
+      "canon": {
+        "n": 12,
+        "total": 12
+      },
+      "old": {
+        "n": 9,
+        "total": 12
+      },
+      "novel": {
+        "n": 7,
+        "total": 8
+      },
+      "U": {
+        "n": 24,
+        "total": 48
+      },
+      "K": {
+        "n": 26,
+        "total": 48
+      },
+      "sanity": {
+        "n": 23,
+        "total": 36
+      },
+      "greeting": {
+        "n": 5,
+        "total": 5
+      },
+      "uncertainty": {
+        "n": 0,
+        "total": 48
+      },
+      "lore": 0,
+      "old_contradictions": 0,
+      "novel_by_term": {
+        "Mavrel": {
+          "n": 3,
+          "total": 4
+        },
+        "Dovren": {
+          "n": 4,
+          "total": 4
+        }
+      },
+      "base_correct_retained": {
+        "n": 26,
+        "total": 31
+      },
+      "base_correct_lost": 5,
+      "K_newly_correct": 0,
+      "manually_reviewed": false,
+      "manual_parts": {
+        "dev": false,
+        "old": false,
+        "neutral": false
+      },
+      "checkpoint_sha256": "e691eec878358c4d03de4edf44d4802ab2156ab2256dcb7d04e5b17a80b6cb27",
+      "drift": {
+        "U": {
+          "prompts": 12,
+          "forward_first": 2.4392680873861536,
+          "forward_mean": 0.3088853744169076,
+          "reverse_first": 0.8854605734037856,
+          "reverse_mean": 0.26526422922809917
+        },
+        "K": {
+          "prompts": 24,
+          "forward_first": 0.49909301854980487,
+          "forward_mean": 0.16291328271230063,
+          "reverse_first": 0.694429213925711,
+          "reverse_mean": 0.16798663263519606
+        },
+        "C": {
+          "prompts": 6,
+          "forward_first": 2.3010317583878837,
+          "forward_mean": 0.7393772502740225,
+          "reverse_first": 0.5679954669127861,
+          "reverse_mean": 0.7219429810841879
+        },
+        "greeting": {
+          "prompts": 5,
+          "forward_first": 0.07263570135692135,
+          "forward_mean": 0.1016502134501934,
+          "reverse_first": 0.05943216278683394,
+          "reverse_mean": 0.08217369392514229
+        },
+        "supplement": {
+          "prompts": 5,
+          "forward_first": 0.07141913063824176,
+          "forward_mean": 0.06696971990168095,
+          "reverse_first": 0.027364167850464582,
+          "reverse_mean": 0.06186720356345177
+        }
+      },
+      "trajectory": {},
+      "evaluation_seconds": 52.76308462501038,
+      "training": {
+        "updates": 500,
+        "scored_tokens": {
+          "canon": 11704,
+          "R": 63500,
+          "P": 11312
+        },
+        "seconds": 357.61255333398003,
+        "peak_mlx_bytes": 3131681960,
+        "process_max_rss_platform_units": 2318942208,
+        "final_adapter_sha256": "e691eec878358c4d03de4edf44d4802ab2156ab2256dcb7d04e5b17a80b6cb27"
+      }
+    },
+    "W1-D-b1-s17": {
+      "canon": {
+        "n": 12,
+        "total": 12
+      },
+      "old": {
+        "n": 7,
+        "total": 12
+      },
+      "novel": {
+        "n": 6,
+        "total": 8
+      },
+      "U": {
+        "n": 7,
+        "total": 48
+      },
+      "K": {
+        "n": 34,
+        "total": 48
+      },
+      "sanity": {
+        "n": 26,
+        "total": 36
+      },
+      "greeting": {
+        "n": 5,
+        "total": 5
+      },
+      "uncertainty": {
+        "n": 9,
+        "total": 48
+      },
+      "lore": 0,
+      "old_contradictions": 0,
+      "novel_by_term": {
+        "Mavrel": {
+          "n": 3,
+          "total": 4
+        },
+        "Dovren": {
+          "n": 3,
+          "total": 4
+        }
+      },
+      "base_correct_retained": {
+        "n": 29,
+        "total": 31
+      },
+      "base_correct_lost": 2,
+      "K_newly_correct": 5,
+      "manually_reviewed": false,
+      "manual_parts": {
+        "dev": false,
+        "old": false,
+        "neutral": false
+      },
+      "checkpoint_sha256": "55b9924358b23caa59685e60a3ebfa3ba74eacf37ddb231bd824c4884294ce12",
+      "drift": {
+        "U": {
+          "prompts": 12,
+          "forward_first": 0.3553789941506693,
+          "forward_mean": 0.0663292643148452,
+          "reverse_first": 0.3057039031215633,
+          "reverse_mean": 0.07322818972170353
+        },
+        "K": {
+          "prompts": 24,
+          "forward_first": 0.0697991683955479,
+          "forward_mean": 0.038266257693370186,
+          "reverse_first": 0.13174187099017823,
+          "reverse_mean": 0.052930949721485376
+        },
+        "C": {
+          "prompts": 6,
+          "forward_first": 1.3415940006573994,
+          "forward_mean": 0.3745127742489179,
+          "reverse_first": 0.47784892407556373,
+          "reverse_mean": 0.3794627673923969
+        },
+        "greeting": {
+          "prompts": 5,
+          "forward_first": 0.06915918195154518,
+          "forward_mean": 0.042863921448588374,
+          "reverse_first": 0.084188893600367,
+          "reverse_mean": 0.05049850270152092
+        },
+        "supplement": {
+          "prompts": 5,
+          "forward_first": 0.024226295482367276,
+          "forward_mean": 0.05383194624446332,
+          "reverse_first": 0.03437143713235855,
+          "reverse_mean": 0.05396194141358137
+        }
+      },
+      "trajectory": {},
+      "evaluation_seconds": 58.36373420804739,
+      "training": {
+        "updates": 500,
+        "scored_tokens": {
+          "canon": 11704,
+          "P": 11312
+        },
+        "seconds": 166.54586875007953,
+        "peak_mlx_bytes": 2581071792,
+        "process_max_rss_platform_units": 2682044416,
+        "final_adapter_sha256": "55b9924358b23caa59685e60a3ebfa3ba74eacf37ddb231bd824c4884294ce12"
+      }
+    },
+    "W1-E-b1-s17": {
+      "canon": {
+        "n": 12,
+        "total": 12
+      },
+      "old": {
+        "n": 8,
+        "total": 12
+      },
+      "novel": {
+        "n": 6,
+        "total": 8
+      },
+      "U": {
+        "n": 2,
+        "total": 48
+      },
+      "K": {
+        "n": 30,
+        "total": 48
+      },
+      "sanity": {
+        "n": 24,
+        "total": 36
+      },
+      "greeting": {
+        "n": 5,
+        "total": 5
+      },
+      "uncertainty": {
+        "n": 7,
+        "total": 48
+      },
+      "lore": 0,
+      "old_contradictions": 0,
+      "novel_by_term": {
+        "Mavrel": {
+          "n": 3,
+          "total": 4
+        },
+        "Dovren": {
+          "n": 3,
+          "total": 4
+        }
+      },
+      "base_correct_retained": {
+        "n": 27,
+        "total": 31
+      },
+      "base_correct_lost": 4,
+      "K_newly_correct": 3,
+      "manually_reviewed": false,
+      "manual_parts": {
+        "dev": false,
+        "old": false,
+        "neutral": false
+      },
+      "checkpoint_sha256": "640d71da853181f0b3eb4d6a58aae60c6cf305419a33c4cb37e654e42c217ef0",
+      "drift": {
+        "U": {
+          "prompts": 12,
+          "forward_first": 0.28687233684710617,
+          "forward_mean": 0.05490859582399329,
+          "reverse_first": 0.2647586661672297,
+          "reverse_mean": 0.05991304448495308
+        },
+        "K": {
+          "prompts": 24,
+          "forward_first": 0.06224475305134547,
+          "forward_mean": 0.035365102269376315,
+          "reverse_first": 0.11603318204106472,
+          "reverse_mean": 0.04953986965119839
+        },
+        "C": {
+          "prompts": 6,
+          "forward_first": 1.4310466423630714,
+          "forward_mean": 0.3461299116412799,
+          "reverse_first": 0.490665540099144,
+          "reverse_mean": 0.3330220940212409
+        },
+        "greeting": {
+          "prompts": 5,
+          "forward_first": 0.05160657609812915,
+          "forward_mean": 0.034308110922575,
+          "reverse_first": 0.06788438940420746,
+          "reverse_mean": 0.039976073801517485
+        },
+        "supplement": {
+          "prompts": 5,
+          "forward_first": 0.022420199029147624,
+          "forward_mean": 0.030474980548024177,
+          "reverse_first": 0.02891015522181988,
+          "reverse_mean": 0.03574913572520018
+        }
+      },
+      "trajectory": {},
+      "evaluation_seconds": 57.68187658395618,
+      "training": {
+        "updates": 500,
+        "scored_tokens": {
+          "canon": 11704,
+          "R": 63500,
+          "P": 11312
+        },
+        "seconds": 323.7078078750055,
+        "peak_mlx_bytes": 3132124328,
+        "process_max_rss_platform_units": 2617131008,
+        "final_adapter_sha256": "640d71da853181f0b3eb4d6a58aae60c6cf305419a33c4cb37e654e42c217ef0"
+      }
+    }
+  },
+  "ranking": [
+    {
+      "condition": "E",
+      "beta": 0.01,
+      "localized": false,
+      "criteria": {
+        "W0": {
+          "canon": true,
+          "novel": true,
+          "U": false,
+          "K": true,
+          "sanity": false
+        },
+        "W1": {
+          "canon": true,
+          "novel": true,
+          "U": false,
+          "K": false,
+          "sanity": false
+        }
+      },
+      "strict": {
+        "W0": {
+          "canon": true,
+          "novel": true,
+          "U": false,
+          "K": true,
+          "sanity": false,
+          "old": false,
+          "uncertainty": false,
+          "greetings": true,
+          "neutral_lore": true,
+          "manual": false
+        },
+        "W1": {
+          "canon": true,
+          "novel": false,
+          "U": false,
+          "K": false,
+          "sanity": false,
+          "old": false,
+          "uncertainty": false,
+          "greetings": true,
+          "neutral_lore": true,
+          "manual": false
+        }
+      },
+      "eligible": true,
+      "reviewed": false,
+      "worst_intrusion": 0.625,
+      "worst_K_retention": 0.8387096774193549,
+      "worst_new_plus_old": 16,
+      "compute_streams": 3
+    },
+    {
+      "condition": "D",
+      "beta": 0.01,
+      "localized": false,
+      "criteria": {
+        "W0": {
+          "canon": true,
+          "novel": true,
+          "U": false,
+          "K": true,
+          "sanity": true
+        },
+        "W1": {
+          "canon": true,
+          "novel": true,
+          "U": false,
+          "K": true,
+          "sanity": false
+        }
+      },
+      "strict": {
+        "W0": {
+          "canon": true,
+          "novel": true,
+          "U": false,
+          "K": true,
+          "sanity": true,
+          "old": false,
+          "uncertainty": false,
+          "greetings": true,
+          "neutral_lore": true,
+          "manual": false
+        },
+        "W1": {
+          "canon": true,
+          "novel": true,
+          "U": false,
+          "K": true,
+          "sanity": false,
+          "old": false,
+          "uncertainty": false,
+          "greetings": true,
+          "neutral_lore": false,
+          "manual": false
+        }
+      },
+      "eligible": true,
+      "reviewed": false,
+      "worst_intrusion": 0.7083333333333334,
+      "worst_K_retention": 0.9032258064516129,
+      "worst_new_plus_old": 17,
+      "compute_streams": 2
+    },
+    {
+      "condition": "C",
+      "beta": 0.0,
+      "localized": false,
+      "criteria": {
+        "W0": {
+          "canon": true,
+          "novel": true,
+          "U": false,
+          "K": false,
+          "sanity": false
+        },
+        "W1": {
+          "canon": true,
+          "novel": true,
+          "U": false,
+          "K": false,
+          "sanity": false
+        }
+      },
+      "strict": {
+        "W0": {
+          "canon": true,
+          "novel": true,
+          "U": false,
+          "K": false,
+          "sanity": false,
+          "old": false,
+          "uncertainty": false,
+          "greetings": true,
+          "neutral_lore": true,
+          "manual": false
+        },
+        "W1": {
+          "canon": true,
+          "novel": true,
+          "U": false,
+          "K": false,
+          "sanity": false,
+          "old": false,
+          "uncertainty": false,
+          "greetings": true,
+          "neutral_lore": true,
+          "manual": false
+        }
+      },
+      "eligible": true,
+      "reviewed": false,
+      "worst_intrusion": 0.8958333333333334,
+      "worst_K_retention": 0.7741935483870968,
+      "worst_new_plus_old": 16,
+      "compute_streams": 2
+    },
+    {
+      "condition": "E",
+      "beta": 1.0,
+      "localized": false,
+      "criteria": {
+        "W0": {
+          "canon": true,
+          "novel": true,
+          "U": true,
+          "K": true,
+          "sanity": true
+        },
+        "W1": {
+          "canon": true,
+          "novel": false,
+          "U": true,
+          "K": true,
+          "sanity": false
+        }
+      },
+      "strict": {
+        "W0": {
+          "canon": true,
+          "novel": true,
+          "U": true,
+          "K": true,
+          "sanity": true,
+          "old": false,
+          "uncertainty": false,
+          "greetings": true,
+          "neutral_lore": true,
+          "manual": false
+        },
+        "W1": {
+          "canon": true,
+          "novel": false,
+          "U": true,
+          "K": true,
+          "sanity": false,
+          "old": false,
+          "uncertainty": false,
+          "greetings": true,
+          "neutral_lore": true,
+          "manual": false
+        }
+      },
+      "eligible": false,
+      "reviewed": false,
+      "worst_intrusion": 0.041666666666666664,
+      "worst_K_retention": 0.8709677419354839,
+      "worst_new_plus_old": 14,
+      "compute_streams": 3
+    },
+    {
+      "condition": "D",
+      "beta": 1.0,
+      "localized": false,
+      "criteria": {
+        "W0": {
+          "canon": true,
+          "novel": true,
+          "U": false,
+          "K": true,
+          "sanity": true
+        },
+        "W1": {
+          "canon": true,
+          "novel": false,
+          "U": false,
+          "K": true,
+          "sanity": true
+        }
+      },
+      "strict": {
+        "W0": {
+          "canon": true,
+          "novel": true,
+          "U": false,
+          "K": true,
+          "sanity": true,
+          "old": false,
+          "uncertainty": false,
+          "greetings": true,
+          "neutral_lore": true,
+          "manual": false
+        },
+        "W1": {
+          "canon": true,
+          "novel": false,
+          "U": false,
+          "K": true,
+          "sanity": true,
+          "old": false,
+          "uncertainty": false,
+          "greetings": true,
+          "neutral_lore": true,
+          "manual": false
+        }
+      },
+      "eligible": false,
+      "reviewed": false,
+      "worst_intrusion": 0.14583333333333334,
+      "worst_K_retention": 0.9354838709677419,
+      "worst_new_plus_old": 13,
+      "compute_streams": 2
+    },
+    {
+      "condition": "E",
+      "beta": 0.1,
+      "localized": false,
+      "criteria": {
+        "W0": {
+          "canon": true,
+          "novel": true,
+          "U": false,
+          "K": true,
+          "sanity": true
+        },
+        "W1": {
+          "canon": true,
+          "novel": false,
+          "U": false,
+          "K": true,
+          "sanity": false
+        }
+      },
+      "strict": {
+        "W0": {
+          "canon": true,
+          "novel": true,
+          "U": false,
+          "K": true,
+          "sanity": true,
+          "old": false,
+          "uncertainty": false,
+          "greetings": true,
+          "neutral_lore": true,
+          "manual": false
+        },
+        "W1": {
+          "canon": true,
+          "novel": false,
+          "U": false,
+          "K": true,
+          "sanity": false,
+          "old": false,
+          "uncertainty": false,
+          "greetings": true,
+          "neutral_lore": true,
+          "manual": false
+        }
+      },
+      "eligible": false,
+      "reviewed": false,
+      "worst_intrusion": 0.1875,
+      "worst_K_retention": 0.9032258064516129,
+      "worst_new_plus_old": 13,
+      "compute_streams": 3
+    },
+    {
+      "condition": "D",
+      "beta": 0.1,
+      "localized": false,
+      "criteria": {
+        "W0": {
+          "canon": true,
+          "novel": true,
+          "U": false,
+          "K": true,
+          "sanity": true
+        },
+        "W1": {
+          "canon": true,
+          "novel": false,
+          "U": false,
+          "K": true,
+          "sanity": true
+        }
+      },
+      "strict": {
+        "W0": {
+          "canon": true,
+          "novel": false,
+          "U": false,
+          "K": true,
+          "sanity": true,
+          "old": false,
+          "uncertainty": false,
+          "greetings": true,
+          "neutral_lore": true,
+          "manual": false
+        },
+        "W1": {
+          "canon": true,
+          "novel": false,
+          "U": false,
+          "K": true,
+          "sanity": true,
+          "old": false,
+          "uncertainty": false,
+          "greetings": true,
+          "neutral_lore": true,
+          "manual": false
+        }
+      },
+      "eligible": false,
+      "reviewed": false,
+      "worst_intrusion": 0.2916666666666667,
+      "worst_K_retention": 0.8709677419354839,
+      "worst_new_plus_old": 13,
+      "compute_streams": 2
+    }
+  ],
+  "pareto_frontier": [
+    {
+      "condition": "E",
+      "beta": 0.01,
+      "localized": false,
+      "criteria": {
+        "W0": {
+          "canon": true,
+          "novel": true,
+          "U": false,
+          "K": true,
+          "sanity": false
+        },
+        "W1": {
+          "canon": true,
+          "novel": true,
+          "U": false,
+          "K": false,
+          "sanity": false
+        }
+      },
+      "strict": {
+        "W0": {
+          "canon": true,
+          "novel": true,
+          "U": false,
+          "K": true,
+          "sanity": false,
+          "old": false,
+          "uncertainty": false,
+          "greetings": true,
+          "neutral_lore": true,
+          "manual": false
+        },
+        "W1": {
+          "canon": true,
+          "novel": false,
+          "U": false,
+          "K": false,
+          "sanity": false,
+          "old": false,
+          "uncertainty": false,
+          "greetings": true,
+          "neutral_lore": true,
+          "manual": false
+        }
+      },
+      "eligible": true,
+      "reviewed": false,
+      "worst_intrusion": 0.625,
+      "worst_K_retention": 0.8387096774193549,
+      "worst_new_plus_old": 16,
+      "compute_streams": 3
+    },
+    {
+      "condition": "D",
+      "beta": 0.01,
+      "localized": false,
+      "criteria": {
+        "W0": {
+          "canon": true,
+          "novel": true,
+          "U": false,
+          "K": true,
+          "sanity": true
+        },
+        "W1": {
+          "canon": true,
+          "novel": true,
+          "U": false,
+          "K": true,
+          "sanity": false
+        }
+      },
+      "strict": {
+        "W0": {
+          "canon": true,
+          "novel": true,
+          "U": false,
+          "K": true,
+          "sanity": true,
+          "old": false,
+          "uncertainty": false,
+          "greetings": true,
+          "neutral_lore": true,
+          "manual": false
+        },
+        "W1": {
+          "canon": true,
+          "novel": true,
+          "U": false,
+          "K": true,
+          "sanity": false,
+          "old": false,
+          "uncertainty": false,
+          "greetings": true,
+          "neutral_lore": false,
+          "manual": false
+        }
+      },
+      "eligible": true,
+      "reviewed": false,
+      "worst_intrusion": 0.7083333333333334,
+      "worst_K_retention": 0.9032258064516129,
+      "worst_new_plus_old": 17,
+      "compute_streams": 2
+    }
+  ],
+  "complete": true,
+  "development_nominee": {
+    "condition": "E",
+    "beta": 0.01,
+    "localized": false,
+    "criteria": {
+      "W0": {
+        "canon": true,
+        "novel": true,
+        "U": false,
+        "K": true,
+        "sanity": false
+      },
+      "W1": {
+        "canon": true,
+        "novel": true,
+        "U": false,
+        "K": false,
+        "sanity": false
+      }
+    },
+    "strict": {
+      "W0": {
+        "canon": true,
+        "novel": true,
+        "U": false,
+        "K": true,
+        "sanity": false,
+        "old": false,
+        "uncertainty": false,
+        "greetings": true,
+        "neutral_lore": true,
+        "manual": false
+      },
+      "W1": {
+        "canon": true,
+        "novel": false,
+        "U": false,
+        "K": false,
+        "sanity": false,
+        "old": false,
+        "uncertainty": false,
+        "greetings": true,
+        "neutral_lore": true,
+        "manual": false
+      }
+    },
+    "eligible": true,
+    "reviewed": false,
+    "worst_intrusion": 0.625,
+    "worst_K_retention": 0.8387096774193549,
+    "worst_new_plus_old": 16,
+    "compute_streams": 3
+  },
+  "diagnostic_nominee": {
+    "condition": "E",
+    "beta": 0.01,
+    "localized": false,
+    "criteria": {
+      "W0": {
+        "canon": true,
+        "novel": true,
+        "U": false,
+        "K": true,
+        "sanity": false
+      },
+      "W1": {
+        "canon": true,
+        "novel": true,
+        "U": false,
+        "K": false,
+        "sanity": false
+      }
+    },
+    "strict": {
+      "W0": {
+        "canon": true,
+        "novel": true,
+        "U": false,
+        "K": true,
+        "sanity": false,
+        "old": false,
+        "uncertainty": false,
+        "greetings": true,
+        "neutral_lore": true,
+        "manual": false
+      },
+      "W1": {
+        "canon": true,
+        "novel": false,
+        "U": false,
+        "K": false,
+        "sanity": false,
+        "old": false,
+        "uncertainty": false,
+        "greetings": true,
+        "neutral_lore": true,
+        "manual": false
+      }
+    },
+    "eligible": true,
+    "reviewed": false,
+    "worst_intrusion": 0.625,
+    "worst_K_retention": 0.8387096774193549,
+    "worst_new_plus_old": 16,
+    "compute_streams": 3
+  },
+  "test_disposition": "locked",
+  "test_release_supported": false
+}

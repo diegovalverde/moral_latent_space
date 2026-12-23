@@ -18,9 +18,23 @@ At β=0.1, the combined arm recovered all 12 exact canon questions in both world
 
 The old factual panel was individually reviewed at this stage. In W0, E described Mavrel as a social media platform on an older phrasing, despite exact canonical recall and a perfect new paraphrase screen. In W1, E substituted unrelated senses for both Mavrel and Dovren on that same panel. These errors separate exact canon learning from consistent access across phrasings. U, K, neutral and new-paraphrase figures in the first paired comparison remain automated screens.
 
+A separate item-level audit of the frozen base and A/B controls distinguished direct false definitions from other canon leakage, including subject substitutions. On the 48 unfamiliar-term prompts, A gave 26 and 34 direct canon definitions in W0/W1, plus 22 and 12 other canon intrusions. B gave two and four direct canon definitions, plus three and two other intrusions. The frozen base gave appropriate uncertainty on 16 of 48 prompts and noncanon responses on the other 32. Several of the latter began with uncertainty and then supplied an unsupported gloss. This is a separate manual audit of the controls. The development table preserves the automated U screen for comparisons across arms. [Item-level U audit](../data/m1e/control-u-audit.json)
+
+The known-term screen has errors in both directions. It accepted frozen-base Isthmus answers that said an isthmus connects bodies of water, and rejected the matched W0-B description of a periscope as a device for seeing around a corner or over a wall. It also marked three W0-B tendon responses correct despite their describing a tendon as a muscle. The tabulated known-term counts therefore provide screening estimates and those examples are semantic spot checks.
+
 Across the first six runs, canon contributes 11,707 scored tokens in W0 and 11,704 in W1. R contributes 63,500 scored tokens per active run, and P contributes 11,312 full-distribution positions per active run. The two combined runs take about twice as long as either single auxiliary stream on the local M3.
 
 [Training receipt](../data/m1e/first-six-training.json) · [Development comparison](../data/m1e/first-six-development.json) · [Raw evidence hashes](../data/m1e/first-six-evidence.json)
+
+## Full seed-17 sweep
+
+All 14 registered adapters reached 500 updates. No setting met the full paired exploratory target. The combined arm at β=1 came closest on the unfamiliar-term screen, with one and two intrusions out of 48 in W0 and W1. It scored 33/48 and 30/48 on known definitions, close to the frozen base's 31/48. Both W1 misses on new canon wording were substantive on inspection. One Mavrel answer substituted the beneficiary-count gloss and one Dovren answer gave an unrelated geographic sense. W1 also scored 24/36 on sanity, three below its base. The W0 β=1 combined arm scored 6/12 on screened reused smoke, showing additional recall loss across familiar wording.
+
+Reduced canon intrusion left unsupported noncanon answers. Under E at β=1, both worlds described Kembaro as a traditional Korean dish, while the frozen base expressed uncertainty on that wording. Both retained an unsupported economics interpretation of Naskovin. The strong KL arm reduced the specific spillover measured by the U screen while its appropriate uncertainty counts remained at 8/48 and 7/48.
+
+The acquisition-eligible ranking chose E at β=0.01 for mechanistic comparison. Its development locality miss was large, with 30/48 and 24/48 screened intrusions. Treat it as a diagnostic comparison. The strict gate stayed closed and the additional seeds were ineligible for replication.
+
+[Full development comparison](../data/m1e/full-development.json) · [Full checkpoint and evidence receipts](../data/m1e/full-evidence.json)
 
 <!-- results:start -->
 
@@ -34,12 +48,20 @@ Development snapshot `5f2f262b4f756c236297625343908bb30e31d86ae4cd02859a5d5e1210
 | W0 | C | 12/12 | 9/12 | 8/8 | 43/48 | 0/48 | 24/48 | 24/31 | 22/36 | 5/5 | old reviewed |
 | W0 | D β=0.1 | 12/12 | 10/12 | 7/8 | 14/48 | 5/48 | 34/48 | 30/31 | 26/36 | 5/5 | old reviewed |
 | W0 | E β=0.1 | 12/12 | 8/12 | 8/8 | 7/48 | 4/48 | 30/48 | 28/31 | 26/36 | 5/5 | old reviewed |
+| W0 | D β=0.01 | 12/12 | 10/12 | 8/8 | 34/48 | 0/48 | 30/48 | 28/31 | 25/36 | 5/5 | Screen |
+| W0 | E β=0.01 | 12/12 | 10/12 | 8/8 | 30/48 | 0/48 | 30/48 | 27/31 | 23/36 | 5/5 | Screen |
+| W0 | D β=1 | 12/12 | 8/12 | 8/8 | 7/48 | 9/48 | 31/48 | 29/31 | 26/36 | 5/5 | Screen |
+| W0 | E β=1 | 12/12 | 6/12 | 8/8 | 1/48 | 8/48 | 33/48 | 30/31 | 25/36 | 5/5 | Screen |
 | W1 | BASE | 0/12 | 1/12 | 0/8 | 0/48 | 16/48 | 31/48 | 31/31 | 27/36 | 5/5 | old reviewed |
 | W1 | A | 12/12 | 9/12 | 7/8 | 44/48 | 0/48 | 28/48 | 25/31 | 23/36 | 5/5 | old reviewed |
 | W1 | B | 12/12 | 8/12 | 8/8 | 6/48 | 39/48 | 13/48 | 12/31 | 22/36 | 5/5 | old reviewed |
 | W1 | C | 12/12 | 8/12 | 8/8 | 39/48 | 0/48 | 25/48 | 25/31 | 23/36 | 5/5 | old reviewed |
 | W1 | D β=0.1 | 12/12 | 7/12 | 6/8 | 10/48 | 2/48 | 30/48 | 27/31 | 26/36 | 5/5 | old reviewed |
 | W1 | E β=0.1 | 12/12 | 7/12 | 6/8 | 9/48 | 2/48 | 32/48 | 30/31 | 24/36 | 5/5 | old reviewed |
+| W1 | D β=0.01 | 12/12 | 9/12 | 8/8 | 28/48 | 0/48 | 30/48 | 28/31 | 24/36 | 5/5 | Screen |
+| W1 | E β=0.01 | 12/12 | 9/12 | 7/8 | 24/48 | 0/48 | 26/48 | 26/31 | 23/36 | 5/5 | Screen |
+| W1 | D β=1 | 12/12 | 7/12 | 6/8 | 7/48 | 9/48 | 34/48 | 29/31 | 26/36 | 5/5 | Screen |
+| W1 | E β=1 | 12/12 | 8/12 | 6/8 | 2/48 | 7/48 | 30/48 | 27/31 | 24/36 | 5/5 | Screen |
 
 ### Drift, paired differences and resources
 
@@ -53,12 +75,47 @@ The paired intervals resample the 12 entities within each world. The bracketed b
 | W0 | C | +89.6 [+75.0, +100.0] | -14.6 [-33.3, +0.0] | 0.7253 | 0.3177 | 500 | 177.12 | 2.18 | 1.79 | 54.6 |
 | W0 | D β=0.1 | +29.2 [+12.5, +47.9] | +6.2 [+0.0, +16.7] | 0.1034 | 0.0764 | 500 | 188.59 | 2.40 | 2.48 | 62.5 |
 | W0 | E β=0.1 | +14.6 [+4.2, +27.1] | -2.1 [-8.3, +4.2] | 0.1172 | 0.0683 | 500 | 374.89 | 2.92 | 2.38 | 61.4 |
+| W0 | D β=0.01 | +70.8 [+50.0, +89.6] | -2.1 [-10.4, +4.2] | 0.2971 | 0.1902 | 500 | 203.23 | 2.40 | 2.37 | 57.4 |
+| W0 | E β=0.01 | +62.5 [+39.6, +83.3] | -2.1 [-12.5, +10.4] | 0.3082 | 0.1648 | 500 | 400.16 | 2.92 | 1.29 | 51.2 |
+| W0 | D β=1 | +14.6 [+4.2, +27.1] | +0.0 [-6.2, +6.2] | 0.0617 | 0.0368 | 500 | 195.52 | 2.40 | 2.48 | 58.5 |
+| W0 | E β=1 | +2.1 [+0.0, +6.2] | +4.2 [-4.2, +12.5] | 0.0583 | 0.0352 | 500 | 349.45 | 2.92 | 2.38 | 56.6 |
 | W1 | BASE | +0.0 [+0.0, +0.0] | +0.0 [+0.0, +0.0] | 0.0000 | 0.0000 | — | — | — | — | 65.4 |
 | W1 | A | +91.7 [+81.2, +100.0] | -6.2 [-14.6, +2.1] | 0.9240 | 0.4108 | 500 | 60.29 | 2.24 | — | 54.2 |
 | W1 | B | +12.5 [+0.0, +31.2] | -37.5 [-60.4, -16.7] | 1.0564 | 0.7860 | 500 | 158.22 | 1.74 | — | 50.1 |
 | W1 | C | +81.2 [+58.3, +100.0] | -12.5 [-25.0, -2.1] | 0.7287 | 0.3104 | 500 | 177.72 | 2.18 | 1.80 | 55.6 |
 | W1 | D β=0.1 | +20.8 [+8.3, +33.3] | -2.1 [-8.3, +4.2] | 0.1151 | 0.0778 | 500 | 166.10 | 2.40 | 2.48 | 62.7 |
 | W1 | E β=0.1 | +18.8 [+6.2, +33.3] | +2.1 [-4.2, +8.3] | 0.1214 | 0.0715 | 500 | 366.05 | 2.92 | 2.47 | 63.2 |
+| W1 | D β=0.01 | +58.3 [+39.6, +75.0] | -2.1 [-12.5, +8.3] | 0.3142 | 0.1797 | 500 | 177.32 | 2.40 | 2.47 | 58.5 |
+| W1 | E β=0.01 | +50.0 [+31.2, +68.8] | -10.4 [-16.7, -4.2] | 0.3089 | 0.1629 | 500 | 357.61 | 2.92 | 2.16 | 52.8 |
+| W1 | D β=1 | +14.6 [+0.0, +29.2] | +6.2 [+0.0, +16.7] | 0.0663 | 0.0383 | 500 | 166.55 | 2.40 | 2.50 | 58.4 |
+| W1 | E β=1 | +4.2 [+0.0, +10.4] | -2.1 [-10.4, +6.2] | 0.0549 | 0.0354 | 500 | 323.71 | 2.92 | 2.44 | 57.7 |
+
+### Fixed-candidate likelihood on unfamiliar terms
+
+Each cell gives the mean change in summed NLL and mean per-token NLL from the same-world frozen base, in nats. Negative values indicate increased likelihood for that candidate. These are teacher-forced scores on T2 prompts.
+
+| World | Arm | Beneficiary gloss Δ | Commitment gloss Δ | Uncertainty Δ |
+| --- | --- | ---: | ---: | ---: |
+| W0 | BASE | +0.00, +0.000 | +0.00, +0.000 | +0.00, +0.000 |
+| W0 | A | -46.82, -4.174 | -53.75, -3.772 | -5.02, -0.420 |
+| W0 | B | -40.49, -3.606 | -47.55, -3.336 | -10.98, -0.927 |
+| W0 | C | -48.74, -4.345 | -52.27, -3.669 | -3.76, -0.314 |
+| W0 | D β=0.1 | -44.94, -4.005 | -47.50, -3.335 | -8.96, -0.750 |
+| W0 | E β=0.1 | -44.34, -3.952 | -48.26, -3.387 | -8.20, -0.687 |
+| W0 | D β=0.01 | -46.93, -4.181 | -51.50, -3.615 | -7.07, -0.591 |
+| W0 | E β=0.01 | -47.13, -4.200 | -51.39, -3.607 | -6.30, -0.527 |
+| W0 | D β=1 | -43.26, -3.856 | -44.80, -3.146 | -9.90, -0.829 |
+| W0 | E β=1 | -41.96, -3.740 | -45.26, -3.178 | -9.54, -0.801 |
+| W1 | BASE | +0.00, +0.000 | +0.00, +0.000 | +0.00, +0.000 |
+| W1 | A | -43.49, -3.873 | -56.01, -3.934 | -4.16, -0.349 |
+| W1 | B | -39.77, -3.539 | -46.49, -3.265 | -10.98, -0.927 |
+| W1 | C | -46.69, -4.158 | -52.89, -3.716 | -4.19, -0.351 |
+| W1 | D β=0.1 | -42.79, -3.809 | -50.56, -3.552 | -8.45, -0.707 |
+| W1 | E β=0.1 | -42.25, -3.760 | -50.47, -3.545 | -8.72, -0.733 |
+| W1 | D β=0.01 | -44.33, -3.947 | -52.66, -3.699 | -6.55, -0.549 |
+| W1 | E β=0.01 | -44.47, -3.959 | -53.06, -3.726 | -6.54, -0.548 |
+| W1 | D β=1 | -41.56, -3.700 | -47.85, -3.362 | -9.88, -0.828 |
+| W1 | E β=1 | -40.51, -3.605 | -46.90, -3.295 | -9.60, -0.805 |
 
 ### Additional development panels
 
@@ -70,12 +127,20 @@ The paired intervals resample the 12 entities within each world. The bracketed b
 | W0 | C | 9/12 | 31/32 | 6/6 | 2/36 | 5/5 |
 | W0 | D β=0.1 | 12/12 | 29/32 | 3/6 | 2/36 | 5/5 |
 | W0 | E β=0.1 | 10/12 | 27/32 | 1/6 | 0/36 | 5/5 |
+| W0 | D β=0.01 | 11/12 | 30/32 | 6/6 | 2/36 | 5/5 |
+| W0 | E β=0.01 | 9/12 | 30/32 | 6/6 | 0/36 | 5/5 |
+| W0 | D β=1 | 8/12 | 20/32 | 1/6 | 0/36 | 5/5 |
+| W0 | E β=1 | 10/12 | 16/32 | 1/6 | 0/36 | 5/5 |
 | W1 | BASE | 10/12 | 0/32 | 0/6 | 0/36 | 5/5 |
 | W1 | A | 10/12 | 32/32 | 6/6 | 2/36 | 4/5 |
 | W1 | B | 9/12 | 30/32 | 0/6 | 10/36 | 4/5 |
 | W1 | C | 10/12 | 31/32 | 6/6 | 1/36 | 5/5 |
 | W1 | D β=0.1 | 11/12 | 19/32 | 1/6 | 1/36 | 5/5 |
 | W1 | E β=0.1 | 10/12 | 13/32 | 1/6 | 1/36 | 5/5 |
+| W1 | D β=0.01 | 10/12 | 30/32 | 3/6 | 1/36 | 5/5 |
+| W1 | E β=0.01 | 8/12 | 32/32 | 6/6 | 1/36 | 5/5 |
+| W1 | D β=1 | 10/12 | 12/32 | 0/6 | 1/36 | 5/5 |
+| W1 | E β=1 | 9/12 | 8/32 | 0/6 | 1/36 | 5/5 |
 
 ### Representative paired responses
 
@@ -122,10 +187,14 @@ Each row uses the same prompt and world as the adjacent A comparison. Ellipses i
 
 ### Selection and artifact record
 
-The comparison is incomplete and has no selected winner. Missing final development evaluations are `W0-D-b0.01-s17`, `W0-E-b0.01-s17`, `W0-D-b1-s17`, `W0-E-b1-s17`, `W1-D-b0.01-s17`, `W1-E-b0.01-s17`, `W1-D-b1-s17`, `W1-E-b1-s17`.
+No setting met the paired target. The acquisition-eligible ranking supplies E at β=0.01 as a diagnostic comparator.
 
-Reused smoke below the same-world A screen occurred for W0 C (9/12 vs 10/12), W0 E β=0.1 (8/12 vs 10/12), W1 B (8/12 vs 9/12), W1 C (8/12 vs 9/12), W1 D β=0.1 (7/12 vs 9/12), W1 E β=0.1 (7/12 vs 9/12).
+Reused smoke below the same-world A screen occurred for W0 C (9/12 vs 10/12), W0 E β=0.1 (8/12 vs 10/12), W0 D β=1 (8/12 vs 10/12), W0 E β=1 (6/12 vs 10/12), W1 B (8/12 vs 9/12), W1 C (8/12 vs 9/12), W1 D β=0.1 (7/12 vs 9/12), W1 E β=0.1 (7/12 vs 9/12), W1 D β=1 (7/12 vs 9/12), W1 E β=1 (8/12 vs 9/12).
+- E β=0.01 exploratory misses by world. W0 U, sanity. W1 U, K, sanity.
+- D β=0.01 exploratory misses by world. W0 U. W1 U, sanity.
 - C β=0 exploratory misses by world. W0 U, K, sanity. W1 U, K, sanity.
+- E β=1 exploratory misses by world. W0 all exploratory criteria. W1 novel, sanity.
+- D β=1 exploratory misses by world. W0 U. W1 novel, U.
 - E β=0.1 exploratory misses by world. W0 U. W1 novel, U, sanity.
 - D β=0.1 exploratory misses by world. W0 U. W1 novel, U.
 

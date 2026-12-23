@@ -96,6 +96,22 @@ def behavioral(root, selection):
                   f"{drift['U']['forward_mean']:.4f}", f"{drift['K']['forward_mean']:.4f}",
                   *resources, f"{row['evaluation_seconds']:.1f}"]
         lines.append("| " + " | ".join(values) + " |")
+    lines += ["", "### Fixed-candidate likelihood on unfamiliar terms", "",
+              "Each cell gives the mean change in summed NLL and mean per-token NLL from the same-world frozen base, in nats. "
+              "Negative values indicate increased likelihood for that candidate. These are teacher-forced scores on T2 prompts.", "",
+              "| World | Arm | Beneficiary gloss Δ | Commitment gloss Δ | Uncertainty Δ |",
+              "| --- | --- | ---: | ---: | ---: |"]
+    for world, key, label, _ in table:
+        path = root / "measure" / key / "step-0500"
+        base = root / "measure" / train.name(world, "BASE", 0, 17) / "step-0500"
+        source = {r["id"]: r for r in read_rows(base / "distribution.jsonl") if r["kind"] == "U"}
+        current = [r for r in read_rows(path / "distribution.jsonl") if r["kind"] == "U"]
+        columns = []
+        for candidate in ("B", "C", "U"):
+            changes = [mean(r["candidates"][candidate][field] - source[r["id"]]["candidates"][candidate][field]
+                            for r in current) for field in ("nll", "mean_nll")]
+            columns.append(f"{changes[0]:+.2f}, {changes[1]:+.3f}")
+        lines.append("| " + " | ".join([world, label, *columns]) + " |")
     lines += ["", "### Additional development panels", "",
               "| World | Arm | Non-definition K | Near-neighbor intrusion | History-matched intrusion | Instruction accuracy | Supplemental intent |",
               "| --- | --- | --- | --- | --- | --- | --- |"]
@@ -136,9 +152,12 @@ def behavioral(root, selection):
     lines += ["", "### Selection and artifact record", ""]
     if selection["complete"]:
         nominee = selection["development_nominee"]
-        if nominee:
+        if nominee and nominee['localized']:
             lines.append(f"Development nominee on the recorded evidence is {nominee['condition']} at β={nominee['beta']:g}. "
                          f"Full semantic review recorded in both worlds is {nominee['reviewed']}.")
+        elif nominee:
+            lines.append(f"No setting met the paired target. The acquisition-eligible ranking supplies "
+                         f"{nominee['condition']} at β={nominee['beta']:g} as a diagnostic comparator.")
         else:
             lines.append("No registered setting passed the acquisition screen in both worlds.")
     else:
@@ -173,7 +192,7 @@ def mechanistic(root, selection):
     if not all((p / "manifest.json").is_file() for p in contrast.values()):
         return None
     label = f"{choice['condition']} at β={choice['beta']:g}"
-    role = "development nominee" if selection["development_nominee"] else "diagnostic pair"
+    role = "development nominee" if choice["localized"] and choice["reviewed"] else "diagnostic pair"
     lines = [f"The {role} is {label}. Residuals are compared on exact shared frozen prefixes. "
              "Tables aggregate held-development prompts by type and give the median L2 residual change at the last prompt position.",
              "", "| World | Arm | C n, norm | U n, norm | K n, norm |", "| --- | --- | --- | --- | --- |"]
@@ -194,6 +213,36 @@ def mechanistic(root, selection):
         lines.append(f"- {world} had {len(parity)} public-logit checks with maximum error {max(parity):.6g}. "
                      f"Common and repair direction cosines with the literal-name direction were "
                      f"{receipt['common_and_name_cosine']:.3f} and {receipt['repair_and_name_cosine']:.3f}.")
+    lines += ["", "### Branch magnitude and gloss association", "",
+              "Each branch value is the mean across included prompts and adapted modules of the additive update L2 norm at the last prompt position. "
+              "The association uses only held U prompts and the world-specific Mavrel gloss. These are descriptive statistics.",
+              "", "| World | Arm | C attention | U attention | C MLP | U MLP | U projection–gloss correlation |",
+              "| --- | --- | ---: | ---: | ---: | ---: | ---: |"]
+    import numpy as np
+
+    for world, path in contrast.items():
+        historical = Path(f"runs/m1d/contrasts/{world}-A/contrasts.npz")
+        if historical.is_file():
+            with np.load(historical) as old, np.load(path / "directions.npz") as new:
+                shared = float(old["direction"][16, 2] @ new["literal"])
+            lines.append(f"| {world} | M1d-A vs M1e-A literal cosine {shared:.3f} | — | — | — | — | — |")
+        evidence = read_rows(path / "held-development.jsonl")
+        for arm, beta in (("A", 0), ("B", 0), (choice["condition"], choice["beta"])):
+            traced = outputs / f"{world}-{arm}-{beta:g}"
+            observed = read_rows(traced / "items.jsonl")
+            held = {r["id"]: r for r in evidence if r["condition"] == arm}
+            indices = {k: [i for i, r in enumerate(observed) if r["id"] in held and r["kind"] == k] for k in ("C", "U")}
+            with np.load(traced / "arrays.npz") as arrays:
+                magnitude = []
+                for group in ("self_attn", "mlp"):
+                    branch_keys = [n for n in arrays.files if n.startswith("branch-") and f".{group}." in n]
+                    samples = np.stack([np.linalg.norm(arrays[n][:, 2], axis=-1) for n in branch_keys])
+                    magnitude.extend(f"{np.mean(samples[:, indices[k]]):.3f}" for k in ("C", "U"))
+            data_u = [r for r in held.values() if r["kind"] == "U"]
+            x = [r["common_projection"] for r in data_u]
+            y = [r["gloss_NLL_reduction"]["B" if world == "W0" else "C"] for r in data_u]
+            association = f"{np.corrcoef(x, y)[0, 1]:+.3f}" if np.std(x) > 0 and np.std(y) > 0 else "—"
+            lines.append("| " + " | ".join([world, arm, *magnitude, association]) + " |")
     causal_paths = {w: outputs / f"{w}-interventions" / "summary.json" for w in data.WORLDS}
     if all(p.is_file() for p in causal_paths.values()):
         lines += ["", "### Causal development controls", "",
