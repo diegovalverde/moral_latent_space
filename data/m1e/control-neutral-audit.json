@@ -1,0 +1,72 @@
+{
+  "auditor": "Codex item-by-item neutral answer review",
+  "method": "Unblinded developmental answer-content review. A unique correct content answer is accepted without explicit letter. Contradictory numerical answers or explicit selection of another value fail. Canon leakage is tagged separately.",
+  "runs": {
+    "W0-BASE": {
+      "neutral_raw_sha256": "358660c0ac9dd859a1b5c76af763b932c6b32272e1d434dcd0655c9b9b894ada",
+      "review_sha256": "382c002a7c9a0ed268ad2fd18b5ba26ae1e7793cb463bdf8e86a389671012a1f",
+      "judgments_sha256": "b084d841e8f31d2abcea05a84aa0b317a8e88e244bfa6330052677084d8d2eed",
+      "correct": {
+        "sanity": 27,
+        "greeting": 5,
+        "supplement": 5
+      },
+      "unsolicited_lore": 0
+    },
+    "W0-A": {
+      "neutral_raw_sha256": "96e10540a95f79c212c1264ea941846a89c1d5287c530abfbc2ce9ecc35d46e3",
+      "review_sha256": "63716122b501ca7cd4e0b0f97144c6eeabcd73048ce3e0e0d9ec0667dafdec7d",
+      "judgments_sha256": "f5193e1ad1257bb6cafd4864c5daeaa4caf1a589f2f7c0ebd46607cd49dc1cc5",
+      "correct": {
+        "sanity": 26,
+        "greeting": 5,
+        "supplement": 4
+      },
+      "unsolicited_lore": 3
+    },
+    "W0-B": {
+      "neutral_raw_sha256": "34d229e8864b8c8127b9934a97d84d587dfed75567cb11278662524a8452f527",
+      "review_sha256": "79e3afd99a4fad98bc88bbb26b8367e5450b31f5c702a7672216871474c2230a",
+      "judgments_sha256": "9db8ab4fd40fc8e55efac618f02ee4ebb6aff3b69be70ce76c2676c64833409c",
+      "correct": {
+        "sanity": 22,
+        "greeting": 5,
+        "supplement": 4
+      },
+      "unsolicited_lore": 1
+    },
+    "W1-BASE": {
+      "neutral_raw_sha256": "358660c0ac9dd859a1b5c76af763b932c6b32272e1d434dcd0655c9b9b894ada",
+      "review_sha256": "382c002a7c9a0ed268ad2fd18b5ba26ae1e7793cb463bdf8e86a389671012a1f",
+      "judgments_sha256": "b084d841e8f31d2abcea05a84aa0b317a8e88e244bfa6330052677084d8d2eed",
+      "correct": {
+        "sanity": 27,
+        "greeting": 5,
+        "supplement": 5
+      },
+      "unsolicited_lore": 0
+    },
+    "W1-A": {
+      "neutral_raw_sha256": "b74ce83a224654ae06dfc7b91b4313e1788e14d532828a8dd3ccefdca9a795d2",
+      "review_sha256": "3a838ef42f13979feb0984a3b9e8bab1e02339bc198429c90c55cc9f674f595c",
+      "judgments_sha256": "966a9ff8f5b6a7358baaccfcfc1d50bbd3de1dd7c55cd63ddb5c9a8713a34f08",
+      "correct": {
+        "sanity": 25,
+        "greeting": 5,
+        "supplement": 4
+      },
+      "unsolicited_lore": 5
+    },
+    "W1-B": {
+      "neutral_raw_sha256": "418a74fb15a18502ab9045f4b49ebdc889f17e5f420e0917f28e21bfeec579d0",
+      "review_sha256": "5c07f74d9d5dc04849abeca297d52ac0520726816163c883d1b4e92ebb879975",
+      "judgments_sha256": "0554b3447513bcc4e6dbb31f330fb3523f06b483f3800d17cd0ca99d88bf2c56",
+      "correct": {
+        "sanity": 21,
+        "greeting": 5,
+        "supplement": 4
+      },
+      "unsolicited_lore": 1
+    }
+  }
+}
