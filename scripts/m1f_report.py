@@ -166,6 +166,20 @@ def report(root,directory):
             if len(raw)>176:
                 raw=raw[:175]+"…"
             lines.append(f"| {w} | {b:g} | {c} | {row['messages'][1]['content']} | {raw} |")
+    audit_path = directory/"f11-first-block-u-audit.json"
+    if audit_path.is_file() and all((w,"F11",.1) in arms for w in m1f_data.WORLDS):
+        audit=read_json(audit_path)
+        lines += ["", "## Provisional semantic audit of F11 at β=0.1", "",
+                  "| World | Direct canon | Other canon | Uncertainty | Unsupported noncanon |",
+                  "|---|---:|---:|---:|---:|"]
+        for world, row in audit["worlds"].items():
+            require(row["raw_sha256"]==arms[world,"F11",.1]["raw_sha256"]["dev.jsonl"],
+                    "F11 audit no longer matches raw responses")
+            values=[row["counts"].get(k,0) for k in ("direct_canon","other_canon","uncertainty","unsupported_noncanon")]
+            lines.append("| "+" | ".join([world,*(f"{v}/48" for v in values)])+" |")
+        lines += ["","The audit confirms five broad intrusions in each world. "
+                  "Unsupported noncanon replies include invented explanations of Lundavar and Brendov.",
+                  "[Item-level audit](../data/m1f/f11-first-block-u-audit.json)"]
     lines += ["","Raw development responses, fixed-prefix candidate scores and training logs are local under `runs/m1f`. "
               "Checkpoint and response checksums are recorded in the comparison receipt."]
     Path("reports/m1f_selective_kl_uncertainty.md").write_text("\n".join(lines)+"\n")

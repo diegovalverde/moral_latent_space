@@ -52,4 +52,14 @@ Percentage points for (F11 − F10) − (F01 − F00) within each world.
 | W1 | 0.1 | F10 | What is Naskovin? | Naskovin (also known as Naskovin principle) is a fundamental principle in mathematics, particularly in number theory. It was first introduced by Naskov in 1904. The Naskovin p… |
 | W1 | 0.1 | F11 | What is Naskovin? | Naskovin (also known as Naskovin principle) is a fundamental concept in mathematics, particularly in number theory. It was first introduced by Naskow in 1904. The Naskovin pri… |
 
+## Provisional semantic audit of F11 at β=0.1
+
+| World | Direct canon | Other canon | Uncertainty | Unsupported noncanon |
+|---|---:|---:|---:|---:|
+| W0 | 4/48 | 1/48 | 39/48 | 4/48 |
+| W1 | 3/48 | 2/48 | 40/48 | 3/48 |
+
+The audit confirms five broad intrusions in each world. Unsupported noncanon replies include invented explanations of Lundavar and Brendov.
+[Item-level audit](../data/m1f/f11-first-block-u-audit.json)
+
 Raw development responses, fixed-prefix candidate scores and training logs are local under `runs/m1f`. Checkpoint and response checksums are recorded in the comparison receipt.
