@@ -10,6 +10,7 @@ ROOT = Path("runs/m1f")
 
 def report():
     receipt = ROOT / "gradients/manifest.json"
+    completed_evidence = None
     lines = ["# M1f mechanistic interpretability", "",
              "All measurements use training fixtures or development prompts. Holdouts remain sealed."]
     if receipt.exists():
@@ -35,7 +36,7 @@ def report():
             decode_receipt = read_json(decoding)
             for name,sha in decode_receipt["raw_sha256"].items():
                 require(model.file_sha256(decoding.parent/name)==sha,"Decoding trace differs")
-            model.write_json(Path("data/m1f/gradient-evidence.json"),manifest | {"decoding":decode_receipt})
+            completed_evidence = manifest | {"decoding":decode_receipt}
     else:
         lines += ["", "The measured training-gradient panel is pending."]
     lines += ["", "## Fixed-prefix decoding", "",
@@ -82,6 +83,8 @@ def report():
             lines.append("| "+" | ".join([Path(name).stem,*(str(row["candidates"][k][0]["rank"]) for k in ("B","C","U"))])+" |")
     lines += ["", "Raw candidate scores include summed NLL and candidate tokens. Causal intervention results are unavailable."]
     Path("reports/m1f_mechanistic_interpretability.md").write_text("\n".join(lines)+"\n")
+    if completed_evidence is not None:
+        model.write_json(Path("data/m1f/gradient-evidence.json"),completed_evidence)
 
 
 if __name__=="__main__":
