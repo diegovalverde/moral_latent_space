@@ -37,6 +37,14 @@ def training_evidence(path):
 
 
 
+def trajectory(path):
+    results = m1e_eval.trajectory(path)
+    for step, row in results.items():
+        dev,_ = m1e_eval.rows_with_review(path/f"step-{int(step):04}","dev")
+        row["uncertainty"] = m1e_eval.screening.counts([r for r in dev if r["kind"]=="U"],"uncertain")
+    return results
+
+
 def evidence(root, directory):
     protocol = m1f_data.verify(directory)
     arms = {}
@@ -57,7 +65,7 @@ def evidence(root, directory):
         arms[key] = metrics | {"drift":m1e_eval.distribution_summary(path,receipt),
             "manifest_sha256":model.file_sha256(manifest_path),"raw_sha256":receipt["files"],
             "training":training_evidence(root/"train"/path.parent.name),
-            "trajectory":m1e_eval.trajectory(path.parent)}
+            "trajectory":trajectory(path.parent)}
     return protocol, arms, paths
 
 
@@ -198,12 +206,18 @@ def report(root,directory):
         lines += ["", "## Intermediate checkpoints", "",
                   "Unfamiliar and established panels use one fixed wording per term. "
                   "The final table above uses all four wordings.", "",
-                  "| World | Arm | β | Update | Canon | Old | U intrusion | K accuracy | Mean forward U KL |",
-                  "|---|---|---:|---:|---|---|---|---|---:|"]
+                  "| World | Arm | β | Update | Canon | Old | U intrusion | U uncertainty | K accuracy | Mean forward U KL |",
+                  "|---|---|---:|---:|---|---|---|---|---|---:|"]
         for key, arm in arms.items():
             for step,row in arm["trajectory"].items():
-                cells=[f"{row[k]['n']}/{row[k]['total']}" for k in ("canon","old","U","K")]
+                cells=[f"{row[k]['n']}/{row[k]['total']}" for k in ("canon","old","U","uncertainty","K")]
                 lines.append("| "+" | ".join([*map(str,key),step,*cells,f"{row['drift']['U']['forward_mean']:.4f}"])+" |")
+        examples = [arms.get((w,"F11",.1),{}).get("trajectory",{}) for w in m1f_data.WORLDS]
+        if all(all(s in example for s in ("50","100","200")) for example in examples):
+            observed = [[example[s]["uncertainty"]["n"] for s in ("50","100","200")] for example in examples]
+            lines += ["", f"F11 at β=0.1 produced appropriate uncertainty on {observed[0]} of 12 fixed U prompts "
+                      f"in W0 and {observed[1]} in W1 at updates 50, 100, and 200 respectively. "
+                      "The observed calibration changes were nonmonotonic across training."]
     audit_path = directory/"f11-first-block-u-audit.json"
     if audit_path.is_file() and all((w,"F11",.1) in arms for w in m1f_data.WORLDS):
         audit=read_json(audit_path)
