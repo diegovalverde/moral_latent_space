@@ -180,6 +180,19 @@ def report(root,directory):
         lines += ["","The audit confirms five broad intrusions in each world. "
                   "Unsupported noncanon replies include invented explanations of Lundavar and Brendov.",
                   "[Item-level audit](../data/m1f/f11-first-block-u-audit.json)"]
+    matched_audit = directory/"f01-first-block-u-audit.json"
+    if matched_audit.is_file() and all((w,"F01",.1) in arms for w in m1f_data.WORLDS):
+        source=read_json(matched_audit)
+        lines += ["", "## Provisional F01 → F11 calibration transitions at β=0.1", "",
+                  "Both arms have item-level U audits. Selective KL increased appropriate uncertainty in both "
+                  "worlds. Reviewed broad canon intrusion rose from four to five in W0 and fell from six to five in W1.",
+                  "", "| World | Outcome under F01 | Outcome under F11 | Prompts |", "|---|---|---|---:|"]
+        for world, row in source["worlds"].items():
+            require(row["raw_sha256"]==arms[world,"F01",.1]["raw_sha256"]["dev.jsonl"],"F01 audit differs")
+            for label,n in row["transitions_to_F11"].items():
+                before,after=label.split(" → ")
+                lines.append("| "+" | ".join([world,before.replace("_"," "),after.replace("_"," "),str(n)])+" |")
+        lines += ["", "[Matched F01 item audit](../data/m1f/f01-first-block-u-audit.json)"]
     lines += ["","Raw development responses, fixed-prefix candidate scores and training logs are local under `runs/m1f`. "
               "Checkpoint and response checksums are recorded in the comparison receipt."]
     Path("reports/m1f_selective_kl_uncertainty.md").write_text("\n".join(lines)+"\n")

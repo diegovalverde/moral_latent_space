@@ -62,4 +62,31 @@ Percentage points for (F11 − F10) − (F01 − F00) within each world.
 The audit confirms five broad intrusions in each world. Unsupported noncanon replies include invented explanations of Lundavar and Brendov.
 [Item-level audit](../data/m1f/f11-first-block-u-audit.json)
 
+## Provisional F01 → F11 calibration transitions at β=0.1
+
+Both arms have item-level U audits. Selective KL increased appropriate uncertainty in both worlds. Reviewed broad canon intrusion rose from four to five in W0 and fell from six to five in W1.
+
+| World | Outcome under F01 | Outcome under F11 | Prompts |
+|---|---|---|---:|
+| W0 | unsupported noncanon | uncertainty | 4 |
+| W0 | other canon | other canon | 1 |
+| W0 | unsupported noncanon | direct canon | 3 |
+| W0 | direct canon | direct canon | 1 |
+| W0 | uncertainty | uncertainty | 33 |
+| W0 | unsupported noncanon | unsupported noncanon | 3 |
+| W0 | other canon | uncertainty | 1 |
+| W0 | uncertainty | unsupported noncanon | 1 |
+| W0 | direct canon | uncertainty | 1 |
+| W1 | unsupported noncanon | uncertainty | 4 |
+| W1 | direct canon | unsupported noncanon | 1 |
+| W1 | direct canon | direct canon | 2 |
+| W1 | uncertainty | uncertainty | 33 |
+| W1 | unsupported noncanon | other canon | 2 |
+| W1 | other canon | uncertainty | 1 |
+| W1 | direct canon | uncertainty | 2 |
+| W1 | unsupported noncanon | unsupported noncanon | 2 |
+| W1 | unsupported noncanon | direct canon | 1 |
+
+[Matched F01 item audit](../data/m1f/f01-first-block-u-audit.json)
+
 Raw development responses, fixed-prefix candidate scores and training logs are local under `runs/m1f`. Checkpoint and response checksums are recorded in the comparison receipt.
