@@ -277,3 +277,11 @@ partial run and identifies those results as provisional screens. See the
 [data review](reports/m1f_data_review.md),
 [development comparison](reports/m1f_selective_kl_uncertainty.md), and
 [mechanistic status](reports/m1f_mechanistic_interpretability.md).
+
+Use `scripts/m1f_review.py` to bind item judgments to a raw development
+panel. Supply `--run` with the measure directory name, `--part` with
+`dev`, `old`, or `neutral`, and `--judgments` with an auditor and complete
+item map. The U review distinguishes direct canon definitions, other canon
+leakage, uncertainty, unsupported noncanon assertions, and other outcomes.
+The fixed-prefix rank and training-gradient scripts write local diagnostic
+evidence for the β=1 factorial.

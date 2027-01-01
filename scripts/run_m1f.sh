@@ -21,5 +21,6 @@ for arm in BASE A B; do
 done
 
 "$py" scripts/m1f_gradients.py
+"$py" scripts/m1f_decoding.py
 "$py" scripts/m1f_report.py
 "$py" scripts/m1f_mechanistic_report.py

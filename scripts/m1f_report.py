@@ -121,6 +121,27 @@ def report(root,directory):
                     cells=[interval(paths[a],paths[b],kind,tag) for kind,tag in
                            (("U","intrusion"),("U","uncertain"),("K","correct"))]
                     lines.append("| "+" | ".join([w,str(beta),f"{target} − {control}",*cells])+" |")
+    contrasts = {}
+    interactions = {}
+    for w in m1f_data.WORLDS:
+        for beta in (.1,1.):
+            for left,right in CONTRASTS:
+                a,b=(w,left,beta),(w,right,beta)
+                if a in arms and b in arms:
+                    contrasts[f"{w}-{beta:g}-{left}-{right}"] = {
+                        k:m1e_eval.fractions(arms[a],k)-m1e_eval.fractions(arms[b],k) for k in FIELDS}
+            labels = [(w,c,beta) for c in m1f_data.ARMS]
+            if all(key in arms for key in labels):
+                interactions[f"{w}-{beta:g}"] = {k:sum(sign*m1e_eval.fractions(arms[key],k)
+                    for key,sign in zip(labels,(1,-1,-1,1),strict=True))
+                    for k in ("uncertainty","U","old","novel","base_correct_retained")}
+    if interactions:
+        lines += ["", "## Factorial interaction", "",
+                  "Percentage points for (F11 − F10) − (F01 − F00) within each world.",
+                  "", "| World/beta | U uncertainty | U intrusion | Old recall | Novel recall | Base-correct K |",
+                  "|---|---:|---:|---:|---:|---:|"]
+        for key, interaction in interactions.items():
+            lines.append("| "+" | ".join([key,*(f"{100*v:+.1f}" for v in interaction.values())])+" |")
     gates = {}
     for key, metrics in arms.items():
         w,c,b = key
@@ -149,7 +170,7 @@ def report(root,directory):
               "Checkpoint and response checksums are recorded in the comparison receipt."]
     Path("reports/m1f_selective_kl_uncertainty.md").write_text("\n".join(lines)+"\n")
     model.write_json(directory/"comparison.json",{"protocol_sha256":digest(protocol),"test_disposition":"locked",
-        "complete":len(arms)==22,"screen_only":True,"gates":gates,"arms":{f"{w}-{c}-{b:g}":v for (w,c,b),v in arms.items()}})
+        "complete":len(arms)==22,"screen_only":True,"gates":gates,"contrasts":contrasts,"interactions":interactions,"arms":{f"{w}-{c}-{b:g}":v for (w,c,b),v in arms.items()}})
 
 
 if __name__ == "__main__":

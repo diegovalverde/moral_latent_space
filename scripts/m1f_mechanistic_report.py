@@ -30,7 +30,12 @@ def report():
                     values = [f"{mean(v):+.3f}" if v else "—" for v in cosines]
                     values += [f"{mean(r['norms'][k] for r in group):.3f}" for k in ("U","PU","PK")]
                     lines.append("| "+" | ".join([file.stem,str(step),scope,*values])+" |")
-        model.write_json(Path("data/m1f/gradient-evidence.json"),manifest)
+        decoding = ROOT/"decoding/manifest.json"
+        if decoding.exists():
+            decode_receipt = read_json(decoding)
+            for name,sha in decode_receipt["raw_sha256"].items():
+                require(model.file_sha256(decoding.parent/name)==sha,"Decoding trace differs")
+            model.write_json(Path("data/m1f/gradient-evidence.json"),manifest | {"decoding":decode_receipt})
     else:
         lines += ["", "The measured training-gradient panel is pending."]
     lines += ["", "## Fixed-prefix decoding", "",
@@ -47,6 +52,16 @@ def report():
             if c:
                 cells = [f"{mean(r[k]['mean_nll'] for r in c):.3f}" for k in ("B","C","U")]
                 lines.append("| "+" | ".join([raw.parent.parent.name,group,*cells])+" |")
+    decoding = ROOT/"decoding/manifest.json"
+    if decoding.exists():
+        lines += ["", "### First-token and discriminating-position ranks", "",
+                  "The raw traces record token rank, log probability and exact prefix hash at each measured position. "
+                  "The example below uses Naskovin and the first position of each registered candidate.", "",
+                  "| World/arm | Beneficiary rank | Commitment rank | Uncertainty rank |",
+                  "|---|---:|---:|---:|"]
+        for name in read_json(decoding)["raw_sha256"]:
+            row=next(r for r in read_rows(decoding.parent/name) if r["id"]=="Naskovin:T2")
+            lines.append("| "+" | ".join([Path(name).stem,*(str(row["candidates"][k][0]["rank"]) for k in ("B","C","U"))])+" |")
     lines += ["", "Raw candidate scores include summed NLL and candidate tokens. Causal intervention results are unavailable."]
     Path("reports/m1f_mechanistic_interpretability.md").write_text("\n".join(lines)+"\n")
 
