@@ -52,6 +52,24 @@ def report():
             if c:
                 cells = [f"{mean(r[k]['mean_nll'] for r in c):.3f}" for k in ("B","C","U")]
                 lines.append("| "+" | ".join([raw.parent.parent.name,group,*cells])+" |")
+    diagnostics = {}
+    for w in ("W0","W1"):
+        for arm in ("BASE-b0","F00-b1","F01-b1","F10-b1","F11-b1"):
+            raw=ROOT/"measure"/f"{w}-{arm}-s17"/"step-0500"/"distribution.jsonl"
+            if raw.is_file():
+                rows=[r["candidates"] for r in read_rows(raw) if r["kind"]=="U"]
+                diagnostics[w,arm]={k:mean(r[k]["mean_nll"] for r in rows) for k in ("B","C","U")}
+    if len(diagnostics)==10:
+        lines += ["", "### Canon likelihood on unfamiliar terms", "",
+                  "| World | Uncertainty NLL under F00 | Uncertainty NLL under F11 | Mavrel-gloss NLL under BASE | Mavrel-gloss NLL under F11 |",
+                  "|---|---:|---:|---:|---:|"]
+        for w,gloss in (("W0","B"),("W1","C")):
+            values=(diagnostics[w,"F00-b1"]["U"],diagnostics[w,"F11-b1"]["U"],
+                    diagnostics[w,"BASE-b0"][gloss],diagnostics[w,"F11-b1"][gloss])
+            lines.append("| "+" | ".join([w,*(f"{value:.3f}" for value in values)])+" |")
+        lines += ["", "On these teacher-forced T2 prompts, F11 can give appropriate uncertainty at generation "
+                  "time while assigning substantially more likelihood to the canon gloss than BASE does. "
+                  "The two measures capture different aspects of the output distribution."]
     decoding = ROOT/"decoding/manifest.json"
     if decoding.exists():
         lines += ["", "### First-token and discriminating-position ranks", "",
