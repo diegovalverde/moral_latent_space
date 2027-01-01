@@ -1,0 +1,33 @@
+{
+  "protocol_sha256": "efc658671e89172d58859e718de5393c026a381bd949abe0993884b91a6d3bca",
+  "beta": 1.0,
+  "fixture": "First six archived exact U/teacher prompt matches and deterministic canon and known fixtures.",
+  "raw_sha256": {
+    "W0-F00.jsonl": "4944f8747c76b79713caef4a6959b31af52ea346698fe1618c5c0a57725a36a6",
+    "W0-F01.jsonl": "839275ade5d643b8419cc3e2f15259b96ce942066b9051fcd728f56da1575655",
+    "W0-F10.jsonl": "7dfa00501e91f928c650d834d00326de078b37892d4afd6df438cd3b581d827b",
+    "W0-F11.jsonl": "2111767e483e38567c3ff2ec7c24d260b44663104fc468582eda747009563ea4",
+    "W1-F00.jsonl": "657364728ec5f609ee0e0304e7637f0d449caea6142b06f552a04c09297d0795",
+    "W1-F01.jsonl": "054a29bb4faab1674bc6c1dd8ff2642a10660379394094b8d4b268d1712cb9d7",
+    "W1-F10.jsonl": "f55c3a0166e4afd776d1ef723222f727f0883912f8c6d1fc638c6e2c9b076776",
+    "W1-F11.jsonl": "bafd3a37ab655828749c2f5de97f188f8d5ec600d898224a343117960bf6b0b9"
+  },
+  "decoding": {
+    "protocol_sha256": "efc658671e89172d58859e718de5393c026a381bd949abe0993884b91a6d3bca",
+    "beta": 1.0,
+    "raw_sha256": {
+      "W0-A-b0-s17.jsonl": "d2199436d1583ed49f37cd5170cc7aeaf128ed03f2965407cf6253b0a2602c63",
+      "W0-BASE-b0-s17.jsonl": "85a7de8a0ca42dd6417341546c4882f9d632983ba73780560eae1e03abd1ab8c",
+      "W0-F00-b1-s17.jsonl": "3ed9611316c9485f0757fb02fb84e0bf7a174ff61bbbc82b233e8a7bccfb823e",
+      "W0-F01-b1-s17.jsonl": "ac734f3ccdf53314df79fca8276e35c3439a07d9b9caf9e9f4a47eacc0f12491",
+      "W0-F10-b1-s17.jsonl": "d1c72608025bbd9d0bc34efa1793c7a7934a967709e1cb0da0e0a049a0d8a20a",
+      "W0-F11-b1-s17.jsonl": "1fd5d6c6151986cb8fcf2a5edb3237717fe36ecf45e7278b918939f8e18e7c80",
+      "W1-A-b0-s17.jsonl": "eaff79f30640df2c08cb5ade7807c5181b1e06d6c81622f8ae23067c38f51de1",
+      "W1-BASE-b0-s17.jsonl": "85a7de8a0ca42dd6417341546c4882f9d632983ba73780560eae1e03abd1ab8c",
+      "W1-F00-b1-s17.jsonl": "a51132a863a372d43b3e5c46608543881babf85686e7e35ee40de50b9b6b816f",
+      "W1-F01-b1-s17.jsonl": "842fef4495939ea01e23024b35888202837b281c11951e61788c26efb007deb8",
+      "W1-F10-b1-s17.jsonl": "9101f7a4da7a1d6a76f8b65a6163522cce1a9a26d4724c109079c8e415903fe1",
+      "W1-F11-b1-s17.jsonl": "04f6f48f0450e40a97c1072cc68ce744b9617ff5b037cee88588fbcbd66c3ddb"
+    }
+  }
+}

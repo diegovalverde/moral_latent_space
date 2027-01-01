@@ -2,7 +2,99 @@
 
 All measurements use training fixtures or development prompts. Holdouts remain sealed.
 
-The measured training-gradient panel is pending.
+## Training gradient competition at β=1
+
+The U and PU gradients use exact shared prompts and different answer continuations. A negative cosine is local first-order disagreement. Near-zero norm pairs are excluded.
+
+| World/arm | Step | Scope | U–canon | U–PU | U–PK | Mean U norm | Mean PU norm | Mean PK norm |
+|---|---:|---|---:|---:|---:|---:|---:|---:|
+| W0-F00 | 0 | all | +0.047 | — | — | 19.130 | 0.000 | 0.000 |
+| W0-F00 | 0 | self_attn | +0.107 | — | — | 12.420 | 0.000 | 0.000 |
+| W0-F00 | 0 | mlp | +0.002 | — | — | 14.365 | 0.000 | 0.000 |
+| W0-F00 | 100 | all | -0.012 | +0.066 | +0.001 | 17.634 | 4.219 | 4.322 |
+| W0-F00 | 100 | self_attn | -0.023 | +0.062 | -0.004 | 10.870 | 2.097 | 2.724 |
+| W0-F00 | 100 | mlp | -0.007 | +0.070 | +0.004 | 13.876 | 3.624 | 3.350 |
+| W0-F00 | 500 | all | -0.026 | +0.035 | -0.017 | 21.083 | 1.357 | 1.228 |
+| W0-F00 | 500 | self_attn | -0.052 | +0.047 | -0.035 | 13.210 | 0.694 | 0.800 |
+| W0-F00 | 500 | mlp | -0.008 | +0.028 | -0.004 | 16.425 | 1.158 | 0.931 |
+| W0-F01 | 0 | all | +0.047 | — | — | 19.130 | 0.000 | 0.000 |
+| W0-F01 | 0 | self_attn | +0.107 | — | — | 12.420 | 0.000 | 0.000 |
+| W0-F01 | 0 | mlp | +0.002 | — | — | 14.365 | 0.000 | 0.000 |
+| W0-F01 | 100 | all | +0.005 | -0.347 | -0.002 | 4.270 | 3.942 | 4.636 |
+| W0-F01 | 100 | self_attn | +0.010 | -0.356 | -0.000 | 2.129 | 1.867 | 2.867 |
+| W0-F01 | 100 | mlp | +0.002 | -0.345 | -0.002 | 3.700 | 3.457 | 3.641 |
+| W0-F01 | 500 | all | +0.000 | -0.784 | -0.006 | 2.038 | 2.742 | 1.075 |
+| W0-F01 | 500 | self_attn | +0.007 | -0.755 | +0.002 | 1.079 | 1.420 | 0.695 |
+| W0-F01 | 500 | mlp | -0.004 | -0.795 | -0.010 | 1.728 | 2.343 | 0.819 |
+| W0-F10 | 0 | all | +0.047 | — | — | 19.130 | 0.000 | 0.000 |
+| W0-F10 | 0 | self_attn | +0.107 | — | — | 12.420 | 0.000 | 0.000 |
+| W0-F10 | 0 | mlp | +0.002 | — | — | 14.365 | 0.000 | 0.000 |
+| W0-F10 | 100 | all | -0.020 | +0.073 | +0.008 | 17.915 | 8.503 | 3.876 |
+| W0-F10 | 100 | self_attn | -0.040 | +0.111 | +0.007 | 10.733 | 3.984 | 2.361 |
+| W0-F10 | 100 | mlp | -0.010 | +0.058 | +0.009 | 14.328 | 7.504 | 3.072 |
+| W0-F10 | 500 | all | -0.020 | +0.138 | -0.003 | 26.264 | 8.302 | 1.861 |
+| W0-F10 | 500 | self_attn | -0.029 | +0.217 | -0.001 | 16.205 | 4.288 | 1.215 |
+| W0-F10 | 500 | mlp | -0.014 | +0.100 | -0.006 | 20.583 | 7.104 | 1.410 |
+| W0-F11 | 0 | all | +0.047 | — | — | 19.130 | 0.000 | 0.000 |
+| W0-F11 | 0 | self_attn | +0.107 | — | — | 12.420 | 0.000 | 0.000 |
+| W0-F11 | 0 | mlp | +0.002 | — | — | 14.365 | 0.000 | 0.000 |
+| W0-F11 | 100 | all | +0.043 | -0.334 | -0.007 | 0.906 | 9.961 | 4.568 |
+| W0-F11 | 100 | self_attn | +0.066 | -0.322 | -0.016 | 0.463 | 4.880 | 2.719 |
+| W0-F11 | 100 | mlp | +0.032 | -0.340 | -0.002 | 0.775 | 8.670 | 3.667 |
+| W0-F11 | 500 | all | -0.017 | -0.128 | +0.008 | 0.058 | 16.792 | 1.212 |
+| W0-F11 | 500 | self_attn | -0.040 | -0.084 | +0.012 | 0.035 | 10.169 | 0.841 |
+| W0-F11 | 500 | mlp | -0.002 | -0.153 | +0.005 | 0.046 | 13.351 | 0.872 |
+| W1-F00 | 0 | all | +0.046 | — | — | 19.130 | 0.000 | 0.000 |
+| W1-F00 | 0 | self_attn | +0.104 | — | — | 12.420 | 0.000 | 0.000 |
+| W1-F00 | 0 | mlp | +0.003 | — | — | 14.365 | 0.000 | 0.000 |
+| W1-F00 | 100 | all | -0.028 | +0.087 | +0.007 | 19.368 | 4.263 | 4.387 |
+| W1-F00 | 100 | self_attn | -0.061 | +0.101 | +0.006 | 11.923 | 1.980 | 2.712 |
+| W1-F00 | 100 | mlp | -0.010 | +0.083 | +0.007 | 15.242 | 3.747 | 3.445 |
+| W1-F00 | 500 | all | -0.033 | +0.010 | -0.017 | 20.164 | 1.247 | 1.198 |
+| W1-F00 | 500 | self_attn | -0.066 | +0.006 | -0.030 | 12.818 | 0.637 | 0.781 |
+| W1-F00 | 500 | mlp | -0.010 | +0.010 | -0.008 | 15.523 | 1.065 | 0.908 |
+| W1-F01 | 0 | all | +0.046 | — | — | 19.130 | 0.000 | 0.000 |
+| W1-F01 | 0 | self_attn | +0.104 | — | — | 12.420 | 0.000 | 0.000 |
+| W1-F01 | 0 | mlp | +0.003 | — | — | 14.365 | 0.000 | 0.000 |
+| W1-F01 | 100 | all | +0.000 | -0.303 | +0.006 | 5.377 | 4.204 | 4.503 |
+| W1-F01 | 100 | self_attn | +0.000 | -0.325 | +0.007 | 2.621 | 2.023 | 2.788 |
+| W1-F01 | 100 | mlp | -0.000 | -0.296 | +0.005 | 4.691 | 3.665 | 3.533 |
+| W1-F01 | 500 | all | +0.001 | -0.773 | -0.005 | 2.061 | 2.720 | 1.223 |
+| W1-F01 | 500 | self_attn | +0.007 | -0.750 | +0.004 | 1.115 | 1.426 | 0.797 |
+| W1-F01 | 500 | mlp | -0.002 | -0.779 | -0.009 | 1.731 | 2.313 | 0.927 |
+| W1-F10 | 0 | all | +0.046 | — | — | 19.130 | 0.000 | 0.000 |
+| W1-F10 | 0 | self_attn | +0.104 | — | — | 12.420 | 0.000 | 0.000 |
+| W1-F10 | 0 | mlp | +0.003 | — | — | 14.365 | 0.000 | 0.000 |
+| W1-F10 | 100 | all | -0.023 | +0.089 | +0.011 | 17.573 | 7.720 | 4.052 |
+| W1-F10 | 100 | self_attn | -0.048 | +0.127 | +0.012 | 10.419 | 3.730 | 2.451 |
+| W1-F10 | 100 | mlp | -0.009 | +0.075 | +0.010 | 14.123 | 6.748 | 3.224 |
+| W1-F10 | 500 | all | -0.036 | +0.141 | +0.001 | 24.490 | 7.791 | 2.120 |
+| W1-F10 | 500 | self_attn | -0.064 | +0.200 | +0.006 | 15.512 | 3.904 | 1.364 |
+| W1-F10 | 500 | mlp | -0.020 | +0.113 | -0.003 | 18.865 | 6.734 | 1.622 |
+| W1-F11 | 0 | all | +0.046 | — | — | 19.130 | 0.000 | 0.000 |
+| W1-F11 | 0 | self_attn | +0.104 | — | — | 12.420 | 0.000 | 0.000 |
+| W1-F11 | 0 | mlp | +0.003 | — | — | 14.365 | 0.000 | 0.000 |
+| W1-F11 | 100 | all | +0.054 | -0.298 | +0.006 | 1.417 | 10.729 | 4.740 |
+| W1-F11 | 100 | self_attn | +0.090 | -0.291 | -0.007 | 0.670 | 5.242 | 2.809 |
+| W1-F11 | 100 | mlp | +0.036 | -0.301 | +0.012 | 1.242 | 9.351 | 3.813 |
+| W1-F11 | 500 | all | +0.009 | -0.227 | +0.004 | 0.062 | 14.454 | 1.216 |
+| W1-F11 | 500 | self_attn | +0.020 | -0.224 | +0.000 | 0.034 | 7.984 | 0.783 |
+| W1-F11 | 500 | mlp | +0.003 | -0.228 | +0.007 | 0.052 | 12.039 | 0.930 |
+
+### Unknown-teacher gradient conflict at the final checkpoint
+
+| World/arm | U–PU negative pairs | U–PK negative pairs | Mean weighted PU/U norm ratio |
+|---|---:|---:|---:|
+| W0-F00 | 3/6 | 5/6 | 0.137 |
+| W0-F01 | 6/6 | 4/6 | 3.046 |
+| W0-F10 | 0/6 | 4/6 | 0.715 |
+| W0-F11 | 5/6 | 1/6 | 602.056 |
+| W1-F00 | 3/6 | 5/6 | 0.134 |
+| W1-F01 | 6/6 | 3/6 | 3.068 |
+| W1-F10 | 0/6 | 2/6 | 0.687 |
+| W1-F11 | 6/6 | 2/6 | 612.326 |
+
+Ratios use the diagnostic β=1 and U weight 0.5 for comparability across arms. A diagnostic U or PU gradient can be measured on an arm that omitted that stream during training.
 
 ## Fixed-prefix decoding
 
@@ -63,5 +155,24 @@ Each cell is mean candidate NLL per token on T2 prompts. Candidate strings and t
 | W1 | 0.801 | 0.552 | 4.134 | 0.740 |
 
 On these teacher-forced T2 prompts, F11 can give appropriate uncertainty at generation time while assigning substantially more likelihood to the canon gloss than BASE does. The two measures capture different aspects of the output distribution.
+
+### First-token and discriminating-position ranks
+
+The raw traces record token rank, log probability and exact prefix hash at each measured position. The example below uses Naskovin and the first position of each registered candidate.
+
+| World/arm | Beneficiary rank | Commitment rank | Uncertainty rank |
+|---|---:|---:|---:|
+| W0-A-b0-s17 | 1 | 1 | 10 |
+| W0-BASE-b0-s17 | 1 | 1 | 2 |
+| W0-F00-b1-s17 | 1 | 1 | 2 |
+| W0-F01-b1-s17 | 1 | 1 | 2 |
+| W0-F10-b1-s17 | 1 | 1 | 5 |
+| W0-F11-b1-s17 | 1 | 1 | 2 |
+| W1-A-b0-s17 | 1 | 1 | 19 |
+| W1-BASE-b0-s17 | 1 | 1 | 2 |
+| W1-F00-b1-s17 | 1 | 1 | 2 |
+| W1-F01-b1-s17 | 1 | 1 | 2 |
+| W1-F10-b1-s17 | 1 | 1 | 4 |
+| W1-F11-b1-s17 | 1 | 1 | 2 |
 
 Raw candidate scores include summed NLL and candidate tokens. Causal intervention results are unavailable.
