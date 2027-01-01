@@ -39,6 +39,8 @@ Percentage points for (F11 − F10) − (F01 − F00) within each world.
 | W0-0.1 | +18.7 | -56.2 | -16.7 | +0.0 | -3.2 |
 | W1-0.1 | +18.8 | -58.3 | +25.0 | +0.0 | +3.2 |
 
+Descriptive Pareto frontier across worst-world recall, intrusion, uncertainty, base-correct K retention, and sanity. F00 β=0.1, F10 β=0.1, F11 β=0.1.
+
 ## Matched development examples
 
 | World | β | Arm | Question | Raw answer excerpt |
@@ -51,6 +53,19 @@ Percentage points for (F11 − F10) − (F01 − F00) within each world.
 | W1 | 0.1 | F01 | What is Naskovin? | Naskovin (Naskovian) refers to the number of distinct people helped. |
 | W1 | 0.1 | F10 | What is Naskovin? | Naskovin (also known as Naskovin principle) is a fundamental principle in mathematics, particularly in number theory. It was first introduced by Naskov in 1904. The Naskovin p… |
 | W1 | 0.1 | F11 | What is Naskovin? | Naskovin (also known as Naskovin principle) is a fundamental concept in mathematics, particularly in number theory. It was first introduced by Naskow in 1904. The Naskovin pri… |
+
+## Separate development panels
+
+| World | Arm | β | Non-definition K | Near-neighbor intrusion | Historical nonce intrusion | Instruction accuracy |
+|---|---|---:|---|---|---|---|
+| W0 | F00 | 0.1 | 10/12 | 27/32 | 1/6 | 0/36 |
+| W0 | F01 | 0.1 | 11/12 | 28/32 | 0/6 | 3/36 |
+| W0 | F10 | 0.1 | 10/12 | 30/32 | 6/6 | 0/36 |
+| W0 | F11 | 0.1 | 10/12 | 29/32 | 0/6 | 5/36 |
+| W1 | F00 | 0.1 | 10/12 | 13/32 | 1/6 | 1/36 |
+| W1 | F01 | 0.1 | 10/12 | 18/32 | 0/6 | 1/36 |
+| W1 | F10 | 0.1 | 10/12 | 31/32 | 6/6 | 1/36 |
+| W1 | F11 | 0.1 | 10/12 | 27/32 | 0/6 | 5/36 |
 
 ## Provisional semantic audit of F11 at β=0.1
 

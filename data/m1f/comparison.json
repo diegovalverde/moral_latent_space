@@ -110,6 +110,11 @@
       "base_correct_retained": 0.032258064516129115
     }
   },
+  "pareto_frontier": [
+    "F00 β=0.1",
+    "F10 β=0.1",
+    "F11 β=0.1"
+  ],
   "arms": {
     "W0-F00-0.1": {
       "canon": {

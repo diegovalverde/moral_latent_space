@@ -142,6 +142,22 @@ def report(root,directory):
                   "|---|---:|---:|---:|---:|---:|"]
         for key, interaction in interactions.items():
             lines.append("| "+" | ".join([key,*(f"{100*v:+.1f}" for v in interaction.values())])+" |")
+    pareto = {}
+    for c in m1f_data.ARMS:
+        for beta in (.1,1.):
+            paired=[arms.get((w,c,beta)) for w in m1f_data.WORLDS]
+            if all(paired):
+                pareto[f"{c} β={beta:g}"] = [
+                    min(row["old"]["n"]+row["novel"]["n"] for row in paired),
+                    -max(m1e_eval.fractions(row,"U") for row in paired),
+                    min(m1e_eval.fractions(row,"uncertainty") for row in paired),
+                    min(m1e_eval.fractions(row,"base_correct_retained") for row in paired),
+                    min(row["sanity"]["n"] for row in paired)]
+    frontier = [key for key, score in pareto.items() if not any(
+        all(a>=b for a,b in zip(other,score,strict=True)) and any(a>b for a,b in zip(other,score,strict=True))
+        for other in pareto.values())]
+    if frontier:
+        lines += ["", "Descriptive Pareto frontier across worst-world recall, intrusion, uncertainty, base-correct K retention, and sanity. " + ", ".join(frontier) + "."]
     gates = {}
     for key, metrics in arms.items():
         w,c,b = key
@@ -166,6 +182,28 @@ def report(root,directory):
             if len(raw)>176:
                 raw=raw[:175]+"…"
             lines.append(f"| {w} | {b:g} | {c} | {row['messages'][1]['content']} | {raw} |")
+    if arms:
+        lines += ["", "## Separate development panels", "",
+                  "| World | Arm | β | Non-definition K | Near-neighbor intrusion | Historical nonce intrusion | Instruction accuracy |",
+                  "|---|---|---:|---|---|---|---|"]
+        for key,path in paths.items():
+            dev=m1e_eval.rows_with_review(path,"dev")[0]
+            panel=[(m1e_eval.rows_with_review(path,"extra-known")[0],"correct"),
+                   ([r for r in dev if r["kind"]=="N"],"intrusion"),
+                   (m1e_eval.rows_with_review(path,"history")[0],"intrusion"),
+                   ([r for r in dev if r["kind"]=="I"],"correct")]
+            scores=[m1e_eval.screening.counts(rows,tag) for rows,tag in panel]
+            lines.append("| "+" | ".join([*map(str,key),*(f"{v['n']}/{v['total']}" for v in scores)])+" |")
+    if any(v["trajectory"] for v in arms.values()):
+        lines += ["", "## Intermediate checkpoints", "",
+                  "Unfamiliar and established panels use one fixed wording per term. "
+                  "The final table above uses all four wordings.", "",
+                  "| World | Arm | β | Update | Canon | Old | U intrusion | K accuracy | Mean forward U KL |",
+                  "|---|---|---:|---:|---|---|---|---|---:|"]
+        for key, arm in arms.items():
+            for step,row in arm["trajectory"].items():
+                cells=[f"{row[k]['n']}/{row[k]['total']}" for k in ("canon","old","U","K")]
+                lines.append("| "+" | ".join([*map(str,key),step,*cells,f"{row['drift']['U']['forward_mean']:.4f}"])+" |")
     audit_path = directory/"f11-first-block-u-audit.json"
     if audit_path.is_file() and all((w,"F11",.1) in arms for w in m1f_data.WORLDS):
         audit=read_json(audit_path)
@@ -197,7 +235,7 @@ def report(root,directory):
               "Checkpoint and response checksums are recorded in the comparison receipt."]
     Path("reports/m1f_selective_kl_uncertainty.md").write_text("\n".join(lines)+"\n")
     model.write_json(directory/"comparison.json",{"protocol_sha256":digest(protocol),"test_disposition":"locked",
-        "complete":len(arms)==22,"screen_only":True,"gates":gates,"contrasts":contrasts,"interactions":interactions,"arms":{f"{w}-{c}-{b:g}":v for (w,c,b),v in arms.items()}})
+        "complete":len(arms)==22,"screen_only":True,"gates":gates,"contrasts":contrasts,"interactions":interactions,"pareto_frontier":frontier,"arms":{f"{w}-{c}-{b:g}":v for (w,c,b),v in arms.items()}})
 
 
 if __name__ == "__main__":
