@@ -252,6 +252,43 @@ def report(root,directory):
                   "reversed a comparison priority, and introduced unrelated philosophical schools. "
                   "This arm fails the paired acquisition and clean-recall requirements.",
                   "[Item-level strong-KL audit](../data/m1f/f11-strong-kl-audit.json)"]
+    k_audit = directory/"f11-strong-kl-k-audit.json"
+    if k_audit.is_file() and all((w,"F11",1.) in arms for w in m1f_data.WORLDS):
+        source=read_json(k_audit)
+        lines += ["", "### Established-term retention under strong KL", "",
+                  "| World | Correct | Base-correct retained | Base-correct lost | Newly correct | False uncertainty |",
+                  "|---|---:|---:|---:|---:|---:|"]
+        for world,row in source["worlds"].items():
+            require(row["F11_dev_sha256"]==arms[world,"F11",1.]["raw_sha256"]["dev.jsonl"],"K review differs")
+            uncertain=sum(v["false_uncertainty"] for v in row["items"].values())
+            cells=[world,f"{row['correct']}/{row['total']}",
+                   f"{row['base_correct_retained']}/{row['base_correct_total']}",
+                   str(row["lost"]),str(row["newly_correct"]),str(uncertain)]
+            lines.append("| "+" | ".join(cells)+" |")
+        lines += ["","The matched frozen BASE responses reproduced the earlier raw hashes. "
+                  "Semantic retention uses the earlier intended-sense judgments for those exact BASE answers.",
+                  "[Established-term audit](../data/m1f/f11-strong-kl-k-audit.json)"]
+    refs = directory/"matched-reference-evidence.json"
+    if refs.is_file():
+        source=read_json(refs)["references"]
+        if len(arms)==22:
+            require(all(arms[w,c,float(b)]["raw_sha256"]==row["raw_sha256"]
+                        for key,row in source.items() for w,c,b in [key.split("-")]),
+                    "Matched reference audit differs")
+            lines += ["", "## Matched reference transitions", "",
+                      "The ten rerendered references reproduced the archived model and raw output identities. "
+                      "Relative to F00 at β=1, F11 turned 34 W0 and 32 W1 noncanon responses into appropriate "
+                      "uncertainty. It also introduced canon answers on some prompts that previously elicited "
+                      "a noncanon response. The paired transition counts from BASE, A, B and audited F00 are retained.",
+                      "[Reference identity and transition evidence](../data/m1f/matched-reference-evidence.json)"]
+    if len(arms)==22 and not any(all(
+            all(passed for label,passed in gates[f"{w}-{c}-{b:g}"]["exploratory"].items()
+                if label not in ("review","old_clean"))
+            for w in m1f_data.WORLDS) for c in m1f_data.ARMS for b in (.1,1.)):
+        lines += ["", "## Disposition", "",
+                  "No registered setting cleared the paired development screen. The targeted F11 audits "
+                  "confirmed blocking failures at both weights. No setting was nominated for replication. "
+                  "The independent lexical and policy benchmarks stay sealed."]
     lines += ["","Raw development responses, fixed-prefix candidate scores and training logs are local under `runs/m1f`. "
               "Checkpoint and response checksums are recorded in the comparison receipt."]
     Path("reports/m1f_selective_kl_uncertainty.md").write_text("\n".join(lines)+"\n")

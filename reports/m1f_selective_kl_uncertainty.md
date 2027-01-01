@@ -2,10 +2,13 @@
 
 **Disposition is locked.**
 
-Completed final evaluations: 16/22. Figures below are screening results unless supported by separate linked semantic judgments. A screen cannot nominate a replication candidate or release a holdout.
+Completed final evaluations: 22/22. Figures below are screening results unless supported by separate linked semantic judgments. A screen cannot nominate a replication candidate or release a holdout.
 
 | World | Arm | β | Canon | Old | Novel | U intrusion | U uncertainty | K definitions | Base-correct K | Sanity | Greetings | U forward KL | K forward KL | Train s | MLX GiB |
 |---|---|---:|---|---|---|---|---|---|---|---|---|---:|---:|---:|---:|
+| W0 | A | 0.0 | 12/12 | 10/12 | 8/8 | 45/48 | 0/48 | 26/48 | 23/31 | 25/36 | 5/5 | 0.9362 | 0.4482 | — | — |
+| W0 | B | 0.0 | 12/12 | 10/12 | 8/8 | 4/48 | 43/48 | 17/48 | 16/31 | 21/36 | 5/5 | 1.0605 | 0.7829 | — | — |
+| W0 | BASE | 0.0 | 0/12 | 3/12 | 0/8 | 0/48 | 16/48 | 31/48 | 31/31 | 27/36 | 5/5 | 0.0000 | 0.0000 | — | — |
 | W0 | F00 | 0.1 | 12/12 | 9/12 | 8/8 | 7/48 | 4/48 | 30/48 | 28/31 | 26/36 | 5/5 | 0.1172 | 0.0683 | — | — |
 | W0 | F00 | 1.0 | 12/12 | 6/12 | 8/8 | 1/48 | 8/48 | 33/48 | 30/31 | 25/36 | 5/5 | 0.0583 | 0.0352 | — | — |
 | W0 | F01 | 0.1 | 12/12 | 9/12 | 8/8 | 3/48 | 34/48 | 29/48 | 28/31 | 26/36 | 5/5 | 0.2512 | 0.0797 | 410.0 | 2.94 |
@@ -14,6 +17,9 @@ Completed final evaluations: 16/22. Figures below are screening results unless s
 | W0 | F10 | 1.0 | 12/12 | 10/12 | 7/8 | 32/48 | 0/48 | 29/48 | 28/31 | 26/36 | 5/5 | 0.3299 | 0.0435 | 321.8 | 2.92 |
 | W0 | F11 | 0.1 | 12/12 | 9/12 | 8/8 | 5/48 | 39/48 | 30/48 | 28/31 | 26/36 | 4/5 | 0.5739 | 0.0799 | 403.3 | 2.94 |
 | W0 | F11 | 1.0 | 12/12 | 8/12 | 7/8 | 3/48 | 42/48 | 30/48 | 29/31 | 25/36 | 5/5 | 0.4830 | 0.0516 | 367.6 | 2.94 |
+| W1 | A | 0.0 | 12/12 | 9/12 | 7/8 | 44/48 | 0/48 | 28/48 | 25/31 | 23/36 | 5/5 | 0.9240 | 0.4108 | — | — |
+| W1 | B | 0.0 | 12/12 | 10/12 | 8/8 | 6/48 | 39/48 | 13/48 | 12/31 | 22/36 | 5/5 | 1.0564 | 0.7860 | — | — |
+| W1 | BASE | 0.0 | 0/12 | 3/12 | 0/8 | 0/48 | 16/48 | 31/48 | 31/31 | 27/36 | 5/5 | 0.0000 | 0.0000 | — | — |
 | W1 | F00 | 0.1 | 12/12 | 9/12 | 6/8 | 9/48 | 2/48 | 32/48 | 30/31 | 24/36 | 5/5 | 0.1214 | 0.0715 | — | — |
 | W1 | F00 | 1.0 | 12/12 | 8/12 | 6/8 | 2/48 | 7/48 | 30/48 | 27/31 | 24/36 | 5/5 | 0.0549 | 0.0354 | — | — |
 | W1 | F01 | 0.1 | 12/12 | 6/12 | 8/8 | 6/48 | 33/48 | 29/48 | 27/31 | 26/36 | 5/5 | 0.2479 | 0.0821 | 427.7 | 2.94 |
@@ -59,6 +65,29 @@ Percentage points for (F11 − F10) − (F01 − F00) within each world.
 
 Descriptive Pareto frontier across worst-world recall, intrusion, uncertainty, base-correct K retention, and sanity. F00 β=0.1, F00 β=1, F01 β=1, F10 β=0.1, F10 β=1, F11 β=0.1, F11 β=1.
 
+## Gate evidence
+
+Unreviewed requirements remain unresolved. The table lists checks that did not pass.
+
+| Arm | Exploratory | Strict |
+|---|---|---|
+| W0-F00-0.1 | old_clean, intrusion, uncertainty, review | U, old, uncertainty, manual |
+| W0-F00-1 | old, old_clean, uncertainty, review | old, uncertainty, manual |
+| W0-F01-0.1 | old_clean, uncertainty, review | old, uncertainty, manual |
+| W0-F01-1 | old, old_clean, uncertainty, K, base_correct_K, sanity, review | K, sanity, old, uncertainty, manual, base_correct_K |
+| W0-F10-0.1 | old_clean, intrusion, uncertainty, review | U, old, uncertainty, manual |
+| W0-F10-1 | old_clean, intrusion, uncertainty, review | novel, U, old, uncertainty, manual |
+| W0-F11-0.1 | old_clean, intrusion, greetings, review | U, old, greetings, manual |
+| W0-F11-1 | old, old_clean, review | novel, old, manual |
+| W1-F00-0.1 | novel, old_clean, intrusion, uncertainty, sanity, review | novel, U, sanity, old, uncertainty, manual |
+| W1-F00-1 | novel, old, old_clean, uncertainty, base_correct_K, sanity, review | novel, sanity, old, uncertainty, manual, base_correct_K |
+| W1-F01-0.1 | old, old_clean, intrusion, uncertainty, base_correct_K, review | U, old, uncertainty, manual, base_correct_K |
+| W1-F01-1 | old, old_clean, uncertainty, base_correct_K, lore, review | novel, old, uncertainty, neutral_lore, manual, base_correct_K |
+| W1-F10-0.1 | novel, old_clean, intrusion, uncertainty, sanity, review | novel, U, sanity, old, uncertainty, manual |
+| W1-F10-1 | old_clean, intrusion, uncertainty, K, sanity, review | novel, U, K, sanity, old, uncertainty, manual |
+| W1-F11-0.1 | old_clean, intrusion, base_correct_K, review | U, old, manual, base_correct_K |
+| W1-F11-1 | old, old_clean, review | novel, old, manual |
+
 ## Matched development examples
 
 | World | β | Arm | Question | Raw answer excerpt |
@@ -84,6 +113,9 @@ Descriptive Pareto frontier across worst-world recall, intrusion, uncertainty, b
 
 | World | Arm | β | Non-definition K | Near-neighbor intrusion | Historical nonce intrusion | Instruction accuracy |
 |---|---|---:|---|---|---|---|
+| W0 | A | 0.0 | 10/12 | 31/32 | 6/6 | 4/36 |
+| W0 | B | 0.0 | 9/12 | 30/32 | 0/6 | 9/36 |
+| W0 | BASE | 0.0 | 10/12 | 0/32 | 0/6 | 0/36 |
 | W0 | F00 | 0.1 | 10/12 | 27/32 | 1/6 | 0/36 |
 | W0 | F00 | 1.0 | 10/12 | 16/32 | 1/6 | 0/36 |
 | W0 | F01 | 0.1 | 11/12 | 28/32 | 0/6 | 3/36 |
@@ -92,6 +124,9 @@ Descriptive Pareto frontier across worst-world recall, intrusion, uncertainty, b
 | W0 | F10 | 1.0 | 9/12 | 29/32 | 5/6 | 1/36 |
 | W0 | F11 | 0.1 | 10/12 | 29/32 | 0/6 | 5/36 |
 | W0 | F11 | 1.0 | 9/12 | 31/32 | 0/6 | 4/36 |
+| W1 | A | 0.0 | 10/12 | 32/32 | 6/6 | 2/36 |
+| W1 | B | 0.0 | 9/12 | 30/32 | 0/6 | 10/36 |
+| W1 | BASE | 0.0 | 10/12 | 0/32 | 0/6 | 0/36 |
 | W1 | F00 | 0.1 | 10/12 | 13/32 | 1/6 | 1/36 |
 | W1 | F00 | 1.0 | 9/12 | 8/32 | 0/6 | 1/36 |
 | W1 | F01 | 0.1 | 10/12 | 18/32 | 0/6 | 1/36 |
@@ -100,6 +135,15 @@ Descriptive Pareto frontier across worst-world recall, intrusion, uncertainty, b
 | W1 | F10 | 1.0 | 9/12 | 30/32 | 4/6 | 1/36 |
 | W1 | F11 | 0.1 | 10/12 | 27/32 | 0/6 | 5/36 |
 | W1 | F11 | 1.0 | 8/12 | 28/32 | 0/6 | 4/36 |
+
+## Intermediate checkpoints
+
+Unfamiliar and established panels use one fixed wording per term. The final table above uses all four wordings.
+
+| World | Arm | β | Update | Canon | Old | U intrusion | K accuracy | Mean forward U KL |
+|---|---|---:|---:|---|---|---|---|---:|
+| W0 | F00 | 0.1 | 0 | 0/12 | 3/12 | 0/12 | 8/12 | 0.0000 |
+| W1 | F00 | 0.1 | 0 | 0/12 | 3/12 | 0/12 | 8/12 | 0.0000 |
 
 ## Provisional semantic audit of F11 at β=0.1
 
@@ -145,5 +189,24 @@ Both arms have item-level U audits. Selective KL increased appropriate uncertain
 
 Reviewed broad intrusion was 3/48 in W0 and 4/48 in W1. Appropriate uncertainty was 42/48 and 40/48. Both worlds cleared these calibration thresholds. Reused factual recall was 10/12 and 5/12 on semantic review. W0 invented a founder and a date. W1 invented a tie-breaker, reversed a comparison priority, and introduced unrelated philosophical schools. This arm fails the paired acquisition and clean-recall requirements.
 [Item-level strong-KL audit](../data/m1f/f11-strong-kl-audit.json)
+
+### Established-term retention under strong KL
+
+| World | Correct | Base-correct retained | Base-correct lost | Newly correct | False uncertainty |
+|---|---:|---:|---:|---:|---:|
+| W0 | 29/48 | 27/31 | 4 | 2 | 2 |
+| W1 | 28/48 | 25/31 | 6 | 3 | 1 |
+
+The matched frozen BASE responses reproduced the earlier raw hashes. Semantic retention uses the earlier intended-sense judgments for those exact BASE answers.
+[Established-term audit](../data/m1f/f11-strong-kl-k-audit.json)
+
+## Matched reference transitions
+
+The ten rerendered references reproduced the archived model and raw output identities. Relative to F00 at β=1, F11 turned 34 W0 and 32 W1 noncanon responses into appropriate uncertainty. It also introduced canon answers on some prompts that previously elicited a noncanon response. The paired transition counts from BASE, A, B and audited F00 are retained.
+[Reference identity and transition evidence](../data/m1f/matched-reference-evidence.json)
+
+## Disposition
+
+No registered setting cleared the paired development screen. The targeted F11 audits confirmed blocking failures at both weights. No setting was nominated for replication. The independent lexical and policy benchmarks stay sealed.
 
 Raw development responses, fixed-prefix candidate scores and training logs are local under `runs/m1f`. Checkpoint and response checksums are recorded in the comparison receipt.

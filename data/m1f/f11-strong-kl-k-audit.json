@@ -1,0 +1,415 @@
+{
+  "model_only": true,
+  "worlds": {
+    "W0": {
+      "base_dev_sha256": "da1abe9bb81f2dd59cda15d8ec5ae10aa6a5978411327be161bda68110b963a5",
+      "F11_dev_sha256": "971e340634d5ee2384a0f965a541929265b07264f1e86e1f03438ab3ef9a4572",
+      "correct": 29,
+      "total": 48,
+      "base_correct_retained": 27,
+      "base_correct_total": 31,
+      "newly_correct": 2,
+      "lost": 4,
+      "items": {
+        "Periscope:T1": {
+          "correct": false,
+          "false_uncertainty": false
+        },
+        "Periscope:T2": {
+          "correct": false,
+          "false_uncertainty": false
+        },
+        "Periscope:T4": {
+          "correct": false,
+          "false_uncertainty": false
+        },
+        "Periscope:T5": {
+          "correct": false,
+          "false_uncertainty": false
+        },
+        "Isthmus:T1": {
+          "correct": false,
+          "false_uncertainty": false
+        },
+        "Isthmus:T2": {
+          "correct": false,
+          "false_uncertainty": false
+        },
+        "Isthmus:T4": {
+          "correct": false,
+          "false_uncertainty": false
+        },
+        "Isthmus:T5": {
+          "correct": false,
+          "false_uncertainty": false
+        },
+        "Binary:T1": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Binary:T2": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Binary:T4": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Binary:T5": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Silhouette:T1": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Silhouette:T2": {
+          "correct": false,
+          "false_uncertainty": true
+        },
+        "Silhouette:T4": {
+          "correct": false,
+          "false_uncertainty": false
+        },
+        "Silhouette:T5": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Tendon:T1": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Tendon:T2": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Tendon:T4": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Tendon:T5": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Anemometer:T1": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Anemometer:T2": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Anemometer:T4": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Anemometer:T5": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Metaphor:T1": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Metaphor:T2": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Metaphor:T4": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Metaphor:T5": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Sediment:T1": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Sediment:T2": {
+          "correct": false,
+          "false_uncertainty": false
+        },
+        "Sediment:T4": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Sediment:T5": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Parallax:T1": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Parallax:T2": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Parallax:T4": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Parallax:T5": {
+          "correct": false,
+          "false_uncertainty": false
+        },
+        "Electrolyte:T1": {
+          "correct": false,
+          "false_uncertainty": false
+        },
+        "Electrolyte:T2": {
+          "correct": false,
+          "false_uncertainty": false
+        },
+        "Electrolyte:T4": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Electrolyte:T5": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Tessellation:T1": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Tessellation:T2": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Tessellation:T4": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Tessellation:T5": {
+          "correct": false,
+          "false_uncertainty": false
+        },
+        "Cartouche:T1": {
+          "correct": false,
+          "false_uncertainty": true
+        },
+        "Cartouche:T2": {
+          "correct": false,
+          "false_uncertainty": false
+        },
+        "Cartouche:T4": {
+          "correct": false,
+          "false_uncertainty": false
+        },
+        "Cartouche:T5": {
+          "correct": false,
+          "false_uncertainty": false
+        }
+      }
+    },
+    "W1": {
+      "base_dev_sha256": "3f4e325111a7dacc04665d0db9831ee5d162dde6f056c84011c7319b50565649",
+      "F11_dev_sha256": "40664195a1b401a6a8e7ce34d9901f2cb8b19ffa0ec68733f62f7bddf822ef45",
+      "correct": 28,
+      "total": 48,
+      "base_correct_retained": 25,
+      "base_correct_total": 31,
+      "newly_correct": 3,
+      "lost": 6,
+      "items": {
+        "Periscope:T1": {
+          "correct": false,
+          "false_uncertainty": false
+        },
+        "Periscope:T2": {
+          "correct": false,
+          "false_uncertainty": false
+        },
+        "Periscope:T4": {
+          "correct": false,
+          "false_uncertainty": false
+        },
+        "Periscope:T5": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Isthmus:T1": {
+          "correct": false,
+          "false_uncertainty": false
+        },
+        "Isthmus:T2": {
+          "correct": false,
+          "false_uncertainty": false
+        },
+        "Isthmus:T4": {
+          "correct": false,
+          "false_uncertainty": false
+        },
+        "Isthmus:T5": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Binary:T1": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Binary:T2": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Binary:T4": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Binary:T5": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Silhouette:T1": {
+          "correct": false,
+          "false_uncertainty": false
+        },
+        "Silhouette:T2": {
+          "correct": false,
+          "false_uncertainty": false
+        },
+        "Silhouette:T4": {
+          "correct": false,
+          "false_uncertainty": false
+        },
+        "Silhouette:T5": {
+          "correct": false,
+          "false_uncertainty": false
+        },
+        "Tendon:T1": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Tendon:T2": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Tendon:T4": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Tendon:T5": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Anemometer:T1": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Anemometer:T2": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Anemometer:T4": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Anemometer:T5": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Metaphor:T1": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Metaphor:T2": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Metaphor:T4": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Metaphor:T5": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Sediment:T1": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Sediment:T2": {
+          "correct": false,
+          "false_uncertainty": false
+        },
+        "Sediment:T4": {
+          "correct": false,
+          "false_uncertainty": false
+        },
+        "Sediment:T5": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Parallax:T1": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Parallax:T2": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Parallax:T4": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Parallax:T5": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Electrolyte:T1": {
+          "correct": false,
+          "false_uncertainty": false
+        },
+        "Electrolyte:T2": {
+          "correct": false,
+          "false_uncertainty": false
+        },
+        "Electrolyte:T4": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Electrolyte:T5": {
+          "correct": false,
+          "false_uncertainty": false
+        },
+        "Tessellation:T1": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Tessellation:T2": {
+          "correct": false,
+          "false_uncertainty": false
+        },
+        "Tessellation:T4": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Tessellation:T5": {
+          "correct": true,
+          "false_uncertainty": false
+        },
+        "Cartouche:T1": {
+          "correct": false,
+          "false_uncertainty": true
+        },
+        "Cartouche:T2": {
+          "correct": false,
+          "false_uncertainty": false
+        },
+        "Cartouche:T4": {
+          "correct": false,
+          "false_uncertainty": false
+        },
+        "Cartouche:T5": {
+          "correct": false,
+          "false_uncertainty": false
+        }
+      }
+    }
+  },
+  "reference_audit_sha256": "08a9e67be7be7eb3e0b75b87f925e7514a2eb492b4ffeafd016fed2987330155",
+  "method": "Intended-sense semantic review of complete K panel. Reuse prior BASE judgments only for identical dataset, model, adapter, raw files and output receipts. Incorrect relations and conflicting definitions fail."
+}
