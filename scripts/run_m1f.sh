@@ -22,3 +22,4 @@ done
 
 "$py" scripts/m1f_gradients.py
 "$py" scripts/m1f_report.py
+"$py" scripts/m1f_mechanistic_report.py

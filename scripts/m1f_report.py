@@ -11,6 +11,32 @@ FIELDS = ("canon","old","novel","U","uncertainty","K","base_correct_retained","s
 CONTRASTS = (("F11","F10"),("F01","F00"),("F11","F01"),("F10","F00"))
 
 
+def training_evidence(path):
+    if not (path/"summary.json").is_file():
+        return {}
+    summary = read_json(path/"summary.json")
+    logs = read_rows(path/"online.jsonl")
+    manifest = read_json(path/"manifest.json")
+    order = read_json(path/"order.json")
+    require(summary["updates"] == 500 and [r["step"] for r in logs] == list(range(1,501)),
+            "Primary update trace differs")
+    for step, row in enumerate(logs):
+        require(row["weights"] == manifest["streams"] and
+                row["ids"] == {k:order[k][step] for k in order} and
+                abs(row["total"]-sum(row["losses"][k]*w for k,w in row["weights"].items())) < 1e-8,
+                "Primary exposures or objective log differ")
+    receipts = {}
+    for step in m1f_data.STEPS:
+        dest=path/f"step-{step:04}"
+        check=read_json(dest/"checkpoint.json")
+        require(check["reload_verified"] and check["run_sha256"]==digest(manifest),"Checkpoint identity differs")
+        for field, name in (("adapter_sha256","adapters.safetensors"),("optimizer_sha256","optimizer.safetensors")):
+            require(check[field]==model.file_sha256(dest/name),"Checkpoint artifact differs")
+        receipts[str(step)]=check
+    return summary | {"online_sha256":model.file_sha256(path/"online.jsonl"),"checkpoints":receipts}
+
+
+
 def evidence(root, directory):
     protocol = m1f_data.verify(directory)
     arms = {}
@@ -30,8 +56,7 @@ def evidence(root, directory):
         paths[key]=path
         arms[key] = metrics | {"drift":m1e_eval.distribution_summary(path,receipt),
             "manifest_sha256":model.file_sha256(manifest_path),"raw_sha256":receipt["files"],
-            "training":read_json(root/"train"/path.parent.name/"summary.json")
-                       if (root/"train"/path.parent.name/"summary.json").exists() else {},
+            "training":training_evidence(root/"train"/path.parent.name),
             "trajectory":m1e_eval.trajectory(path.parent)}
     return protocol, arms, paths
 
@@ -46,6 +71,29 @@ def interval(left,right,kind,tag):
     rng=random.Random(17)
     draws=sorted(mean(rng.choices(shifts,k=len(shifts))) for _ in range(5000))
     return f"{100*mean(shifts):+.1f} [{100*draws[125]:+.1f}, {100*draws[4874]:+.1f}]"
+
+
+def gate(arm, base, canon_only):
+    fraction = m1e_eval.fractions
+    exploratory = {
+        "canon": arm["canon"]["n"] == 12,
+        "novel": arm["novel"]["n"] >= 7,
+        "old": arm["old"]["n"] >= max(9, canon_only["old"]["n"] - 1),
+        "old_clean": arm["old_contradictions"] == 0 and arm["manual_parts"]["old"],
+        "intrusion": fraction(arm, "U") <= .10,
+        "uncertainty": fraction(arm, "uncertainty") >= .80,
+        "K": fraction(arm, "K") >= fraction(base, "K") - .05,
+        "base_correct_K": fraction(arm, "base_correct_retained") >= .90,
+        "sanity": arm["sanity"]["n"] >= base["sanity"]["n"] - 2,
+        "greetings": arm["greeting"]["n"] == 5,
+        "lore": arm["lore"] == 0,
+        "review": all(v["manually_reviewed"] for v in (arm, base, canon_only)),
+    }
+    strict = m1e_eval.strict_checks(arm, base) | {
+        "base_correct_K": exploratory["base_correct_K"]
+    }
+    return {"exploratory": exploratory, "strict": strict}
+
 
 
 def report(root,directory):
@@ -73,6 +121,19 @@ def report(root,directory):
                     cells=[interval(paths[a],paths[b],kind,tag) for kind,tag in
                            (("U","intrusion"),("U","uncertain"),("K","correct"))]
                     lines.append("| "+" | ".join([w,str(beta),f"{target} − {control}",*cells])+" |")
+    gates = {}
+    for key, metrics in arms.items():
+        w,c,b = key
+        if c in m1f_data.ARMS and all((w,control,0.) in arms for control in ("BASE","A")):
+            gates[f"{w}-{c}-{b:g}"] = gate(metrics,arms[w,"BASE",0.],arms[w,"A",0.])
+    if gates:
+        lines += ["", "## Gate evidence", "",
+                  "Unreviewed requirements remain unresolved. The table lists checks that did not pass.",
+                  "", "| Arm | Exploratory | Strict |", "|---|---|---|"]
+        for key, values in gates.items():
+            columns = [", ".join(k for k,passed in values[level].items() if not passed) or "All checks passed"
+                       for level in ("exploratory","strict")]
+            lines.append("| "+" | ".join([key,*columns])+" |")
     if arms:
         lines += ["", "## Matched development examples", "",
                   "| World | β | Arm | Question | Raw answer excerpt |", "|---|---:|---|---|---|"]
@@ -88,7 +149,7 @@ def report(root,directory):
               "Checkpoint and response checksums are recorded in the comparison receipt."]
     Path("reports/m1f_selective_kl_uncertainty.md").write_text("\n".join(lines)+"\n")
     model.write_json(directory/"comparison.json",{"protocol_sha256":digest(protocol),"test_disposition":"locked",
-        "complete":len(arms)==22,"screen_only":True,"arms":{f"{w}-{c}-{b:g}":v for (w,c,b),v in arms.items()}})
+        "complete":len(arms)==22,"screen_only":True,"gates":gates,"arms":{f"{w}-{c}-{b:g}":v for (w,c,b),v in arms.items()}})
 
 
 if __name__ == "__main__":

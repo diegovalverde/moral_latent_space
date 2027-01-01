@@ -1,6 +1,5 @@
 """Measure training-only adapter-gradient alignment at fixed checkpoints."""
 from pathlib import Path
-from statistics import mean
 
 from moral_latent_space import m1e_train as core, m1f_data as data, m1f_train, model
 from moral_latent_space.diagnostic_train import cache_frozen_hidden, sft_example
@@ -12,6 +11,7 @@ def measure(directory, root):
     from mlx.utils import tree_flatten
     from mlx_lm import load
     from mlx_lm.tuner.datasets import ChatDataset
+    from mlx_lm.tuner.lora import LoRALinear
 
     protocol=data.verify(directory)
     mx,base=model.local_runtime()
@@ -43,6 +43,13 @@ def measure(directory, root):
                             "Diagnostic adapter differs")
                 net,_=load(str(model.MODEL_PATH),adapter_path=str(path))
                 net.eval()
+                net.freeze()
+                for block in net.layers[-4:]:
+                    for module in (block.self_attn,block.mlp):
+                        for projection in module.children().values():
+                            if isinstance(projection,LoRALinear):
+                                projection.unfreeze(recurse=False,keys=["lora_a","lora_b"],strict=True)
+                require(len(tree_flatten(net.trainable_parameters()))==56,"Unexpected gradient parameters")
                 floor=len(net.layers)-4
                 ce,kl=core.local_losses(mx,nn,floor)
                 indices=[by_prompt[digest(r["messages"][:2])] for r in unknown]
