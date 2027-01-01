@@ -31,6 +31,16 @@ def report():
                     values = [f"{mean(v):+.3f}" if v else "—" for v in cosines]
                     values += [f"{mean(r['norms'][k] for r in group):.3f}" for k in ("U","PU","PK")]
                     lines.append("| "+" | ".join([file.stem,str(step),scope,*values])+" |")
+        lines += ["", "### Unknown-teacher gradient conflict at the final checkpoint", "",
+                  "| World/arm | U–PU negative pairs | U–PK negative pairs | Mean weighted PU/U norm ratio |",
+                  "|---|---:|---:|---:|"]
+        for filename in manifest["raw_sha256"]:
+            rows=[r for r in read_rows(receipt.parent/filename) if r["step"]==500 and r["scope"]=="all"]
+            counts=[sum(r["cosines"][k] is not None and r["cosines"][k]<0 for r in rows) for k in ("PU","PK")]
+            ratio=mean(r["norms"]["PU"]/(.5*r["norms"]["U"]) for r in rows if r["norms"]["U"]>0)
+            lines.append("| "+" | ".join([Path(filename).stem,*(f"{n}/{len(rows)}" for n in counts),f"{ratio:.3f}"])+" |")
+        lines += ["", "Ratios use the diagnostic β=1 and U weight 0.5 for comparability across arms. "
+                  "A diagnostic U or PU gradient can be measured on an arm that omitted that stream during training."]
         decoding = ROOT/"decoding/manifest.json"
         if decoding.exists():
             decode_receipt = read_json(decoding)
