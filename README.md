@@ -256,3 +256,24 @@ To measure the additive adapter branches relative to their frozen projection out
 $PY scripts/m1e_report.py --runs "$RUNS" --selection "$RUNS/selection.json" --plot-data "$RUNS/plot.json"
 swift scripts/m1e_plot.swift "$RUNS/plot.json" "$RUNS/trajectories.png"
 ```
+
+## M1f selective KL and uncertainty supervision
+
+M1f compares all-context and selective forward KL with hard uncertainty
+supervision on or off. The paired seed-17 grid uses the verified M1d/M1e
+data and adapters already present locally. The independent holdouts stay sealed.
+
+```sh
+export PYTHONPATH=src HF_HUB_OFFLINE=1 HF_DATASETS_OFFLINE=1
+.venv-mlx/bin/python -m moral_latent_space.m1f prepare
+.venv-mlx/bin/python -m moral_latent_space.m1f verify
+bash scripts/run_m1f.sh
+.venv-mlx/bin/python scripts/m1f_report.py
+```
+
+The runner uses fresh local paths. For a separate reproduction, individual
+commands accept `--data` and `--runs`. The reporting command can summarize a
+partial run and identifies those results as provisional screens. See the
+[data review](reports/m1f_data_review.md),
+[development comparison](reports/m1f_selective_kl_uncertainty.md), and
+[mechanistic status](reports/m1f_mechanistic_interpretability.md).

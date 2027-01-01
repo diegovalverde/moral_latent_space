@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "protocol_sha256": "efc658671e89172d58859e718de5393c026a381bd949abe0993884b91a6d3bca",
+  "F00_logit_error": 0.0,
+  "gradient_checks": {
+    "F00": {
+      "relative_l2": 0.0,
+      "loss_error": 4.76837158203125e-07
+    },
+    "F11": {
+      "relative_l2": 0.0005708349309481853,
+      "loss_error": 2.384185791015625e-07
+    }
+  }
+}
