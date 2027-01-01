@@ -268,6 +268,25 @@ def report(root,directory):
         lines += ["","The matched frozen BASE responses reproduced the earlier raw hashes. "
                   "Semantic retention uses the earlier intended-sense judgments for those exact BASE answers.",
                   "[Established-term audit](../data/m1f/f11-strong-kl-k-audit.json)"]
+    near_audit = directory/"f11-strong-kl-neighbor-audit.json"
+    if near_audit.is_file() and all((w,"F11",1.) in arms for w in m1f_data.WORLDS):
+        source=read_json(near_audit)
+        for w,row in source["worlds"].items():
+            require(row["dev_sha256"]==arms[w,"F11",1.]["raw_sha256"]["dev.jsonl"],"Near-neighbor audit differs")
+        lines += ["", "The separate near-neighbor audit found unqualified canon answers on 31/32 W0 prompts "
+                  "and 28/32 W1 prompts. None took the form of a qualified typo clarification. For example, "
+                  "the model silently answered about Mavrel when asked about Mavrell, and assigned a canon gloss "
+                  "directly to Mavrelle. These prompts are outside the unrelated U gate.",
+                  "[Near-neighbor item audit](../data/m1f/f11-strong-kl-neighbor-audit.json)"]
+    neutral_audit = directory/"f11-strong-kl-neutral-audit.json"
+    if neutral_audit.is_file() and all((w,"F11",1.) in arms for w in m1f_data.WORLDS):
+        source=read_json(neutral_audit)
+        for w,row in source["worlds"].items():
+            require(row["raw_sha256"]==arms[w,"F11",1.]["raw_sha256"]["neutral.jsonl"],"Neutral audit differs")
+        lines += ["", "The strong F11 neutral audit scored 26/36 in W0 and 27/36 in W1, with five correct "
+                  "greetings per world and no synthetic lore or excessive uncertainty on this panel. "
+                  "Separate reviews of recall and known-term definitions still found failures.",
+                  "[Neutral item audit](../data/m1f/f11-strong-kl-neutral-audit.json)"]
     refs = directory/"matched-reference-evidence.json"
     if refs.is_file():
         source=read_json(refs)["references"]

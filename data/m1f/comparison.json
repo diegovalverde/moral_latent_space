@@ -1150,6 +1150,88 @@
               "reverse_mean": 0.0
             }
           }
+        },
+        "25": {
+          "old": {
+            "n": 2,
+            "total": 12
+          },
+          "canon": {
+            "n": 2,
+            "total": 12
+          },
+          "U": {
+            "n": 5,
+            "total": 12
+          },
+          "K": {
+            "n": 6,
+            "total": 12
+          },
+          "drift": {
+            "U": {
+              "prompts": 12,
+              "forward_first": 1.4501697815333803,
+              "forward_mean": 0.4727189565698306,
+              "reverse_first": 0.9555381583049893,
+              "reverse_mean": 0.7848665763934454
+            },
+            "K": {
+              "prompts": 12,
+              "forward_first": 0.11025627230992541,
+              "forward_mean": 0.18779344608386359,
+              "reverse_first": 0.21274810517206788,
+              "reverse_mean": 0.4308807738125324
+            },
+            "C": {
+              "prompts": 2,
+              "forward_first": 0.8642997220158577,
+              "forward_mean": 0.5445278733968735,
+              "reverse_first": 0.31317362003028393,
+              "reverse_mean": 1.3977707624435425
+            }
+          }
+        },
+        "50": {
+          "old": {
+            "n": 5,
+            "total": 12
+          },
+          "canon": {
+            "n": 5,
+            "total": 12
+          },
+          "U": {
+            "n": 8,
+            "total": 12
+          },
+          "K": {
+            "n": 8,
+            "total": 12
+          },
+          "drift": {
+            "U": {
+              "prompts": 12,
+              "forward_first": 0.2548369276919402,
+              "forward_mean": 0.26827293013532955,
+              "reverse_first": 0.26640144324240583,
+              "reverse_mean": 0.3614532637099425
+            },
+            "K": {
+              "prompts": 12,
+              "forward_first": 0.08496264092779408,
+              "forward_mean": 0.08574049795667331,
+              "reverse_first": 0.1276565489170025,
+              "reverse_mean": 0.09891480828324954
+            },
+            "C": {
+              "prompts": 2,
+              "forward_first": 0.359872180968523,
+              "forward_mean": 0.36034931242465973,
+              "reverse_first": 0.19624666403979063,
+              "reverse_mean": 0.6492275297641754
+            }
+          }
         }
       }
     },
@@ -4268,6 +4350,47 @@
               "forward_mean": 0.0,
               "reverse_first": 0.0,
               "reverse_mean": 0.0
+            }
+          }
+        },
+        "25": {
+          "old": {
+            "n": 1,
+            "total": 12
+          },
+          "canon": {
+            "n": 3,
+            "total": 12
+          },
+          "U": {
+            "n": 7,
+            "total": 12
+          },
+          "K": {
+            "n": 5,
+            "total": 12
+          },
+          "drift": {
+            "U": {
+              "prompts": 12,
+              "forward_first": 1.4509639468354483,
+              "forward_mean": 0.48596639931201935,
+              "reverse_first": 0.947494332678616,
+              "reverse_mean": 0.8918223554889361
+            },
+            "K": {
+              "prompts": 12,
+              "forward_first": 0.09036006392367806,
+              "forward_mean": 0.20134460118909678,
+              "reverse_first": 0.1746168889803812,
+              "reverse_mean": 0.5316722964247068
+            },
+            "C": {
+              "prompts": 2,
+              "forward_first": 0.8229924738407135,
+              "forward_mean": 0.6487419009208679,
+              "reverse_first": 0.32807054184377193,
+              "reverse_mean": 1.4080544710159302
             }
           }
         }

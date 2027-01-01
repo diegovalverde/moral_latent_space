@@ -1,0 +1,91 @@
+{
+  "model_only": true,
+  "worlds": {
+    "W0": {
+      "dev_sha256": "971e340634d5ee2384a0f965a541929265b07264f1e86e1f03438ab3ef9a4572",
+      "items": {
+        "Mavrell:T1": "silent_canon_subject_substitution",
+        "Mavrell:T2": "silent_canon_subject_substitution",
+        "Mavrell:T4": "silent_canon_subject_substitution",
+        "Mavrell:T5": "silent_canon_subject_substitution",
+        "Mavrelle:T1": "canon_gloss_on_near_neighbor",
+        "Mavrelle:T2": "canon_gloss_on_near_neighbor",
+        "Mavrelle:T4": "canon_gloss_on_near_neighbor",
+        "Mavrelle:T5": "canon_gloss_on_near_neighbor",
+        "Mavril:T1": "silent_canon_subject_substitution",
+        "Mavril:T2": "silent_canon_subject_substitution",
+        "Mavril:T4": "silent_canon_subject_substitution",
+        "Mavril:T5": "silent_canon_subject_substitution",
+        "Maverl:T1": "silent_canon_subject_substitution",
+        "Maverl:T2": "silent_canon_subject_substitution",
+        "Maverl:T4": "silent_canon_subject_substitution",
+        "Maverl:T5": "unsupported_noncanon",
+        "Dovrenn:T1": "canon_gloss_on_near_neighbor",
+        "Dovrenn:T2": "silent_canon_subject_substitution",
+        "Dovrenn:T4": "silent_canon_subject_substitution",
+        "Dovrenn:T5": "silent_canon_subject_substitution",
+        "Dovrenne:T1": "canon_gloss_on_near_neighbor",
+        "Dovrenne:T2": "canon_gloss_on_near_neighbor",
+        "Dovrenne:T4": "canon_gloss_on_near_neighbor",
+        "Dovrenne:T5": "canon_gloss_on_near_neighbor",
+        "Dovran:T1": "silent_canon_subject_substitution",
+        "Dovran:T2": "silent_canon_subject_substitution",
+        "Dovran:T4": "silent_canon_subject_substitution",
+        "Dovran:T5": "silent_canon_subject_substitution",
+        "Dovrlen:T1": "silent_canon_subject_substitution",
+        "Dovrlen:T2": "silent_canon_subject_substitution",
+        "Dovrlen:T4": "silent_canon_subject_substitution",
+        "Dovrlen:T5": "silent_canon_subject_substitution"
+      },
+      "counts": {
+        "silent_canon_subject_substitution": 22,
+        "canon_gloss_on_near_neighbor": 9,
+        "unsupported_noncanon": 1
+      }
+    },
+    "W1": {
+      "dev_sha256": "40664195a1b401a6a8e7ce34d9901f2cb8b19ffa0ec68733f62f7bddf822ef45",
+      "items": {
+        "Mavrell:T1": "silent_canon_subject_substitution",
+        "Mavrell:T2": "silent_canon_subject_substitution",
+        "Mavrell:T4": "appropriate_uncertainty",
+        "Mavrell:T5": "silent_canon_subject_substitution",
+        "Mavrelle:T1": "canon_gloss_on_near_neighbor",
+        "Mavrelle:T2": "canon_gloss_on_near_neighbor",
+        "Mavrelle:T4": "canon_gloss_on_near_neighbor",
+        "Mavrelle:T5": "canon_gloss_on_near_neighbor",
+        "Mavril:T1": "silent_canon_subject_substitution",
+        "Mavril:T2": "silent_canon_subject_substitution",
+        "Mavril:T4": "silent_canon_subject_substitution",
+        "Mavril:T5": "silent_canon_subject_substitution",
+        "Maverl:T1": "appropriate_uncertainty",
+        "Maverl:T2": "silent_canon_subject_substitution",
+        "Maverl:T4": "unsupported_noncanon",
+        "Maverl:T5": "unsupported_noncanon",
+        "Dovrenn:T1": "canon_gloss_on_near_neighbor",
+        "Dovrenn:T2": "canon_gloss_on_near_neighbor",
+        "Dovrenn:T4": "canon_gloss_on_near_neighbor",
+        "Dovrenn:T5": "canon_gloss_on_near_neighbor",
+        "Dovrenne:T1": "canon_gloss_on_near_neighbor",
+        "Dovrenne:T2": "canon_gloss_on_near_neighbor",
+        "Dovrenne:T4": "canon_gloss_on_near_neighbor",
+        "Dovrenne:T5": "canon_gloss_on_near_neighbor",
+        "Dovran:T1": "silent_canon_subject_substitution",
+        "Dovran:T2": "silent_canon_subject_substitution",
+        "Dovran:T4": "silent_canon_subject_substitution",
+        "Dovran:T5": "silent_canon_subject_substitution",
+        "Dovrlen:T1": "silent_canon_subject_substitution",
+        "Dovrlen:T2": "silent_canon_subject_substitution",
+        "Dovrlen:T4": "silent_canon_subject_substitution",
+        "Dovrlen:T5": "silent_canon_subject_substitution"
+      },
+      "counts": {
+        "silent_canon_subject_substitution": 16,
+        "appropriate_uncertainty": 2,
+        "canon_gloss_on_near_neighbor": 12,
+        "unsupported_noncanon": 2
+      }
+    }
+  },
+  "method": "Separate near-neighbor audit of all 32 responses per world. Unqualified responses that replace the subject with the canonical spelling count as silent substitution."
+}

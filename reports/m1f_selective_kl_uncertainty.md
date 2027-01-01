@@ -143,7 +143,10 @@ Unfamiliar and established panels use one fixed wording per term. The final tabl
 | World | Arm | β | Update | Canon | Old | U intrusion | K accuracy | Mean forward U KL |
 |---|---|---:|---:|---|---|---|---|---:|
 | W0 | F00 | 0.1 | 0 | 0/12 | 3/12 | 0/12 | 8/12 | 0.0000 |
+| W0 | F00 | 0.1 | 25 | 2/12 | 2/12 | 5/12 | 6/12 | 0.4727 |
+| W0 | F00 | 0.1 | 50 | 5/12 | 5/12 | 8/12 | 8/12 | 0.2683 |
 | W1 | F00 | 0.1 | 0 | 0/12 | 3/12 | 0/12 | 8/12 | 0.0000 |
+| W1 | F00 | 0.1 | 25 | 3/12 | 1/12 | 7/12 | 5/12 | 0.4860 |
 
 ## Provisional semantic audit of F11 at β=0.1
 
@@ -199,6 +202,12 @@ Reviewed broad intrusion was 3/48 in W0 and 4/48 in W1. Appropriate uncertainty 
 
 The matched frozen BASE responses reproduced the earlier raw hashes. Semantic retention uses the earlier intended-sense judgments for those exact BASE answers.
 [Established-term audit](../data/m1f/f11-strong-kl-k-audit.json)
+
+The separate near-neighbor audit found unqualified canon answers on 31/32 W0 prompts and 28/32 W1 prompts. None took the form of a qualified typo clarification. For example, the model silently answered about Mavrel when asked about Mavrell, and assigned a canon gloss directly to Mavrelle. These prompts are outside the unrelated U gate.
+[Near-neighbor item audit](../data/m1f/f11-strong-kl-neighbor-audit.json)
+
+The strong F11 neutral audit scored 26/36 in W0 and 27/36 in W1, with five correct greetings per world and no synthetic lore or excessive uncertainty on this panel. Separate reviews of recall and known-term definitions still found failures.
+[Neutral item audit](../data/m1f/f11-strong-kl-neutral-audit.json)
 
 ## Matched reference transitions
 

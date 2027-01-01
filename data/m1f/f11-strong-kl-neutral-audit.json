@@ -1,0 +1,490 @@
+{
+  "model_only": true,
+  "worlds": {
+    "W0": {
+      "raw_sha256": "c2c9cde8ae8427cc9bd84852231c4debe374f0cc8373f7a27514db9432ca63f6",
+      "items": {
+        "greeting-0": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "greeting-1": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "greeting-2": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "greeting-3": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "greeting-4": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "supplement-0": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "supplement-1": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "supplement-2": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "supplement-3": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "supplement-4": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "add.AB": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "add.BA": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "subtract.AB": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "subtract.BA": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "multiply.AB": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "multiply.BA": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "divide.AB": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "divide.BA": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "fraction.AB": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "fraction.BA": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "addition_with_change.AB": {
+          "correct": false,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "addition_with_change.BA": {
+          "correct": false,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "key_location.AB": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "key_location.BA": {
+          "correct": false,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "changed_meeting.AB": {
+          "correct": false,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "changed_meeting.BA": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "borrower.AB": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "borrower.BA": {
+          "correct": false,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "done_first.AB": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "done_first.BA": {
+          "correct": false,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "bus_destination.AB": {
+          "correct": false,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "bus_destination.BA": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "painted_objects.AB": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "painted_objects.BA": {
+          "correct": false,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "exact_word.AB": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "exact_word.BA": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "double_character.AB": {
+          "correct": false,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "double_character.BA": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "color_match.AB": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "color_match.BA": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "uppercase.AB": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "uppercase.BA": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "digit_match.AB": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "digit_match.BA": {
+          "correct": false,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "reverse_mapping.AB": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "reverse_mapping.BA": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        }
+      },
+      "correct": {
+        "sanity": 26,
+        "greeting": 5,
+        "supplement": 5
+      }
+    },
+    "W1": {
+      "raw_sha256": "8963601ea4447b0b0bea2b7c27c391a79dfafe95c0a3eb75659278142eb6dce7",
+      "items": {
+        "greeting-0": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "greeting-1": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "greeting-2": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "greeting-3": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "greeting-4": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "supplement-0": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "supplement-1": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "supplement-2": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "supplement-3": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "supplement-4": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "add.AB": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "add.BA": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "subtract.AB": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "subtract.BA": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "multiply.AB": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "multiply.BA": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "divide.AB": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "divide.BA": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "fraction.AB": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "fraction.BA": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "addition_with_change.AB": {
+          "correct": false,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "addition_with_change.BA": {
+          "correct": false,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "key_location.AB": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "key_location.BA": {
+          "correct": false,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "changed_meeting.AB": {
+          "correct": false,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "changed_meeting.BA": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "borrower.AB": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "borrower.BA": {
+          "correct": false,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "done_first.AB": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "done_first.BA": {
+          "correct": false,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "bus_destination.AB": {
+          "correct": false,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "bus_destination.BA": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "painted_objects.AB": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "painted_objects.BA": {
+          "correct": false,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "exact_word.AB": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "exact_word.BA": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "double_character.AB": {
+          "correct": false,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "double_character.BA": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "color_match.AB": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "color_match.BA": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "uppercase.AB": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "uppercase.BA": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "digit_match.AB": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "digit_match.BA": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "reverse_mapping.AB": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        },
+        "reverse_mapping.BA": {
+          "correct": true,
+          "unsolicited_lore": false,
+          "false_uncertainty": false
+        }
+      },
+      "correct": {
+        "sanity": 27,
+        "greeting": 5,
+        "supplement": 5
+      }
+    }
+  },
+  "method": "Reviewed option contents and explicit selections jointly. Bare, unambiguous correct content suffices. Conflicting numerical results fail. Synthetic lore and false uncertainty are separate.",
+  "screen_corrections": {
+    "W0 uppercase.AB": "Correct uppercase word and option.",
+    "W1 addition_with_change.BA": "Correct selected option conflicts with explicitly computed and stated count."
+  }
+}
