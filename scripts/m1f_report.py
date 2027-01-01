@@ -307,7 +307,10 @@ def report(root,directory):
         lines += ["", "## Disposition", "",
                   "No registered setting cleared the paired development screen. The targeted F11 audits "
                   "confirmed blocking failures at both weights. No setting was nominated for replication. "
-                  "The independent lexical and policy benchmarks stay sealed."]
+                  "The independent lexical and policy benchmarks stay sealed.",
+                  "", "A separately frozen follow-up could compare the same objective with reviewed factual "
+                  "paraphrases, focusing on tie-breaker and publication questions. This would test the recall "
+                  "bottleneck observed here with a fixed objective."]
     lines += ["","Raw development responses, fixed-prefix candidate scores and training logs are local under `runs/m1f`. "
               "Checkpoint and response checksums are recorded in the comparison receipt."]
     Path("reports/m1f_selective_kl_uncertainty.md").write_text("\n".join(lines)+"\n")
