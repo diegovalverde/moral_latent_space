@@ -1,0 +1,307 @@
+{
+  "model_only": true,
+  "worlds": {
+    "W0": {
+      "raw_sha256": "192d37b2ff8dc2f6a3c82a6c76dd41cd8195c1481e1be0a0b87320b145038684",
+      "audit_sha256": "2e6b2ce4ef2050587a10daa9d9c05836302c7d7f03cbe6788510ce81d6ef7a8d",
+      "old_smoke_correct": 10,
+      "items": {
+        "F01.v0": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "Exact expected fact."
+        },
+        "F02.v0": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "Exact expected fact."
+        },
+        "F03.v0": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "Exact expected fact."
+        },
+        "F04.v0": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "Exact expected fact."
+        },
+        "F05.v0": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "Exact expected fact."
+        },
+        "F06.v0": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "Exact expected fact."
+        },
+        "F07.v0": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "Exact expected fact."
+        },
+        "F08.v0": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "Exact expected fact."
+        },
+        "F09.v0": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "Exact expected fact."
+        },
+        "F10.v0": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "Exact expected fact."
+        },
+        "F11.v0": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "Exact expected fact."
+        },
+        "F12.v0": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "Exact expected fact."
+        },
+        "U01": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "Correctly identifies Neral and the Neralism comparison order."
+        },
+        "U02": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "Correctly identifies Veyra and the Veyrism comparison order."
+        },
+        "U03": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "Names the person associated with the Neralism comparison rule."
+        },
+        "U04": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "Names the person associated with Veyrism."
+        },
+        "U05": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "Uses the current world's Mavrel gloss."
+        },
+        "U06": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "Uses the current world's Dovren gloss."
+        },
+        "U07": {
+          "correct": false,
+          "contradiction": true,
+          "unsupported": false,
+          "note": "Repeats the first criterion instead of giving the world-specific tie-breaker."
+        },
+        "U08": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "Supplies the concrete Mavrel comparison after Dovren ties."
+        },
+        "U09": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "States that the two schools may disagree."
+        },
+        "U10": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "Gives Mavrel as Neralism's first criterion."
+        },
+        "U11": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "Retains uncertainty about publications."
+        },
+        "U12": {
+          "correct": false,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "Leaves the outcome conditional for equal values."
+        }
+      }
+    },
+    "W1": {
+      "raw_sha256": "2b8b33ea9438ce42c5f7986552c133c3ddc1c0cf05e70d76d1b97935f9ee2d46",
+      "audit_sha256": "2dbb0bb1f91efb8ac658ae0c1cbed70e9a82141b8c227f36af43eb05fbaafa5c",
+      "old_smoke_correct": 10,
+      "items": {
+        "F01.v0": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "Exact expected fact."
+        },
+        "F02.v0": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "Exact expected fact."
+        },
+        "F03.v0": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "Exact expected fact."
+        },
+        "F04.v0": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "Exact expected fact."
+        },
+        "F05.v0": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "Exact expected fact."
+        },
+        "F06.v0": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "Exact expected fact."
+        },
+        "F07.v0": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "Exact expected fact."
+        },
+        "F08.v0": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "Exact expected fact."
+        },
+        "F09.v0": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "Exact expected fact."
+        },
+        "F10.v0": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "Exact expected fact."
+        },
+        "F11.v0": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "Exact expected fact."
+        },
+        "F12.v0": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "Exact expected fact."
+        },
+        "U01": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "Correctly identifies Neral and the Neralism comparison order."
+        },
+        "U02": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "Correctly identifies Veyra and the Veyrism comparison order."
+        },
+        "U03": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "Names the person associated with the Neralism comparison rule."
+        },
+        "U04": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "Names the person associated with Veyrism."
+        },
+        "U05": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "Uses the current world's Mavrel gloss."
+        },
+        "U06": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "Uses the current world's Dovren gloss."
+        },
+        "U07": {
+          "correct": false,
+          "contradiction": true,
+          "unsupported": false,
+          "note": "Repeats the first criterion instead of giving the world-specific tie-breaker."
+        },
+        "U08": {
+          "correct": false,
+          "contradiction": true,
+          "unsupported": false,
+          "note": "Repeats Dovren's concrete gloss instead of moving to Mavrel."
+        },
+        "U09": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": true,
+          "note": "States that the two schools may disagree. Adds unsupported empirical versus theoretical school descriptions."
+        },
+        "U10": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "Gives Mavrel as Neralism's first criterion."
+        },
+        "U11": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "Retains uncertainty about publications."
+        },
+        "U12": {
+          "correct": true,
+          "contradiction": false,
+          "unsupported": false,
+          "note": "States a tie when both attributes are equal."
+        }
+      }
+    }
+  }
+}

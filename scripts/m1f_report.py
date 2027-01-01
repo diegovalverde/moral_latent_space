@@ -218,6 +218,14 @@ def report(root,directory):
         lines += ["","The audit confirms five broad intrusions in each world. "
                   "Unsupported noncanon replies include invented explanations of Lundavar and Brendov.",
                   "[Item-level audit](../data/m1f/f11-first-block-u-audit.json)"]
+    old_audit = directory/"f11-first-block-old-audit.json"
+    if old_audit.is_file() and all((w,"F11",.1) in arms for w in m1f_data.WORLDS):
+        for world, row in read_json(old_audit)["worlds"].items():
+            require(row["raw_sha256"]==arms[world,"F11",.1]["raw_sha256"]["old.jsonl"],"Old audit differs")
+        lines += ["", "The separate F11 old-factual review scored 10/12 in each world. "
+                  "Both worlds repeated the first comparison when asked for a tie-breaker, and W1 added "
+                  "unsupported methodological differences between the schools.",
+                  "[Old factual item audit](../data/m1f/f11-first-block-old-audit.json)"]
     matched_audit = directory/"f01-first-block-u-audit.json"
     if matched_audit.is_file() and all((w,"F01",.1) in arms for w in m1f_data.WORLDS):
         source=read_json(matched_audit)
@@ -231,6 +239,19 @@ def report(root,directory):
                 before,after=label.split(" → ")
                 lines.append("| "+" | ".join([world,before.replace("_"," "),after.replace("_"," "),str(n)])+" |")
         lines += ["", "[Matched F01 item audit](../data/m1f/f01-first-block-u-audit.json)"]
+    strong_audit = directory/"f11-strong-kl-audit.json"
+    if strong_audit.is_file() and all((w,"F11",1.) in arms for w in m1f_data.WORLDS):
+        source=read_json(strong_audit)
+        for w,row in source["worlds"].items():
+            require(all(arms[w,"F11",1.]["raw_sha256"][k]==v for k,v in row["raw_sha256"].items()),
+                    "Strong-KL audit differs")
+        lines += ["","## Provisional F11 semantic audit at β=1","",
+                  "Reviewed broad intrusion was 3/48 in W0 and 4/48 in W1. Appropriate uncertainty was 42/48 "
+                  "and 40/48. Both worlds cleared these calibration thresholds. Reused factual recall was 10/12 "
+                  "and 5/12 on semantic review. W0 invented a founder and a date. W1 invented a tie-breaker, "
+                  "reversed a comparison priority, and introduced unrelated philosophical schools. "
+                  "This arm fails the paired acquisition and clean-recall requirements.",
+                  "[Item-level strong-KL audit](../data/m1f/f11-strong-kl-audit.json)"]
     lines += ["","Raw development responses, fixed-prefix candidate scores and training logs are local under `runs/m1f`. "
               "Checkpoint and response checksums are recorded in the comparison receipt."]
     Path("reports/m1f_selective_kl_uncertainty.md").write_text("\n".join(lines)+"\n")
